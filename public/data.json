@@ -1,0 +1,804 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "if",
+      "name": "iF Design",
+      "url": "https://ifdesign.com/en/if-design-student-award",
+      "status": "manual",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "fosdem",
+      "name": "FOSDEM",
+      "url": "https://fosdem.org/2027/",
+      "status": "working",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2026-12-30T14:28:18+00:00",
+      "errors": [],
+      "success": "2026-12-30T14:28:28+00:00"
+    },
+    {
+      "id": "chi",
+      "name": "ACM SIGCHI",
+      "url": "https://chi2027.acm.org/",
+      "status": "manual",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "hkstp",
+      "name": "HKSTP",
+      "url": "https://www.hkstp.org/en/programmes/ideation",
+      "status": "working",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2026-12-30T14:28:28+00:00",
+      "errors": [],
+      "success": "2026-12-30T14:28:31+00:00"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "status": "working",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2026-12-30T14:28:31+00:00",
+      "errors": [],
+      "success": "2026-12-30T14:28:37+00:00"
+    },
+    {
+      "id": "sessionize",
+      "name": "Sessionize",
+      "url": "https://sessionize.com/",
+      "status": "manual",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "opensearch",
+      "name": "The Linux Foundation",
+      "url": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
+      "status": "manual",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "mlh",
+      "name": "Major League Hacking",
+      "url": "https://fellowship.mlh.io/",
+      "status": "failed",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2026-12-30T14:28:37+00:00",
+      "errors": [
+        "mlh-author-16 HTTP 400"
+      ]
+    },
+    {
+      "id": "cyber",
+      "name": "數碼港",
+      "url": "https://www.cyberport.hk/zh-hk/entrepreneurship/hong_kong_programme/",
+      "status": "manual",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "devpost.com",
+      "name": "Devpost",
+      "url": "https://devpost.com/",
+      "status": "unsupported"
+    },
+    {
+      "id": "dorahacks.io",
+      "name": "DoraHacks",
+      "url": "https://dorahacks.io/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.spaceappschallenge.org",
+      "name": "NASA Space Apps",
+      "url": "https://www.spaceappschallenge.org/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.saikr.com",
+      "name": "赛氪",
+      "url": "https://www.saikr.com/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.jamesdysonaward.org",
+      "name": "James Dyson Award",
+      "url": "https://www.jamesdysonaward.org/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.red-dot.org",
+      "name": "Red Dot",
+      "url": "https://www.red-dot.org/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.hkdesigncentre.org",
+      "name": "HKDC",
+      "url": "https://www.hkdesigncentre.org/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.meetup.com",
+      "name": "Meetup",
+      "url": "https://www.meetup.com/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.eventbrite.com",
+      "name": "Eventbrite",
+      "url": "https://www.eventbrite.com/",
+      "status": "unsupported"
+    },
+    {
+      "id": "luma.com",
+      "name": "Luma",
+      "url": "https://luma.com/",
+      "status": "unsupported"
+    },
+    {
+      "id": "gdg.community.dev",
+      "name": "GDG",
+      "url": "https://gdg.community.dev/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.ieee.org",
+      "name": "IEEE",
+      "url": "https://www.ieee.org/",
+      "status": "unsupported"
+    },
+    {
+      "id": "www.52jingsai.com",
+      "name": "我爱竞赛网",
+      "url": "https://www.52jingsai.com/",
+      "status": "unsupported"
+    }
+  ],
+  "events": [
+    {
+      "id": "if27",
+      "title": "iF DESIGN STUDENT AWARD 2027",
+      "organizer": "iF Design",
+      "source": "if",
+      "url": "https://ifdesign.com/en/if-design-student-award",
+      "region": "global",
+      "zone": "unknown",
+      "mode": "unknown",
+      "tags": [
+        "design",
+        "industrial",
+        "product",
+        "sustainability",
+        "health",
+        "social"
+      ],
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "fos27",
+      "title": "FOSDEM 2027",
+      "organizer": "FOSDEM",
+      "source": "fosdem",
+      "url": "https://fosdem.org/2027/",
+      "region": "eu",
+      "zone": "Europe/Brussels",
+      "mode": "offline",
+      "tags": [
+        "oss",
+        "software",
+        "engineering"
+      ],
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "venue": "ULB Solbosch · Brussels",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "chi27",
+      "title": "ACM CHI 2027",
+      "organizer": "ACM SIGCHI",
+      "source": "chi",
+      "url": "https://chi2027.acm.org/",
+      "region": "na",
+      "zone": "America/New_York",
+      "mode": "offline",
+      "tags": [
+        "hci",
+        "ux",
+        "research",
+        "interaction",
+        "design"
+      ],
+      "start": "2027-05-10",
+      "end": "2027-05-14",
+      "venue": "David L. Lawrence Convention Center · Pittsburgh",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "idea27",
+      "title": "Ideation Programme",
+      "organizer": "HKSTP",
+      "source": "hkstp",
+      "url": "https://www.hkstp.org/en/programmes/ideation",
+      "region": "hk",
+      "zone": "Asia/Hong_Kong",
+      "mode": "unknown",
+      "tags": [
+        "startup",
+        "business",
+        "hardware",
+        "software"
+      ],
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "swift27",
+      "title": "Swift Student Challenge 2027",
+      "organizer": "Apple",
+      "source": "apple",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "region": "global",
+      "zone": "America/Los_Angeles",
+      "mode": "online",
+      "tags": [
+        "software",
+        "ux",
+        "product"
+      ],
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "meet27",
+      "title": "Meet with Apple",
+      "organizer": "Apple",
+      "source": "apple",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "region": "global",
+      "zone": "unknown",
+      "mode": "online",
+      "tags": [
+        "software",
+        "product"
+      ],
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "ai27",
+      "title": "AI Native DevCon London 2027",
+      "organizer": "Tessl",
+      "source": "sessionize",
+      "url": "https://sessionize.com/ai-native-devcon-ldn-2027/",
+      "region": "eu",
+      "zone": "Europe/London",
+      "mode": "offline",
+      "tags": [
+        "ai",
+        "agent",
+        "software"
+      ],
+      "start": "2027-06-07",
+      "end": "2027-06-09",
+      "venue": "The Brewery · London",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "plat27",
+      "title": "PlatformCon Virtual 2027",
+      "organizer": "PlatformCon",
+      "source": "sessionize",
+      "url": "https://sessionize.com/platformcon-virtual-2027/",
+      "region": "global",
+      "zone": "Europe/Berlin",
+      "mode": "online",
+      "tags": [
+        "software",
+        "agent",
+        "engineering"
+      ],
+      "start": "2027-06-21",
+      "end": "2027-06-25",
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "os27",
+      "title": "OpenSearchCon Europe 2027",
+      "organizer": "The Linux Foundation",
+      "source": "opensearch",
+      "url": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
+      "region": "eu",
+      "zone": "Europe/Berlin",
+      "mode": "offline",
+      "tags": [
+        "oss",
+        "software",
+        "ai",
+        "ml"
+      ],
+      "start": "2027-04-07",
+      "end": "2027-04-08",
+      "venue": "Berlin",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "mlh",
+      "title": "MLH Fellowship",
+      "organizer": "Major League Hacking",
+      "source": "mlh",
+      "url": "https://fellowship.mlh.io/",
+      "region": "global",
+      "zone": "unknown",
+      "mode": "online",
+      "tags": [
+        "oss",
+        "software",
+        "engineering"
+      ],
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "ccmf27",
+      "title": "數碼港創意微型基金（CCMF）香港計劃",
+      "organizer": "數碼港",
+      "source": "cyber",
+      "url": "https://www.cyberport.hk/zh-hk/entrepreneurship/hong_kong_programme/",
+      "region": "hk",
+      "zone": "Asia/Hong_Kong",
+      "mode": "unknown",
+      "tags": [
+        "startup",
+        "business"
+      ],
+      "venue": "",
+      "verified": "2026-12-30T14:26:08Z"
+    }
+  ],
+  "roles": [
+    {
+      "id": "if27-competitor-0",
+      "event": "if27",
+      "role": "competitor",
+      "track": "Student concepts",
+      "category": "competition",
+      "status": "open",
+      "url": "https://ifdesign.com/en/if-design-student-award",
+      "quote": "Submit your student concept by 3 February 2027.",
+      "deadline": "2027-02-03",
+      "verified": "2026-12-30T14:26:08Z",
+      "fee": 0,
+      "apply": "https://ifdesign.com/en/if-design-student-award",
+      "materials": [
+        "images"
+      ],
+      "rules": [
+        {
+          "axis": "formal",
+          "any": [
+            {
+              "key": "student",
+              "value": "yes"
+            },
+            {
+              "key": "recent",
+              "value": "yes"
+            }
+          ],
+          "quote": "currently enrolled at a university or graduated no more than 2 years ago",
+          "url": "https://ifdesign.com/en/if-design-student-award-faqs"
+        }
+      ],
+      "note": "Add 2 images of your entry.",
+      "ref": "https://ifdesign.com/en/if-design-student-award-faqs"
+    },
+    {
+      "id": "fos27-attendee-1",
+      "event": "fos27",
+      "role": "attendee",
+      "track": "Visitors",
+      "category": "network",
+      "status": "open",
+      "url": "https://fosdem.org/2027/practical/",
+      "quote": "FOSDEM is free to attend. There is no registration. Just turn up!",
+      "verified": "2026-12-30T14:28:22+00:00",
+      "fee": 0,
+      "walkin": true,
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "public",
+          "value": "yes"
+        },
+        {
+          "axis": "practical",
+          "key": "onsite",
+          "value": "yes"
+        }
+      ],
+      "method": "anchor"
+    },
+    {
+      "id": "fos27-volunteer-2",
+      "event": "fos27",
+      "role": "volunteer",
+      "track": "Build-up & cleanup",
+      "category": "volunteer",
+      "status": "open",
+      "url": "https://fosdem.org/2027/news/call-for-volunteers/",
+      "quote": "The first batch of shifts is open.",
+      "verified": "2026-12-30T14:28:25+00:00",
+      "apply": "https://volunteers.fosdem.org/tasks/",
+      "note": "Friday build-up and Sunday cleanup",
+      "method": "anchor"
+    },
+    {
+      "id": "fos27-speaker-3",
+      "event": "fos27",
+      "role": "speaker",
+      "track": "Main track",
+      "category": "speaking",
+      "status": "closed",
+      "url": "https://fosdem.org/2027/news/call-for-main-track/",
+      "quote": "The deadline for submissions is 16th November.",
+      "deadline": "2026-11-16",
+      "verified": "2026-12-30T14:28:27+00:00",
+      "note": "The conference language is English.",
+      "method": "anchor"
+    },
+    {
+      "id": "fos27-exhibitor-4",
+      "event": "fos27",
+      "role": "exhibitor",
+      "track": "Open-source stands",
+      "category": "showcase",
+      "status": "closed",
+      "url": "https://fosdem.org/2027/news/call-for-stands/",
+      "quote": "Submission deadline: October 31, 2026 (23:59 Brussels time, CET)",
+      "deadline": "2026-10-31T23:59:00+01:00",
+      "verified": "2026-12-30T14:28:28+00:00",
+      "fee": 0,
+      "note": "free stands to open-source projects",
+      "method": "anchor"
+    },
+    {
+      "id": "chi27-exhibitor-5",
+      "event": "chi27",
+      "role": "exhibitor",
+      "track": "Interactive Demos",
+      "category": "showcase",
+      "status": "unknown",
+      "url": "https://chi2027.acm.org/authors/interactive-demos/",
+      "quote": "Thursday, January 21, 2027: Submission deadline",
+      "deadline": "2027-01-21T23:59:59-12:00",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://new.precisionconference.com/",
+      "review": true,
+      "tags": [
+        "wearable",
+        "hardware"
+      ],
+      "materials": [
+        "paper",
+        "video",
+        "image",
+        "floor"
+      ],
+      "note": "Walkthrough video: Maximum 5 minutes",
+      "rules": [
+        {
+          "axis": "practical",
+          "key": "onsite",
+          "value": "yes",
+          "stage": "accepted",
+          "quote": "Accepted authors must present their work at the conference synchronously in-person."
+        }
+      ]
+    },
+    {
+      "id": "chi27-author-6",
+      "event": "chi27",
+      "role": "author",
+      "track": "Posters",
+      "category": "academic",
+      "status": "unknown",
+      "url": "https://chi2027.acm.org/authors/posters/",
+      "quote": "Thursday, January 21, 2027: Submission deadline",
+      "deadline": "2027-01-21T23:59:59-12:00",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://new.precisionconference.com/",
+      "review": true,
+      "mode": "hybrid",
+      "materials": [
+        "extended"
+      ],
+      "note": "Accepted authors have the option to present on-site or remotely via a pre-recorded video."
+    },
+    {
+      "id": "chi27-competitor-7",
+      "event": "chi27",
+      "role": "competitor",
+      "track": "Student Research Competition",
+      "category": "competition",
+      "status": "unknown",
+      "url": "https://chi2027.acm.org/authors/student-research-competition/",
+      "quote": "Thursday, January 21, 2027: Submission deadline",
+      "deadline": "2027-01-21T23:59:59-12:00",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://new.precisionconference.com/",
+      "review": true,
+      "materials": [
+        "enrollment"
+      ],
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "student",
+          "value": "yes",
+          "quote": "Student(s) must be currently enrolled in a university or college at the time of the initial submission deadline."
+        }
+      ],
+      "note": "The Student Research Competition submission deadline has passed."
+    },
+    {
+      "id": "chi27-workshop-8",
+      "event": "chi27",
+      "role": "workshop",
+      "track": "Workshops",
+      "category": "learning",
+      "status": "unknown",
+      "url": "https://chi2027.acm.org/2026/09/24/chi-2027-workshops-whats-new/",
+      "quote": "workshops are now open to all conference attendees",
+      "verified": "2026-12-30T14:26:08Z",
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "registered",
+          "value": "yes",
+          "fix": true
+        },
+        {
+          "axis": "practical",
+          "key": "onsite",
+          "value": "yes",
+          "quote": "Workshops are held in person"
+        }
+      ]
+    },
+    {
+      "id": "idea27-founder-9",
+      "event": "idea27",
+      "role": "founder",
+      "track": "Individual · Cohort 27-24",
+      "category": "startup",
+      "status": "soon",
+      "url": "https://www.hkstp.org/en/programmes/ideation",
+      "quote": "31 December 2026 9:00 AM to 14 January 2027 12:00 PM (Noon) GMT+8",
+      "deadline": "2027-01-14T12:00:00+08:00",
+      "verified": "2026-12-30T14:28:31+00:00",
+      "opens": "2026-12-31T09:00:00+08:00",
+      "apply": "https://www.hkstp.org/en/programmes/ideation",
+      "note": "Have innovative idea supported by R&D and business planning",
+      "rules": [
+        {
+          "axis": "formal",
+          "all": [
+            {
+              "key": "age",
+              "op": "gte",
+              "value": 18
+            },
+            {
+              "key": "hkid",
+              "value": "yes"
+            }
+          ],
+          "quote": "For Individual applicants: Are an HKID holder aged 18 or above"
+        },
+        {
+          "axis": "project",
+          "key": "plan",
+          "value": "yes",
+          "fix": true,
+          "quote": "Have innovative idea supported by R&D and business planning"
+        }
+      ],
+      "method": "anchor"
+    },
+    {
+      "id": "swift27-competitor-10",
+      "event": "swift27",
+      "role": "competitor",
+      "track": "Swift · Xcode",
+      "category": "competition",
+      "status": "soon",
+      "url": "https://developer.apple.com/swift-student-challenge/policy/",
+      "quote": "February 28, 2027, at 11:59 p.m. PST",
+      "deadline": "2027-02-28T23:59:00-08:00",
+      "verified": "2026-12-30T14:28:37+00:00",
+      "note": "Submissions are open February 8–28, 2027.",
+      "ref": "https://developer.apple.com/swift-student-challenge/",
+      "opens": "2027-02-08",
+      "apply": "https://developer.apple.com/swift-student-challenge/apply/",
+      "materials": [
+        "enrollment",
+        "zip",
+        "essay"
+      ],
+      "ai": "disclose",
+      "individual": true,
+      "review": true,
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "fullDev",
+          "value": "no",
+          "quote": "must not be employed full time as a developer"
+        },
+        {
+          "axis": "formal",
+          "key": "appleID",
+          "value": "yes",
+          "fix": true,
+          "quote": "Be registered for free with Apple as an Apple Developer"
+        },
+        {
+          "axis": "practical",
+          "any": [
+            {
+              "all": [
+                {
+                  "key": "mac",
+                  "value": "yes"
+                },
+                {
+                  "key": "xcode",
+                  "value": "yes"
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "any": [
+                    {
+                      "key": "mac",
+                      "value": "yes"
+                    },
+                    {
+                      "key": "ipad",
+                      "value": "yes"
+                    }
+                  ]
+                },
+                {
+                  "key": "playground",
+                  "value": "yes"
+                }
+              ]
+            }
+          ],
+          "quote": "Xcode 27 or Swift Playground 4.7 or later"
+        },
+        {
+          "axis": "project",
+          "key": "solo",
+          "value": "yes",
+          "quote": "Group work will not be considered."
+        }
+      ],
+      "method": "anchor"
+    },
+    {
+      "id": "meet27-workshop-11",
+      "event": "meet27",
+      "role": "workshop",
+      "track": "Get ready for the Swift Student Challenge",
+      "category": "learning",
+      "status": "open",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "quote": "Register for free Meet with Apple online sessions",
+      "verified": "2026-12-30T14:28:37+00:00",
+      "fee": 0,
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "note": "January 14, 2027",
+      "apply": "https://developer.apple.com/swift-student-challenge/",
+      "method": "anchor"
+    },
+    {
+      "id": "meet27-workshop-12",
+      "event": "meet27",
+      "role": "workshop",
+      "track": "Create your app’s story",
+      "category": "learning",
+      "status": "open",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "quote": "Register for free Meet with Apple online sessions",
+      "verified": "2026-12-30T14:28:37+00:00",
+      "fee": 0,
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "note": "February 4, 2027",
+      "apply": "https://developer.apple.com/swift-student-challenge/",
+      "method": "anchor"
+    },
+    {
+      "id": "ai27-speaker-13",
+      "event": "ai27",
+      "role": "speaker",
+      "track": "Call for Speakers",
+      "category": "speaking",
+      "status": "open",
+      "url": "https://sessionize.com/ai-native-devcon-ldn-2027/",
+      "quote": "Final close date: 30 April 2027.",
+      "deadline": "2027-04-30T03:00:00+01:00",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://sessionize.com/ai-native-devcon-ldn-2027/",
+      "note": "We especially want talks about agents and enablement"
+    },
+    {
+      "id": "plat27-speaker-14",
+      "event": "plat27",
+      "role": "speaker",
+      "track": "Call for Speakers",
+      "category": "speaking",
+      "status": "open",
+      "url": "https://sessionize.com/platformcon-virtual-2027/",
+      "quote": "This CfP closes on February 7th.",
+      "deadline": "2027-02-07T23:59:00+01:00",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://sessionize.com/platformcon-virtual-2027/",
+      "materials": [
+        "talk",
+        "description",
+        "abstract"
+      ],
+      "note": "Write an abstract that expands on your description"
+    },
+    {
+      "id": "os27-speaker-15",
+      "event": "os27",
+      "role": "speaker",
+      "track": "Talk · Panel · Workshop",
+      "category": "speaking",
+      "status": "open",
+      "url": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
+      "quote": "January 4, 2027 at 23:59 CET",
+      "deadline": "2027-01-04T23:59:00+01:00",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
+      "note": "Selected speakers get complimentary registration."
+    },
+    {
+      "id": "mlh-author-16",
+      "event": "mlh",
+      "role": "author",
+      "track": "Open source",
+      "category": "fellowship",
+      "status": "unknown",
+      "url": "https://fellowship.mlh.io/",
+      "quote": "Learn software engineering through open source projects.",
+      "verified": "2026-12-30T14:26:08Z",
+      "apply": "https://fellowship.mlh.io/",
+      "note": "Apply today to be considered for our upcoming start dates."
+    },
+    {
+      "id": "ccmf27-founder-17",
+      "event": "ccmf27",
+      "role": "founder",
+      "track": "2027年2月招募",
+      "category": "startup",
+      "status": "closed",
+      "url": "https://www.cyberport.hk/zh-hk/entrepreneurship/hong_kong_programme/",
+      "quote": "2026年12月1日",
+      "deadline": "2026-12-01",
+      "verified": "2026-12-30T14:26:08Z"
+    }
+  ]
+}
