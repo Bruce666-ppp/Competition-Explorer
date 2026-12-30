@@ -229,3 +229,12 @@ private/
 *.local.json
 .env*
 
+# Local exports and collector reports
+opportunity-backup*.json
+profile*.json
+project*.json
+tracker*.json
+review*.txt
+candidate.json
+health.jsonl
+leads.jsonl
