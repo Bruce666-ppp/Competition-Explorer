@@ -1,0 +1,44 @@
+name: Review public dataset
+on:
+  workflow_dispatch:
+  # Optional, leave disabled until explicitly approved
+  # schedule:
+  #   - cron: '0 9 * * 1'
+permissions:
+  contents: read
+jobs:
+  evidence:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: python -m unittest discover -s tests
+      - id: check
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python collector.py --refresh --out candidate.json | tee health.jsonl
+      - run: npx --no-install tsx tests/validate.ts candidate.json
+      - id: discover
+        continue-on-error: true
+        run: python collector.py --discover > leads.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-input
+          path: |
+            candidate.json
+            health.jsonl
+            leads.jsonl
+          retention-days: 5
+      - if: steps.check.outcome == 'failure' || steps.discover.outcome == 'failure'
+        run: exit 1
