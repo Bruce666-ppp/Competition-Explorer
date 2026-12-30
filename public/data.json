@@ -490,7 +490,24 @@
         "floor"
       ],
       "note": "Walkthrough video: Maximum 5 minutes",
+      "reuse": "yes",
       "rules": [
+        {
+          "axis": "project",
+          "any": [
+            {"key": "existing", "value": "no"},
+            {"key": "novel", "value": "yes", "fix": true}
+          ],
+          "quote": "as long as the demonstration adds a novel aspect to the existing work."
+        },
+        {
+          "axis": "project",
+          "any": [
+            {"key": "published", "value": "no"},
+            {"key": "history", "value": "yes", "fix": true}
+          ],
+          "quote": "provide a publication history for previously published work"
+        },
         {
           "axis": "practical",
           "key": "onsite",

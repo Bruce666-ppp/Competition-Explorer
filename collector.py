@@ -1,5 +1,6 @@
 """Public evidence refresh and text import. Python 3.11+, standard library."""
 import argparse
+import html
 import datetime as dt
 import http.client
 import ipaddress
@@ -177,6 +178,20 @@ def verify(role, host):
         check('2027' in body,'edition changed')
     return dict(role,verified=stamp(),method='anchor')
 
+def discover():
+    """Find candidates without asserting that a deadline or role is still open."""
+    origin = 'https://fosdem.org'
+    news = request(origin+'/2027/news/')
+    for path, title in re.findall(r'<a href="(/2027/news/[a-z0-9-]+/)">([^<]+)</a>', news):
+        if re.search(r'call for|registration open',title,re.I):
+            yield dict(source='fosdem', title=html.unescape(title.strip()), url=origin+path,
+                       review=True, status='unknown', observed=stamp())
+    url = 'https://www.hkstp.org/en/programmes/ideation'
+    body = page(url)
+    for m in re.finditer(r'(Cohort [0-9-]+)[^\n]*\n([^\n]+ GMT\+8)',body):
+        yield dict(source='hkstp', title=m[1], quote=m[2], url=url, review=True,
+                   status='unknown', observed=stamp())
+
 def refresh(data, only=None):
     failures = 0
     for source in data['sources']:
@@ -204,11 +219,15 @@ def refresh(data, only=None):
 if __name__ == '__main__':
     cli = argparse.ArgumentParser()
     cli.add_argument('--url')
+    cli.add_argument('--discover',action='store_true')
     cli.add_argument('--refresh',action='store_true')
     cli.add_argument('--source',choices=ADAPTERS)
     cli.add_argument('--out',type=Path)
     args = cli.parse_args()
-    if args.url:
+    if args.discover:
+        for candidate in discover():
+            print(json.dumps(candidate,ensure_ascii=False),flush=True)
+    elif args.url:
         body = page(args.url)
         result = dict(url=args.url,text=body,candidates=list(extract(body))[:100],review=True)
         payload = json.dumps(result,ensure_ascii=False,indent=2)

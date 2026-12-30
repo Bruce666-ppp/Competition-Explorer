@@ -1,0 +1,205 @@
+{
+  "snapshot": "2026-12-30T15:00:00Z",
+  "real": [
+    [
+      "人机交互 可穿戴 交互演示",
+      "exhibitor",
+      [
+        "chi27-exhibitor-5"
+      ]
+    ],
+    [
+      "Open source Brussels volunteer",
+      "volunteer",
+      [
+        "fos27-volunteer-2"
+      ]
+    ],
+    [
+      "AI 智能体 演讲",
+      "speaker",
+      [
+        "ai27-speaker-13",
+        "plat27-speaker-14"
+      ]
+    ],
+    [
+      "Swift app competition",
+      "competitor",
+      [
+        "swift27-competitor-10"
+      ]
+    ],
+    [
+      "设计 可持续 学生竞赛",
+      "competitor",
+      [
+        "if27-competitor-0"
+      ]
+    ],
+    [
+      "Startup entrepreneurship Hong Kong",
+      "founder",
+      [
+        "idea27-founder-9"
+      ]
+    ],
+    [
+      "学术 人機互動 论文海报",
+      "author",
+      [
+        "chi27-author-6"
+      ]
+    ],
+    [
+      "開源 交流",
+      "attendee",
+      [
+        "fos27-attendee-1"
+      ]
+    ],
+    [
+      "Swift workshop",
+      "workshop",
+      [
+        "meet27-workshop-11",
+        "meet27-workshop-12"
+      ]
+    ],
+    [
+      "OpenSearch generative AI Berlin",
+      "speaker",
+      [
+        "os27-speaker-15"
+      ]
+    ]
+  ],
+  "fictional": [
+    [
+      "UAV drone prototype",
+      "uav",
+      "prototype",
+      "demo",
+      "exhibitor",
+      [
+        "uav",
+        "drone",
+        "prototype"
+      ]
+    ],
+    [
+      "医疗康复",
+      "rehab",
+      "idea",
+      "投稿者",
+      "author",
+      [
+        "医疗",
+        "康复"
+      ]
+    ],
+    [
+      "open source software",
+      "oss",
+      "deployed",
+      "志願者",
+      "volunteer",
+      [
+        "open",
+        "source",
+        "software",
+        "open source"
+      ]
+    ],
+    [
+      "智能体计划",
+      "agent",
+      "idea",
+      "Call for speakers",
+      "speaker",
+      [
+        "智能",
+        "能体",
+        "智能体"
+      ]
+    ],
+    [
+      "robotics wearable",
+      "robotics",
+      "tested",
+      "competition",
+      "competitor",
+      [
+        "robotic",
+        "wearable"
+      ]
+    ],
+    [
+      "人機互動",
+      "hci",
+      "prototype",
+      "workshop",
+      "workshop",
+      [
+        "人机",
+        "互动"
+      ]
+    ]
+  ],
+  "rules": [
+    [
+      "institution",
+      "School A",
+      "School A",
+      "eligible"
+    ],
+    [
+      "student",
+      "yes",
+      "no",
+      "ineligible"
+    ],
+    [
+      "account",
+      "yes",
+      "",
+      "unknown"
+    ],
+    [
+      "residence",
+      "HK",
+      "HK",
+      "eligible"
+    ],
+    [
+      "supervisor",
+      "yes",
+      "borrow",
+      "conditional"
+    ],
+    [
+      "ipad",
+      "yes",
+      "no",
+      "ineligible"
+    ],
+    [
+      "equipment",
+      "yes",
+      "",
+      "unknown"
+    ],
+    [
+      "ip",
+      "yes",
+      "yes",
+      "eligible"
+    ],
+    [
+      "nationality",
+      "X",
+      "Y",
+      "ineligible"
+    ]
+  ]
+}

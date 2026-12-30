@@ -35,7 +35,7 @@ export async function json(file:File){
 }
 export function Upload({children,on,accept='.json',multi=false}:{children:React.ReactNode,on:(files:File[])=>Promise<void>,accept?:string,multi?:boolean}){
  const {l,notify}=useApp()
- return <label className="button">{children}<input type="file" multiple={multi} accept={accept} onChange={async e=>{const input=e.currentTarget,files=Array.from(input.files||[]);input.value='';if(!files.length)return;try{await on(files)}catch(err){const msg=(err as Error).message;notify(l(['network','limit','malformed','unsupportedFile'].includes(msg)?msg:'malformed'))}}}/></label>
+ return <label className="button">{children}<input type="file" multiple={multi} accept={accept} onChange={async e=>{const input=e.currentTarget,files=Array.from(input.files||[]);input.value='';if(!files.length)return;try{await on(files)}catch(err){const msg=(err as Error).message;notify(l(['fetchError','limit','malformed','unsupportedFile'].includes(msg)?msg:'malformed'))}}}/></label>
 }
 export const text=(a:Fields,key:string)=>a[key]||''
 export function Heading({title,desc,children}:{title:string,desc:string,children?:React.ReactNode}){return <div className="heading"><div><h1>{title}</h1><p>{desc}</p></div><div className="row">{children}</div></div>}

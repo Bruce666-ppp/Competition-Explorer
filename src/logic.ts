@@ -54,7 +54,7 @@ export function analyze(r:Entry,user:Fields,project?:Fields){
  if(r.reuse==='no')rules.push({axis:'project',key:'existing',value:'no'})
  if(r.ai==='no')rules.push({axis:'project',key:'assisted',value:'no'})
  const attrs={...user}
- if(r.mode==='online')rules.push({axis:'practical',key:'remote',value:'yes'})
+ if(r.mode==='online'&&!rules.some(p=>p.key==='onsite'))rules.push({axis:'practical',key:'remote',value:'yes'})
  attrs.remote='yes'
  if(rules.some(p=>p.key==='onsite')){
  const local=[r.parent.region,r.parent.venue?.split(' · ').at(-1)].some(s=>s&&trim(s)===trim(user.location))
@@ -99,20 +99,20 @@ export function rank(rows:Entry[],ir:ReturnType<typeof index>,user:Fields={},pro
  const tags=[...new Set([...classify(query).filter(t=>domainKeys.includes(t)),...list((project||user).domains)])]
  const matches=ir.search(query),skills=ir.search(project?.stack||user.skills||''),career=ir.search(user.goals||''),typed=ir.search(search)
  return rows.map((r,i)=>{
- const a=analyze(r,user,project),app=status(r,now),{bm,cos}=matches[i],tax=affinity(tags,r.tags!),pref=list(user.roles),fit=pref.length?Number(pref.includes(r.role)):null
+ const a=analyze(r,user,project),app=status(r,now),{bm,cos}=matches[i],tax=affinity(tags,r.tags!),pref=list(project?.roles||user.roles),fit=pref.length?Number(pref.includes(r.role)):null
  const text=query?(.48*(bm/(bm+6))+.32*cos+.2*(tax??0)):null
  const skill=(project?.stack||user.skills)?skills[i].bm/(skills[i].bm+4):null
  const time=r.hours!=null&&user.hours?Math.min(1,+user.hours/(r.hours||1)):null
- const cost=a.practical==='ineligible'?0:r.fee===0&&r.mode==='online'?1:r.fee!=null&&user.maxFee&&(r.fee===0||user.currency===r.currency)?Number(r.fee<=+user.maxFee):null
+ const cost=!Object.keys(user).length&&!project?null:a.practical==='ineligible'?0:r.fee===0&&r.mode==='online'?1:r.fee!=null&&user.maxFee&&(r.fee===0||user.currency===r.currency)?Number(r.fee<=+user.maxFee):null
  const goal=user.goals?career[i].bm/(career[i].bm+4):text
- const reuse=usesProject(r)?(r.reuse?Number(r.reuse==='yes'):null):'na'
+ const reuse=usesProject(r)?(r.reuse==='no'?0:r.reuse==='yes'&&a.compatibility==='eligible'?1:null):'na'
  const ready=project&&r.materials?.length?1-a.gaps.length/r.materials.length:null
- const role=usesProject(r)&&project?(a.compatibility==='ineligible'?0:ready!=null?(ready+(fit??ready))/2:fit):fit
- const maturity:Component=usesProject(r)?project?.maturity?(['idea','prototype','tested','deployed'].indexOf(project.maturity)+1)/4:null:'na'
- const models=[score([goal==null?fit:fit==null?goal:.7*goal+.3*fit,skill,tax,time,cost],weights[0]),score([text,role,skill,maturity,ready??time],weights[1]),score([goal,reuse,['attendee','speaker','exhibitor','founder','volunteer'].includes(r.role)?1:.4,usesProject(r)?1:.25,['attendee','author','workshop'].includes(r.role)?1:.5,cost],weights[2])]
+ const role=usesProject(r)&&project?(a.compatibility==='ineligible'?0:fit??(ready!=null&&ready>0?ready:null)):fit
+ const maturity:Component=usesProject(r)&&['exhibitor','founder','competitor','author'].includes(r.role)?project?.maturity?(['idea','prototype','tested','deployed'].indexOf(project.maturity)+1)/4:null:'na'
+ const models=[score([goal==null?fit:fit==null?goal:.7*goal+.3*fit,skill,tax,time,cost],weights[0]),score([text,role,skill,maturity,ready??time],weights[1]),score([goal,reuse,['attendee','speaker','exhibitor','founder','volunteer'].includes(r.role)?1:.4,usesProject(r)?1:.25,['attendee','author','workshop'].includes(r.role)?1:.5,r.fee===0&&r.mode==='online'?1:cost],weights[2])]
  const relevance=models[project?1:0]
  const blocked=a.formal==='ineligible'||a.practical==='ineligible'||!!project&&a.compatibility==='ineligible'||['closed','invitation','unavailable','nomination'].includes(app)
- return {r,...a,blocked,app,bm,cos,tax,fit,models,relevance,value:models[2],match:typed[i].bm,rank:relevance.low+(relevance.high-relevance.low)*.25}
+ return {r,...a,blocked,app,bm,cos,tax,fit,models,relevance,value:models[2],match:typed[i].bm,rank:relevance.low}
  })
 }
 export type Result=ReturnType<typeof rank>[number]

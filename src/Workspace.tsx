@@ -4,7 +4,7 @@ import {useApp,Select,Multi,Heading,Upload,download,json} from './shared'
 import {account,project,roles,uid,list,type Fields,type Material,type Project,type Account} from './model'
 import {groups,projectGroups,checks} from './labels'
 import {domainKeys,extract} from './nlp'
-import {readFile,github} from './documents'
+
 
 export function Workspace({projects=false}:{projects?:boolean}){
  const {t,l,s,patch,go,rows,ir,notify}=useApp()
@@ -16,7 +16,7 @@ export function Workspace({projects=false}:{projects?:boolean}){
  const fallback=t('未命名','Untitled')
  const attrs=useMemo(()=>extract([...(pr?.docs||[]),{label:t('手动填写','Manual'),text:[pr?.fields.description,pr?.fields.summary].join('\n')}],ir.idf),[pr,ir])
  function create(f:Fields={},p?:Project){
- const id=uid(),fields={...f,id,name:f.name||t(projects?'新项目':'新档案',projects?'New project':'New profile')+' '+(items.length+1)}
+ const id=uid(),fields={...f,id,name:f.name?.slice(0,120)||t(projects?'新项目':'新档案',projects?'New project':'New profile')+' '+(items.length+1)}
  if(projects)patch({jid:id,projects:[...s.projects,{docs:[],confirmed:{},...p,fields}]})
  else patch({pid:id,profiles:[...s.profiles,fields]})
  }
@@ -59,10 +59,10 @@ export function Workspace({projects=false}:{projects?:boolean}){
  <div className="row tabs"><button aria-pressed={!active} onClick={()=>patch(projects?{jid:''}:{pid:''})}>{projects?t('未选择','None'):l('guest')}</button>{items.map(a=><button key={a.id} aria-pressed={current===a.id} onClick={()=>patch(projects?{jid:a.id}:{pid:a.id})}>{a.name}</button>)}</div>
  {!active?<div className="empty panel"><FileText/><h2>{projects?t('从一个想法或文档开始','Start with an idea or document'):t('访客模式','Guest mode')}</h2><p>{projects?t('新建项目后可导入 PDF、演示文稿、文本或 GitHub 仓库。','Create a project to import PDFs, slides, text or a GitHub repository.'):t('添加兴趣和参与条件，查看机会与你的匹配情况。','Add interests and constraints for personalized results.')}</p></div>:<>
  <div className="panel row"><label>{t('名称','Name')} <input aria-label={t('名称','Name')} value={active.name} maxLength={120} onChange={e=>edit({name:e.target.value||fallback})} onFocus={e=>e.target.select()}/></label>
- <button onClick={()=>create({...active,name:active.name+' (2)'},projects?pr:undefined)}><Copy/>{t('复制','Duplicate')}</button><button onClick={()=>download(projects?pr:active,projects?'project.json':'profile.json')}>{t('导出','Export')}</button><button onClick={remove}><Trash2/>{t('删除','Delete')}</button><button className="primary push" onClick={()=>{patch({filters:{}});go(projects?'reverse':'discover')}}>{projects?t('查看反向匹配','Find project matches'):t('探索适合我的机会','Find my opportunities')}<ArrowRight/></button></div>
+ <button onClick={()=>create({...active,name:active.name.slice(0,115)+' (2)'},projects?pr:undefined)}><Copy/>{t('复制','Duplicate')}</button><button onClick={()=>download(projects?pr:active,projects?'project.json':'profile.json')}>{t('导出','Export')}</button><button onClick={remove}><Trash2/>{t('删除','Delete')}</button><button className="primary push" onClick={()=>{patch({filters:{}});go(projects?'reverse':'discover')}}>{projects?t('查看反向匹配','Find project matches'):t('探索适合我的机会','Find my opportunities')}<ArrowRight/></button></div>
  {projects&&pr&&<div className="panel"><h2>{t('项目材料','Project materials')}</h2><p>{t('每个文件 ≤12 MB，最多 80 个页面或片段，总计 40 万字符。只解析文字。','12 MB per file, 80 sections and 400k characters per project. Text only.')}</p>
- <div className="row"><Upload multi accept=".txt,.md,.markdown,.pdf,.pptx,.docx,.json,.html,.htm" on={async files=>ingest(async()=>{const out:Material[]=[];for(const f of files){out.push(...await readFile(f));if(out.length>80||out.reduce((s,d)=>s+d.text.length,0)>400000)throw Error('limit')}return out})}><UploadCloud/>{busy?t('解析中…','Reading…'):t('上传本地材料','Add files')}</Upload>
- <input className="grow" placeholder="https://github.com/owner/repo" aria-label="GitHub" value={url} onChange={e=>setUrl(e.target.value)}/><button onClick={()=>ingest(()=>github(url))}>{t('读取公开仓库','Read public repo')}</button>
+ <div className="row"><Upload multi accept=".txt,.md,.markdown,.pdf,.pptx,.docx,.json,.html,.htm" on={async files=>ingest(async()=>{const out:Material[]=[];for(const f of files){out.push(...await (await import('./documents')).readFile(f));if(out.length>80||out.reduce((s,d)=>s+d.text.length,0)>400000)throw Error('limit')}return out})}><UploadCloud/>{busy?t('解析中…','Reading…'):t('上传本地材料','Add files')}</Upload>
+ <input className="grow" placeholder="https://github.com/owner/repo" aria-label="GitHub" value={url} onChange={e=>setUrl(e.target.value)}/><button onClick={()=>ingest(async()=>(await import('./documents')).github(url))}>{t('读取公开仓库','Read public repo')}</button>
  <button onClick={()=>edit({keywords:attrs.keywords.join(','),domains:attrs.domains.join(',')})}>{t('重新提取','Extract again')}</button></div>
  <p>{t('普通网页可粘贴到项目说明，或用本地工具导出 JSON 后上传。','Paste webpage text into Description or upload JSON from the local utility.')}</p>
  {pr.docs.map((d,i)=><details key={i}><summary>{d.label} · {d.text.length||t('扫描或空白页','Scan or blank')}</summary><pre>{d.text.slice(0,5000)}</pre><button onClick={()=>{if(confirm(t('删除片段并清空已确认候选？','Remove section and clear reviewed claims?'))){const docs=pr.docs.filter(x=>x!==d),a=extract(docs,ir.idf);edit({domains:a.domains.join(','),keywords:a.keywords.join(',')},{docs,confirmed:{}})}}}>{t('删除片段','Remove section')}</button></details>)}

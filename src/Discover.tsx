@@ -63,7 +63,12 @@ export function Discover(){
  const p=s.projects.find(p=>p.fields.id===s.jid)
  const set=(k:string,v:string)=>patch({filters:{...f,[k]:v}})
  const visible=results.filter(x=>filter(x,f))
- visible.sort((a,b)=>f.sort==='deadline'?cutoff(a.r.deadline)-cutoff(b.r.deadline):f.sort==='value'?b.value.low-a.value.low:b.match-a.match||b.rank-a.rank)
+ visible.sort((a,b)=>f.sort==='deadline'?cutoff(a.r.deadline)-cutoff(b.r.deadline):f.sort==='value'?b.value.low-a.value.low:b.match-a.match||b.rank-a.rank||b.bm-a.bm)
+ if(!f.q&&!f.sort&&!s.pid&&!reverse){
+ const seen=new Set<string>()
+ const front=visible.filter(x=>{if(seen.has(x.r.event))return false;seen.add(x.r.event);return true})
+ visible.splice(0,visible.length,...front,...visible.filter(x=>!front.includes(x)))
+ }
  const count=Object.entries(f).filter(([k,v])=>v&&!['sort','q'].includes(k)).length
  return <>
  {reverse?<><Heading title={l('reverse')} desc={t('用项目关键词、技术栈和参与角色检索，逐项核对提交条件。','Match topics, technology and roles, then check submission rules.')}><button className="primary" onClick={()=>go('projects')}>{p?t('编辑项目','Edit project'):t('新建项目','New project')}<ArrowRight/></button></Heading>
