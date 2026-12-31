@@ -1,5 +1,7 @@
 # Opportunity Explorer · 个人机会探索平台
 
+**🌐 [Launch Web App · 打开网页应用](https://bruce666-ppp.github.io/Competition-Explorer/)**
+
 **V1.0.0-alpha.1** · Personal Opportunity Intelligence Platform
 Discover. Match. Participate. Grow.
 
