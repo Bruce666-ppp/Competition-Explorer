@@ -1,3 +1,5 @@
+> Historical V1.0 notes. See [V1.1 status and limitations](V1.1_REPORT.md). The public site serves main/docs.
+
 # Public source ledger
 
 Snapshot on 2026-12-30 UTC. The 11 events and 18 tracks have organizer pages or organizer-controlled calls. Verification here means a documented role on the cited page. It does not establish that an application portal will accept a given person today. Original passages, checks and field links are in [data.json](../public/data.json). Manual review is timestamped 14:26:08 UTC. Automated role checks ran through 14:28:37 UTC. Preserve the original attribution when redistributing.

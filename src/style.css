@@ -1070,3 +1070,45 @@ td:first-child {
     margin-bottom: 8px;
   }
 }
+
+.focusbar {
+  margin: 20px 0 8px;
+}
+.focusbar button {
+  border-radius: 20px;
+}
+.planning {
+  padding: 0 16px 15px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-top: 16px;
+}
+.milestones > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+  overflow-wrap: anywhere;
+}
+.planning .metrics p {
+  margin: 6px 0;
+}
+.facts b {
+  font-size: 12px;
+}
+.late,
+.badge.closing {
+  color: #ac3726;
+}
+.tight {
+  color: #985300;
+}
+.comfortable {
+  color: #10724e;
+}
+.planning .metrics > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

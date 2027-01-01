@@ -1,3 +1,5 @@
+import { plan } from "./preparation";
+import { Preparation } from "./PlanPanel";
 import { useState } from "react";
 import { Modal, useApp, Link, Select, download } from "./shared";
 import { Actions, Range } from "./Discover";
@@ -51,12 +53,30 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
   const { s, l, t, go, results, save, notify, patch, reverse } = useApp(),
     { r, app } = x,
     e = r.parent;
+  const currentProject = s.projects.find((p) => p.fields.id === s.jid)?.fields;
+  const prep = plan(
+    r,
+    s.profiles.find((p) => p.id === s.pid) || {},
+    currentProject,
+    Date.now(),
+    s.estimates[r.id],
+  );
   const related = results.filter((y) => y.r.event === r.event),
     [task, setTask] = useState("");
   const add = (key: string) => {
     const tasks = s.tracker[r.id]?.tasks || [];
     if (key.trim() && !tasks.some((z) => z.key === key)) {
-      save(r.id, { tasks: [...tasks, { key, done: false, hours: 1 }] });
+      const estimate = prep.tasks.includes(key) ? prep.hours(key) : undefined;
+      save(r.id, {
+        tasks: [
+          ...tasks,
+          {
+            key,
+            done: false,
+            hours: Number.isFinite(estimate) && estimate! >= 0 ? estimate! : 1,
+          },
+        ],
+      });
       notify(t("已加入追踪任务", "Added to tracker"));
       setTask("");
     }
@@ -241,8 +261,9 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
           <Matrix rows={related} />
         </>
       )}
+      <Preparation x={x} />
       <h3>{t("准备清单", "Preparation gaps")}</h3>
-      {!r.materials?.length ? (
+      {!prep.tasks.length ? (
         <p>
           {t(
             "暂无已核验的材料清单，请查看原文。",
@@ -250,11 +271,11 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
           )}
         </p>
       ) : (
-        r.materials.map((k) => (
+        prep.tasks.map((k) => (
           <div className="row task" key={k}>
             <div className="grow">
               {l(k)}
-              {x.gaps.includes(k) && (
+              {prep.personal.items.includes(k) && (
                 <p>
                   {(
                     {
@@ -292,11 +313,11 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
               )}
             </div>
             <span className="push">
-              {x.gaps.includes(k)
+              {prep.personal.items.includes(k)
                 ? t("未记录", "Missing")
                 : t("已有", "Available")}
             </span>
-            {x.gaps.includes(k) && (
+            {prep.personal.items.includes(k) && (
               <button
                 disabled={s.tracker[r.id]?.tasks.some((y) => y.key === k)}
                 onClick={() => add(k)}
@@ -397,7 +418,7 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
                 ...x.trace.map(
                   (a) => requirement(a.p, a.a) + " " + l(a.result),
                 ),
-                ...x.gaps.map(l),
+                ...prep.personal.items.map(l),
                 r.url,
                 r.quote,
                 r.verified,

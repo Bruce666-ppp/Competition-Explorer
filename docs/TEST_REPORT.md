@@ -1,3 +1,5 @@
+> Historical V1.0 notes. See [V1.1 status and limitations](V1.1_REPORT.md). The public site serves main/docs.
+
 # Verification report · 2026-12-30
 
 Windows, Node 26.13.1, Python 3.12.16, Chrome 159.0.8154.113, Vite 7.3.8. See [reproduction steps](DEPLOYMENT.md). The browser suite uses a fixed UTC clock on the snapshot date and fresh local browser contexts.

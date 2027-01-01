@@ -176,7 +176,43 @@ def verify(role, host):
         check('Cohort 27-24' in body, 'cohort changed')
     if host == 'developer.apple.com':
         check('2027' in body,'edition changed')
-    return dict(role,verified=stamp(),method='anchor')
+    return dict({k:v for k,v in role.items() if k!='checkError'},verified=stamp(),seen=stamp(),method='anchor')
+
+def date_checks(role,event,body):
+    """Conservative text comparison. Presence is not proof of field meaning."""
+    result={}
+    for key in ('opens','deadline','start','end'):
+        value=role.get(key) or event.get(key)
+        if not value:
+            continue
+        d=dt.date.fromisoformat(value[:10])
+        names=[d.strftime('%B'),d.strftime('%b')]
+        tokens=[value[:10],f'{d.year}年{d.month}月{d.day}日']
+        for m in names:
+            tokens += [f'{d.day} {m} {d.year}',f'{m} {d.day}, {d.year}',f'{m} {d.day} {d.year}']
+        result[key]='date-present' if any(t.casefold() in body for t in tokens) else 'review'
+    return result
+
+def audit(data):
+    """Check existing evidence without inventing replacement dates."""
+    for r in data["roles"]:
+        if not r.get("discovered"):
+            r["discovered"]=r["verified"]
+        try:
+            body=" ".join(page(r["url"]).split()).casefold()
+            check(r["quote"].casefold() in body,"passage changed")
+            for rule in r.get("rules",[]):
+                if rule.get("quote"):
+                    evidence=" ".join(page(rule.get("url",r["url"])).split()).casefold()
+                    check(rule["quote"].casefold() in evidence,"rule changed")
+            event=next(e for e in data["events"] if e["id"]==r["event"])
+            r["dateChecks"]=date_checks(r,event,body)
+            r["seen"]=stamp()
+            r.pop("checkError",None)
+        except Exception as exc:
+            r["checkError"]=str(exc)[:140]
+        print(json.dumps(dict(id=r["id"],error=r.get("checkError"),seen=r.get("seen"),dates=r.get("dateChecks"))),flush=True)
+    return data
 
 def discover():
     """Find candidates without asserting that a deadline or role is still open."""
@@ -191,6 +227,31 @@ def discover():
     for m in re.finditer(r'(Cohort [0-9-]+)[^\n]*\n([^\n]+ GMT\+8)',body):
         yield dict(source='hkstp', title=m[1], quote=m[2], url=url, review=True,
                    status='unknown', observed=stamp())
+
+    # Flag potential newer editions without changing the historical event.
+    for path,title in re.findall(r'<a href="(/(?!2027/)20[0-9]{2}/[^"]*)">([^<]+)</a>',news):
+        if int(path[1:5])>2027:
+            yield dict(source="fosdem",title=html.unescape(title),url=origin+path,
+                       review=True,status="unknown",observed=stamp(),newEdition=True)
+
+    directory=request('https://ec.hkust.edu.hk/events')
+    links=re.findall(r'href="(?:https://ec\.hkust\.edu\.hk)?(/events/[a-zA-Z0-9-]+)"',directory)
+    for path in list(dict.fromkeys(links))[:40]:
+        if not re.search(r'prize|contest|challenge|competition|hackathon|techathon|workshop|award|pitch|startup',path,re.I):
+            continue
+        yield dict(source='hkec',title=path.split('/')[-1].replace('-',' '),
+                   url='https://ec.hkust.edu.hk'+path,review=True,status='unknown',observed=stamp())
+
+def validated_leads():
+    seen=set()
+    for item in discover():
+        link=parse.urlsplit(item['url'])
+        check(link.scheme=='https' and link.hostname in ('ec.hkust.edu.hk','fosdem.org','www.hkstp.org')
+              and item['title'].strip() and item['review'] and item['status']=='unknown','invalid candidate')
+        key=(item['url'],item['title'].casefold())
+        if key not in seen:
+            seen.add(key)
+            yield item
 
 def refresh(data, only=None):
     failures = 0
@@ -208,6 +269,7 @@ def refresh(data, only=None):
                 data['roles'][i] = verify(role, ADAPTERS[sid])
                 count += 1
             except Exception as exc:
+                role['checkError']=str(exc)[:140]
                 errors.append(role['id']+' '+str(exc)[:100])
         source.update(status=('partial' if count else 'failed') if errors else 'working', errors=errors)
         if count:
@@ -218,6 +280,7 @@ def refresh(data, only=None):
 
 if __name__ == '__main__':
     cli = argparse.ArgumentParser()
+    cli.add_argument('--audit',action='store_true')
     cli.add_argument('--url')
     cli.add_argument('--discover',action='store_true')
     cli.add_argument('--refresh',action='store_true')
@@ -225,7 +288,7 @@ if __name__ == '__main__':
     cli.add_argument('--out',type=Path)
     args = cli.parse_args()
     if args.discover:
-        for candidate in discover():
+        for candidate in validated_leads():
             print(json.dumps(candidate,ensure_ascii=False),flush=True)
     elif args.url:
         body = page(args.url)
@@ -238,11 +301,15 @@ if __name__ == '__main__':
             print(payload)
     else:
         data = validate(json.loads(DATA.read_text('utf8')))
-        if args.refresh:
+        if args.audit:
+            check(args.out,'provide --out for review')
+            args.out.write_text(json.dumps(validate(audit(data)),ensure_ascii=False,indent=2)+'\n','utf8')
+        elif args.refresh:
             failures = refresh(data,args.source)
             target = args.out or DATA
             tmp = target.with_suffix('.tmp')
             tmp.write_text(json.dumps(validate(data),ensure_ascii=False,indent=2)+'\n','utf8')
             tmp.replace(target)
             sys.exit(int(bool(failures)))
-        print('Validated',len(data['roles']),'roles')
+        if not args.audit:
+            print('Validated',len(data['roles']),'roles')

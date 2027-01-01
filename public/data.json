@@ -154,6 +154,55 @@
       "name": "我爱竞赛网",
       "url": "https://www.52jingsai.com/",
       "status": "unsupported"
+    },
+    {
+      "id": "bit",
+      "name": "北京理工大学",
+      "url": "https://jwb.bit.edu.cn/xs/pyfa_2/tzgg__26/c39fe8f158d54920babd99e1c30d8b4b.htm",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
+    },
+    {
+      "id": "hkec",
+      "name": "HKUST Entrepreneurship Center",
+      "url": "https://ec.hkust.edu.hk/events/ef-hult-prize-hkust-2027",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
+    },
+    {
+      "id": "amc",
+      "name": "HKUST AMC",
+      "url": "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio · Devpost",
+      "url": "https://twilio.devpost.com/",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
+    },
+    {
+      "id": "agile",
+      "name": "AgileAus",
+      "url": "https://agileaustralia.com.au/2027/be-a-speaker/",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
+    },
+    {
+      "id": "hcii",
+      "name": "HCI International",
+      "url": "https://2027.hci.international/posters.html",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
+    },
+    {
+      "id": "sig",
+      "name": "ACM SIGGRAPH",
+      "url": "https://s2027.siggraph.org/program/art-gallery/",
+      "verified": "2027-01-01T11:44:01Z",
+      "status": "manual"
     }
   ],
   "events": [
@@ -358,6 +407,121 @@
       ],
       "venue": "",
       "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "id": "bit-27",
+      "source": "bit",
+      "title": "2027 睿抗机器人开发者大赛北京理工大学校内选拔赛预赛",
+      "organizer": "北京理工大学",
+      "url": "https://jwb.bit.edu.cn/xs/pyfa_2/tzgg__26/c39fe8f158d54920babd99e1c30d8b4b.htm",
+      "region": "cn",
+      "zone": "Asia/Shanghai",
+      "mode": "offline",
+      "tags": [
+        "robotics",
+        "hardware",
+        "engineering"
+      ],
+      "verified": "2027-01-01T11:44:01Z"
+    },
+    {
+      "id": "hkec-27",
+      "source": "hkec",
+      "title": "EF Hult Prize At HKUST 2027",
+      "organizer": "HKUST Entrepreneurship Center",
+      "url": "https://ec.hkust.edu.hk/events/ef-hult-prize-hkust-2027",
+      "region": "hk",
+      "zone": "Asia/Hong_Kong",
+      "mode": "offline",
+      "tags": [
+        "social",
+        "startup",
+        "sustainability"
+      ],
+      "verified": "2027-01-01T11:44:01Z"
+    },
+    {
+      "id": "amc-27",
+      "source": "amc",
+      "title": "1st HKUST AI Music Festival— Pulsant",
+      "organizer": "HKUST AMC",
+      "url": "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+      "region": "hk",
+      "zone": "Asia/Hong_Kong",
+      "mode": "unknown",
+      "tags": [
+        "ai",
+        "design"
+      ],
+      "verified": "2027-01-01T11:44:01Z"
+    },
+    {
+      "id": "twilio-27",
+      "source": "twilio",
+      "title": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio · Devpost",
+      "url": "https://twilio.devpost.com/",
+      "region": "global",
+      "zone": "America/Los_Angeles",
+      "mode": "online",
+      "tags": [
+        "ai",
+        "agent",
+        "software"
+      ],
+      "verified": "2027-01-01T11:44:01Z"
+    },
+    {
+      "id": "agile-27",
+      "source": "agile",
+      "title": "AgileAus27",
+      "organizer": "AgileAus",
+      "url": "https://agileaustralia.com.au/2027/be-a-speaker/",
+      "region": "apac",
+      "zone": "unknown",
+      "mode": "unknown",
+      "tags": [
+        "software",
+        "pm"
+      ],
+      "verified": "2027-01-01T11:44:01Z"
+    },
+    {
+      "id": "hcii-27",
+      "source": "hcii",
+      "title": "HCI International 2027",
+      "organizer": "HCI International",
+      "url": "https://2027.hci.international/posters.html",
+      "region": "eu",
+      "zone": "Europe/Berlin",
+      "mode": "unknown",
+      "tags": [
+        "hci",
+        "research",
+        "ux"
+      ],
+      "verified": "2027-01-01T11:44:01Z",
+      "start": "2027-07-25",
+      "end": "2027-07-30",
+      "venue": "Berlin"
+    },
+    {
+      "id": "sig27",
+      "source": "sig",
+      "title": "SIGGRAPH 2027",
+      "organizer": "ACM SIGGRAPH",
+      "url": "https://s2027.siggraph.org/program/art-gallery/",
+      "region": "na",
+      "zone": "unknown",
+      "mode": "offline",
+      "tags": [
+        "design",
+        "hci",
+        "hardware"
+      ],
+      "verified": "2027-01-01T11:44:01Z",
+      "start": "2027-08-08",
+      "end": "2027-08-12"
     }
   ],
   "roles": [
@@ -375,7 +539,8 @@
       "fee": 0,
       "apply": "https://ifdesign.com/en/if-design-student-award",
       "materials": [
-        "images"
+        "images",
+        "concept"
       ],
       "rules": [
         {
@@ -395,7 +560,10 @@
         }
       ],
       "note": "Add 2 images of your entry.",
-      "ref": "https://ifdesign.com/en/if-design-student-award-faqs"
+      "ref": "https://ifdesign.com/en/if-design-student-award-faqs",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2026-12-30T14:26:08Z",
+      "checkError": "HTTP 403"
     },
     {
       "id": "fos27-attendee-1",
@@ -421,7 +589,13 @@
           "value": "yes"
         }
       ],
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:49:53+00:00",
+      "dateChecks": {
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "fos27-volunteer-2",
@@ -435,7 +609,13 @@
       "verified": "2026-12-30T14:28:25+00:00",
       "apply": "https://volunteers.fosdem.org/tasks/",
       "note": "Friday build-up and Sunday cleanup",
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:49:56+00:00",
+      "dateChecks": {
+        "start": "review",
+        "end": "date-present"
+      }
     },
     {
       "id": "fos27-speaker-3",
@@ -449,7 +629,14 @@
       "deadline": "2026-11-16",
       "verified": "2026-12-30T14:28:27+00:00",
       "note": "The conference language is English.",
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:49:57+00:00",
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "fos27-exhibitor-4",
@@ -464,7 +651,14 @@
       "verified": "2026-12-30T14:28:28+00:00",
       "fee": 0,
       "note": "free stands to open-source projects",
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:49:59+00:00",
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "chi27-exhibitor-5",
@@ -487,7 +681,8 @@
         "paper",
         "video",
         "image",
-        "floor"
+        "floor",
+        "prototype"
       ],
       "note": "Walkthrough video: Maximum 5 minutes",
       "reuse": "yes",
@@ -495,16 +690,30 @@
         {
           "axis": "project",
           "any": [
-            {"key": "existing", "value": "no"},
-            {"key": "novel", "value": "yes", "fix": true}
+            {
+              "key": "existing",
+              "value": "no"
+            },
+            {
+              "key": "novel",
+              "value": "yes",
+              "fix": true
+            }
           ],
           "quote": "as long as the demonstration adds a novel aspect to the existing work."
         },
         {
           "axis": "project",
           "any": [
-            {"key": "published", "value": "no"},
-            {"key": "history", "value": "yes", "fix": true}
+            {
+              "key": "published",
+              "value": "no"
+            },
+            {
+              "key": "history",
+              "value": "yes",
+              "fix": true
+            }
           ],
           "quote": "provide a publication history for previously published work"
         },
@@ -515,7 +724,24 @@
           "stage": "accepted",
           "quote": "Accepted authors must present their work at the conference synchronously in-person."
         }
-      ]
+      ],
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:04+00:00",
+      "milestones": [
+        {
+          "kind": "resultsDate",
+          "date": "2027-02-18T23:59:59-12:00"
+        },
+        {
+          "kind": "submission",
+          "date": "2027-03-04T23:59:59-12:00"
+        }
+      ],
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "chi27-author-6",
@@ -532,9 +758,27 @@
       "review": true,
       "mode": "hybrid",
       "materials": [
-        "extended"
+        "extended",
+        "study"
       ],
-      "note": "Accepted authors have the option to present on-site or remotely via a pre-recorded video."
+      "note": "Accepted authors have the option to present on-site or remotely via a pre-recorded video.",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:07+00:00",
+      "milestones": [
+        {
+          "kind": "resultsDate",
+          "date": "2027-02-18T23:59:59-12:00"
+        },
+        {
+          "kind": "submission",
+          "date": "2027-03-04T23:59:59-12:00"
+        }
+      ],
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "chi27-competitor-7",
@@ -550,7 +794,8 @@
       "apply": "https://new.precisionconference.com/",
       "review": true,
       "materials": [
-        "enrollment"
+        "enrollment",
+        "study"
       ],
       "rules": [
         {
@@ -560,7 +805,24 @@
           "quote": "Student(s) must be currently enrolled in a university or college at the time of the initial submission deadline."
         }
       ],
-      "note": "The Student Research Competition submission deadline has passed."
+      "note": "The Student Research Competition submission deadline has passed.",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:09+00:00",
+      "milestones": [
+        {
+          "kind": "resultsDate",
+          "date": "2027-02-18T23:59:59-12:00"
+        },
+        {
+          "kind": "submission",
+          "date": "2027-03-04T23:59:59-12:00"
+        }
+      ],
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "chi27-workshop-8",
@@ -585,7 +847,13 @@
           "value": "yes",
           "quote": "Workshops are held in person"
         }
-      ]
+      ],
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:11+00:00",
+      "dateChecks": {
+        "start": "review",
+        "end": "review"
+      }
     },
     {
       "id": "idea27-founder-9",
@@ -625,7 +893,13 @@
           "quote": "Have innovative idea supported by R&D and business planning"
         }
       ],
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:14+00:00",
+      "dateChecks": {
+        "opens": "date-present",
+        "deadline": "date-present"
+      }
     },
     {
       "id": "swift27-competitor-10",
@@ -645,7 +919,8 @@
       "materials": [
         "enrollment",
         "zip",
-        "essay"
+        "essay",
+        "appBuild"
       ],
       "ai": "disclose",
       "individual": true,
@@ -709,7 +984,13 @@
           "quote": "Group work will not be considered."
         }
       ],
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:18+00:00",
+      "dateChecks": {
+        "opens": "review",
+        "deadline": "date-present"
+      }
     },
     {
       "id": "meet27-workshop-11",
@@ -726,7 +1007,13 @@
       "end": "2027-01-14",
       "note": "January 14, 2027",
       "apply": "https://developer.apple.com/swift-student-challenge/",
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:20+00:00",
+      "dateChecks": {
+        "start": "date-present",
+        "end": "date-present"
+      }
     },
     {
       "id": "meet27-workshop-12",
@@ -743,7 +1030,13 @@
       "end": "2027-02-04",
       "note": "February 4, 2027",
       "apply": "https://developer.apple.com/swift-student-challenge/",
-      "method": "anchor"
+      "method": "anchor",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:20+00:00",
+      "dateChecks": {
+        "start": "date-present",
+        "end": "date-present"
+      }
     },
     {
       "id": "ai27-speaker-13",
@@ -757,7 +1050,14 @@
       "deadline": "2027-04-30T03:00:00+01:00",
       "verified": "2026-12-30T14:26:08Z",
       "apply": "https://sessionize.com/ai-native-devcon-ldn-2027/",
-      "note": "We especially want talks about agents and enablement"
+      "note": "We especially want talks about agents and enablement",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:23+00:00",
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "date-present",
+        "end": "date-present"
+      }
     },
     {
       "id": "plat27-speaker-14",
@@ -776,7 +1076,16 @@
         "description",
         "abstract"
       ],
-      "note": "Write an abstract that expands on your description"
+      "note": "Write an abstract that expands on your description",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:25+00:00",
+      "opens": "2026-12-11",
+      "dateChecks": {
+        "opens": "date-present",
+        "deadline": "date-present",
+        "start": "date-present",
+        "end": "date-present"
+      }
     },
     {
       "id": "os27-speaker-15",
@@ -790,7 +1099,20 @@
       "deadline": "2027-01-04T23:59:00+01:00",
       "verified": "2026-12-30T14:26:08Z",
       "apply": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
-      "note": "Selected speakers get complimentary registration."
+      "note": "Selected speakers get complimentary registration.",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2027-01-01T16:50:27+00:00",
+      "milestones": [
+        {
+          "kind": "resultsDate",
+          "date": "2027-01-26"
+        }
+      ],
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "date-present"
+      }
     },
     {
       "id": "mlh-author-16",
@@ -803,7 +1125,10 @@
       "quote": "Learn software engineering through open source projects.",
       "verified": "2026-12-30T14:26:08Z",
       "apply": "https://fellowship.mlh.io/",
-      "note": "Apply today to be considered for our upcoming start dates."
+      "note": "Apply today to be considered for our upcoming start dates.",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2026-12-30T14:26:08Z",
+      "checkError": "HTTP 400"
     },
     {
       "id": "ccmf27-founder-17",
@@ -815,7 +1140,348 @@
       "url": "https://www.cyberport.hk/zh-hk/entrepreneurship/hong_kong_programme/",
       "quote": "2026年12月1日",
       "deadline": "2026-12-01",
-      "verified": "2026-12-30T14:26:08Z"
+      "verified": "2026-12-30T14:26:08Z",
+      "discovered": "2026-12-30T14:26:08Z",
+      "seen": "2026-12-30T14:26:08Z",
+      "checkError": "HTTP 403"
+    },
+    {
+      "id": "bit-27",
+      "event": "bit-27",
+      "role": "competitor",
+      "category": "competition",
+      "track": "校内报名",
+      "status": "open",
+      "url": "https://jwb.bit.edu.cn/xs/pyfa_2/tzgg__26/c39fe8f158d54920babd99e1c30d8b4b.htm",
+      "apply": "https://jwb.bit.edu.cn/xs/pyfa_2/tzgg__26/c39fe8f158d54920babd99e1c30d8b4b.htm",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-01-15",
+      "quote": "校内报名截止：2027年1月15日",
+      "materials": [
+        "form"
+      ],
+      "published": "2026-12-17",
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "institution",
+          "value": [
+            "北京理工大学",
+            "BIT",
+            "Beijing Institute of Technology"
+          ],
+          "quote": "北京理工大学全日制在籍学生均可报名",
+          "op": "in"
+        },
+        {
+          "axis": "formal",
+          "key": "student",
+          "value": "yes",
+          "quote": "全日制在籍学生"
+        },
+        {
+          "axis": "formal",
+          "key": "team",
+          "value": [
+            1,
+            3
+          ],
+          "quote": "每队 1-3 名参赛选手",
+          "op": "between"
+        }
+      ],
+      "review": true,
+      "note": "校赛举办时间：具体日期将在报名后通过交流群通知。",
+      "seen": "2027-01-01T16:50:34+00:00",
+      "dateChecks": {
+        "deadline": "date-present"
+      }
+    },
+    {
+      "id": "hkec-27",
+      "event": "hkec-27",
+      "role": "founder",
+      "category": "startup",
+      "track": "1st Round",
+      "status": "open",
+      "url": "https://ec.hkust.edu.hk/events/ef-hult-prize-hkust-2027",
+      "apply": "https://ec.hkust.edu.hk/events/ef-hult-prize-hkust-2027",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-01-31T23:59:00+08:00",
+      "quote": "1st Round Submission (Deadline: 31 January 2027, 23:59 HKT)",
+      "materials": [
+        "teamBuild",
+        "pitch"
+      ],
+      "note": "Create a Pitch Deck in PDF format",
+      "review": true,
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "institution",
+          "value": [
+            "HKUST",
+            "香港科技大学",
+            "香港科技大學",
+            "The Hong Kong University of Science and Technology"
+          ],
+          "quote": "currently enrolled degree-seeking students (Undergraduate, Master, or PhD) at HKUST",
+          "op": "in"
+        },
+        {
+          "axis": "formal",
+          "key": "team",
+          "value": [
+            2,
+            4
+          ],
+          "quote": "team of 2-4 members",
+          "op": "between",
+          "fix": true
+        },
+        {
+          "axis": "practical",
+          "key": "onsite",
+          "value": "yes",
+          "stage": "final",
+          "quote": "fully attend the final presentation in person"
+        }
+      ],
+      "seen": "2027-01-01T16:50:36+00:00",
+      "dateChecks": {
+        "deadline": "date-present"
+      }
+    },
+    {
+      "id": "amc-27",
+      "event": "amc-27",
+      "role": "author",
+      "category": "call",
+      "track": "AI Music",
+      "status": "open",
+      "url": "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+      "apply": "https://amc.hkust.edu.hk/index.php/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-02-14T23:59:00+08:00",
+      "quote": "14 Feb 2027, 23:59 (HKT, UTC+8) — Submission Deadline",
+      "materials": [
+        "music",
+        "forms"
+      ],
+      "reuse": "yes",
+      "note": "Previously published, performed or released original works are eligible if this history is disclosed at submission.",
+      "rules": [
+        {
+          "axis": "project",
+          "any": [
+            {
+              "key": "published",
+              "value": "no"
+            },
+            {
+              "key": "history",
+              "value": "yes",
+              "fix": true
+            }
+          ],
+          "quote": "if this history is disclosed at submission."
+        }
+      ],
+      "milestones": [
+        {
+          "kind": "prelim",
+          "date": "2027-02-22",
+          "end": "2027-03-05"
+        },
+        {
+          "kind": "final",
+          "date": "2027-03-13",
+          "end": "2027-03-22"
+        },
+        {
+          "kind": "resultsDate",
+          "date": "2027-03-29",
+          "end": "2027-03-31"
+        }
+      ],
+      "seen": "2027-01-01T16:50:39+00:00",
+      "dateChecks": {
+        "deadline": "date-present"
+      }
+    },
+    {
+      "id": "twilio-27",
+      "event": "twilio-27",
+      "role": "competitor",
+      "category": "competition",
+      "track": "Voice AI Agent",
+      "status": "open",
+      "url": "https://twilio.devpost.com/",
+      "apply": "https://twilio.devpost.com/",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-01-25T17:00:00-08:00",
+      "quote": "Deadline: Jan 25, 2027 @ 5:00pm PST",
+      "materials": [
+        "voice",
+        "description",
+        "repo",
+        "video",
+        "access"
+      ],
+      "opens": "2026-12-01T09:00:00-08:00",
+      "note": "A demo video under 3 minutes, public on YouTube.",
+      "milestones": [
+        {
+          "kind": "resultsDate",
+          "date": "2027-02-19T14:00:00-08:00"
+        }
+      ],
+      "seen": "2027-01-01T11:44:01Z",
+      "checkError": "HTTP 403"
+    },
+    {
+      "id": "agile-27",
+      "event": "agile-27",
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Speaker EOI",
+      "status": "open",
+      "url": "https://agileaustralia.com.au/2027/be-a-speaker/",
+      "apply": "https://agileaustralia.com.au/2027/be-a-speaker/",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-01-29",
+      "quote": "Friday 29 January 2027",
+      "materials": [
+        "eoi"
+      ],
+      "note": "EOIs to speak at AgileAus27 are now open!",
+      "seen": "2027-01-01T16:50:45+00:00",
+      "dateChecks": {
+        "deadline": "date-present"
+      }
+    },
+    {
+      "id": "hcii-27",
+      "event": "hcii-27",
+      "role": "author",
+      "category": "academic",
+      "track": "Posters",
+      "status": "unknown",
+      "url": "https://2027.hci.international/posters.html",
+      "apply": "https://2027.hci.international/posters.html",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-01-15",
+      "quote": "15 January 2027",
+      "materials": [
+        "proposal300"
+      ],
+      "note": "Submit a 300-word proposal",
+      "milestones": [
+        {
+          "kind": "resultsDate",
+          "date": "2027-02-05"
+        },
+        {
+          "kind": "submission",
+          "date": "2027-03-05"
+        },
+        {
+          "kind": "registration",
+          "date": "2027-03-05"
+        }
+      ],
+      "seen": "2027-01-01T16:50:48+00:00",
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "date-present"
+      }
+    },
+    {
+      "id": "sig-art-gallery",
+      "event": "sig27",
+      "role": "exhibitor",
+      "category": "call",
+      "track": "Art Gallery",
+      "status": "unknown",
+      "url": "https://s2027.siggraph.org/program/art-gallery/",
+      "apply": "https://s2027.siggraph.org/program/art-gallery/",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-02-02T22:00:00Z",
+      "quote": "2 February 2027",
+      "materials": [
+        "art",
+        "summary500",
+        "image"
+      ],
+      "note": "A 500-word extended summary.",
+      "milestones": [
+        {
+          "kind": "submission",
+          "date": "2027-05-13"
+        },
+        {
+          "kind": "presentation",
+          "date": "2027-08-08",
+          "end": "2027-08-12"
+        }
+      ],
+      "seen": "2027-01-01T16:50:52+00:00",
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "date-present",
+        "end": "date-present"
+      }
+    },
+    {
+      "id": "sig-emerging-technologies",
+      "event": "sig27",
+      "role": "exhibitor",
+      "category": "showcase",
+      "track": "Emerging Technologies",
+      "status": "unknown",
+      "url": "https://s2027.siggraph.org/program/emerging-technologies/",
+      "apply": "https://s2027.siggraph.org/program/emerging-technologies/",
+      "verified": "2027-01-01T11:44:01Z",
+      "discovered": "2027-01-01T11:44:01Z",
+      "deadline": "2027-02-23T22:00:00Z",
+      "quote": "23 February 2027, 22:00 UTC/GMT",
+      "materials": [
+        "prototype",
+        "floor",
+        "image",
+        "video",
+        "extended"
+      ],
+      "note": "A floor plan.",
+      "dates": {
+        "start": "2027-08-08",
+        "end": "2027-08-12"
+      },
+      "milestones": [
+        {
+          "kind": "submission",
+          "date": "2027-05-27"
+        },
+        {
+          "kind": "presentation",
+          "date": "2027-08-08",
+          "end": "2027-08-12"
+        }
+      ],
+      "seen": "2027-01-01T16:50:54+00:00",
+      "dateChecks": {
+        "deadline": "date-present",
+        "start": "review",
+        "end": "date-present"
+      }
     }
   ]
 }

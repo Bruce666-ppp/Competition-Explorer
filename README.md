@@ -2,7 +2,11 @@
 
 **🌐 [Launch Web App · 打开网页应用](https://bruce666-ppp.github.io/Competition-Explorer/)**
 
-**V1.0.0-alpha.1** · Personal Opportunity Intelligence Platform
+**V1.1 — Opportunity Intelligence Upgrade** · 开发分支
+
+上面的线上链接仍运行 main 中的 V1.0。体验 V1.1 请运行下方本地构建命令。原版截图和基准报告保留作对照。[查看 V1.1 测试与数据报告](docs/V1.1_REPORT.md)
+
+首页可以按近期发现、开放中、7 天内截止、准备充足、准备紧张、时间不足和即将开放查看。详情里的时间线区分当前申请、后续提交和活动日期。选择项目并确认材料后，可对比从零准备与使用现有材料。工时支持本机调整，匹配分数与正式资格分别显示。
 Discover. Match. Participate. Grow.
 
 用个人档案或已有项目寻找可参与的机会。平台把同一活动的不同角色分开，按原文证据解释参与资格、实际可行性、项目复用条件和材料缺口。Competition Explorer 作为竞赛分类保留。核心功能无需账号、付费服务或任何大模型 API。
@@ -35,13 +39,14 @@ node serve.mjs
 
 分类支持竞赛、演讲、项目展示、交流活动、学术、公开征集、创业、工作坊、人才计划与志愿服务。支持普通参与者、演讲者、项目展示者、竞赛选手、投稿者、创业项目方、工作坊参与者和志愿者。
 
-2026-12-30 的静态快照收录 11 个活动的 18 条有官方来源的角色记录，其中 15 条在当日默认可见。包含已截止和待核实记录。公开征集分类暂时没有独立记录。当前有两类公告发现和三类成功的证据复核。其余依赖人工核对或外部页面。请以官方最新规则为准。
+2027-01-01 快照收录 16 组来源、18 个活动和 26 条有原文的角色记录。公开征集已有独立样本。公告发现支持 FOSDEM、HKSTP 和港科大创业中心。人工核对与程序复核分开记录。
 
 Python 3.11+ 使用标准库。以下命令依次校验现有数据、发现待审核线索、复核到独立文件，并检查新文件。只有审核后的公开记录才能进入公共数据集。复核失败时保留缓存并返回非零退出码。Windows 的 refresh.cmd 可直接更新工作副本。
 
 ```powershell
 python collector.py
 python collector.py --discover
+python collector.py --audit --out audit.local.json
 python collector.py --refresh --out candidate.local.json
 npx --no-install tsx tests/validate.ts candidate.local.json
 ```

@@ -315,13 +315,47 @@ export function Settings({ data }: { data: ReturnType<typeof dataset.parse> }) {
               </p>
               <p>
                 {t("最近尝试", "Attempt")} {v.attempt || "—"} ·{" "}
-                {t("最近成功", "Success")} {v.success || v.verified || "—"}
+                {t("最近成功", "Success")}{" "}
+                {[v.success, v.verified, ...r.map((row) => row.seen)]
+                  .filter(Boolean)
+                  .sort()
+                  .at(-1) || "—"}
+              </p>
+              <p>
+                {manual
+                  ? t("用户导入", "User input")
+                  : v.status === "unsupported"
+                    ? t("仅链接 · 未接入", "Directory only")
+                    : t(
+                        "官方页面 · 人工核对",
+                        "Official page · manual review",
+                      )}{" "}
+                ·{" "}
+                {v.attempt
+                  ? t("自动复核适配器", "Refresh adapter")
+                  : t("无持续自动复核", "No ongoing refresh")}{" "}
+                ·{" "}
+                {t(
+                  "仅公开信息，受站点访问限制",
+                  "Public access subject to site restrictions",
+                )}
+              </p>
+              <p>
+                {t("证据可靠性", "Evidence quality")} ·{" "}
+                {manual || !r.length
+                  ? l("unknown")
+                  : r.some((row) => row.checkError)
+                    ? t("缓存，需复核", "Cached, review needed")
+                    : t(
+                        "有官方原文，日期需单独确认",
+                        "Official passage, verify dates separately",
+                      )}
               </p>
               <p>{v.errors?.join(", ")}</p>
               {r.map((x) => (
                 <div key={x.id}>
                   {x.parent.title} · {l(x.role)} · {l(x.method || "manual")} ·{" "}
-                  {x.verified}
+                  {x.verified} · {x.checkError || x.seen || l("unknown")}
                 </div>
               ))}
             </details>
