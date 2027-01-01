@@ -9,6 +9,10 @@ Discover. Match. Participate. Grow.
 
 ![机会探索页面](docs/discover.png)
 
+若 IndexedDB 无法读取、记录格式不兼容或写入失败，应用会提示进入临时模式。可继续浏览，刷新前请导出更改。请勿清除站点数据。数据集请求、JSON 解析和校验错误会单独显示。
+
+If local storage fails, temporary changes last only until reload. Export a backup first. Do not clear site data.
+
 ## 快速启动
 
 Windows 使用 Node.js 22.12 或更新版本。双击 **start.cmd**，按终端提示打开 [本地应用](http://127.0.0.1:4192/)。首次从源码启动需要联网安装依赖。已有 dist 的版本可直接启动。不要双击 HTML。更换浏览器或地址会切换存储空间。

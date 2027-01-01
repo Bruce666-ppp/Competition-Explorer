@@ -233,15 +233,16 @@ export function entries(d: Dataset, manual = false): Entry[] {
     };
   });
 }
+const fieldKey = z.union([id, z.literal("prototype")]);
 export const account = z
-  .record(id, z.string().max(50000))
+  .record(fieldKey, z.string().max(50000))
   .and(z.object({ id, name: z.string().min(1).max(500) }));
 export type Account = z.infer<typeof account>;
 const material = z.object({ label: word, text: z.string().max(400000) });
 export const project = z.object({
   fields: account,
   docs: material.array().max(80),
-  confirmed: z.record(id, z.string().max(2000)),
+  confirmed: z.record(fieldKey, z.string().max(2000)),
 });
 export type Project = z.infer<typeof project>;
 export type Material = z.infer<typeof material>;

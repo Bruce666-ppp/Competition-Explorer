@@ -24,7 +24,7 @@ test.beforeEach(async ({ page: p }) => {
     throw Error(e.message);
   });
   await p.clock.setFixedTime(new Date("2026-12-30T14:45:00Z"));
-  await p.goto("/");
+  await p.goto("/Competition-Explorer/");
   await expect(p.locator(".card").first()).toBeVisible();
 });
 test("desktop, mobile and language controls", async ({ page: p }) => {

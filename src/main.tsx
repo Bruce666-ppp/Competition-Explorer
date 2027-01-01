@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { get, set } from "idb-keyval";
+import { restore, persist, type Session } from "./storage";
 import {
   Compass,
   ScanSearch,
@@ -20,8 +20,6 @@ import {
 import {
   dataset,
   entries,
-  stateSchema,
-  initial,
   type Dataset,
   type State,
   type Fields,
@@ -45,8 +43,8 @@ const nav = {
   tracker: Bookmark,
   sources: Settings2,
 };
-const key = "oe-v1";
-function App({ data, stored }: { data: Dataset; stored: State }) {
+function App({ data, stored, db, problem }: { data: Dataset } & Session) {
+  const [issue, setIssue] = useState<Session["problem"] | "write">(problem);
   const [s, update] = useState(stored),
     [view, viewTo] = useState("discover"),
     [id, open] = useState(""),
@@ -109,12 +107,9 @@ function App({ data, stored }: { data: Dataset; stored: State }) {
   useEffect(() => {
     document.documentElement.lang =
       s.language === "tw" ? "zh-Hant" : s.language === "zh" ? "zh-Hans" : "en";
-    set(key, s).catch(() =>
-      notify(
-        t("本机保存失败，请导出备份", "Local save failed. Export a backup."),
-      ),
-    );
-  }, [s]);
+    if (db && !issue && s !== stored)
+      persist(db, s).catch(() => setIssue("write"));
+  }, [s, issue, db, stored]);
   useEffect(() => {
     const n = setInterval(() => setNow(Date.now()), 60000);
     return () => clearInterval(n);
@@ -180,7 +175,9 @@ function App({ data, stored }: { data: Dataset; stored: State }) {
         <div className="bottom">
           <div>
             <ShieldCheck />
-            {t("数据保存在本机", "Local storage")}
+            {issue
+              ? t("临时模式", "Temporary mode")
+              : t("数据保存在本机", "Local storage")}
           </div>
           <small>V1.0.0-alpha.1</small>
         </div>
@@ -226,6 +223,22 @@ function App({ data, stored }: { data: Dataset; stored: State }) {
           </button>
         </div>
         <div className="content">
+          {issue && (
+            <p role="alert">
+              {issue === "invalid"
+                ? t(
+                    "本地记录格式不兼容，原记录已保留。",
+                    "Incompatible local records were left untouched.",
+                  )
+                : issue === "read"
+                  ? t("无法读取 IndexedDB。", "Cannot read IndexedDB.")
+                  : t("IndexedDB 保存失败。", "IndexedDB save failed.")}{" "}
+              {t(
+                "临时模式下的更改会在刷新后丢失，请先导出备份。",
+                "Temporary changes will be lost on reload. Export a backup first.",
+              )}
+            </p>
+          )}
           {view === "profile" || view === "projects" ? (
             <Workspace key={view} projects={view === "projects"} />
           ) : view === "tracker" ? (
@@ -270,23 +283,25 @@ function App({ data, stored }: { data: Dataset; stored: State }) {
 }
 const root = createRoot(document.getElementById("root")!);
 async function boot() {
-  const [data, local] = await Promise.all([
-    fetch("./data.json")
-      .then((r) => r.json())
-      .then((d) => dedupe(dataset.parse(d))),
-    get(key),
-  ]);
-  root.render(
-    <App data={data} stored={local ? stateSchema.parse(local) : initial} />,
-  );
+  let reason = "数据集请求失败 / Dataset request failed";
+  try {
+    const response = await fetch("./data.json");
+    if (!response.ok) throw Error("HTTP " + response.status);
+    reason = "数据集 JSON 无法解析 / Invalid dataset JSON";
+    const json = await response.json();
+    reason = "数据集校验失败 / Dataset validation failed";
+    const data = dedupe(dataset.parse(json));
+    root.render(<App data={data} {...await restore()} />);
+  } catch (error) {
+    const status =
+      error instanceof Error && /^HTTP \d+$/.test(error.message)
+        ? error.message
+        : "";
+    root.render(
+      <p role="alert">
+        {reason} {status} (data.json)
+      </p>,
+    );
+  }
 }
-boot().catch((e) => {
-  console.error(e);
-  root.render(
-    <p>
-      无法打开数据集或本地存储。请通过本地服务器访问并允许 IndexedDB。
-      <br />
-      Check the dataset and IndexedDB. Use an HTTP server.
-    </p>,
-  );
-});
+void boot();
