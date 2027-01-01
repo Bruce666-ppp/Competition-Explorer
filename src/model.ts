@@ -25,6 +25,8 @@ export const axes = ["formal", "practical", "project"] as const;
 export const statuses = [
   "open",
   "soon",
+  "unannounced",
+  "closing",
   "closed",
   "invitation",
   "nomination",
@@ -62,7 +64,7 @@ const word = z.string().trim().min(1).max(500),
   id = z
     .string()
     .regex(/^[\w.-]{1,100}$/)
-    .refine((s) => !Object.hasOwn(Object.prototype, s) && s !== "prototype");
+    .refine((s) => !Object.hasOwn(Object.prototype, s));
 const url = z
   .url({ protocol: /^https$/ })
   .refine((s) => !new URL(s).username && !new URL(s).password);
@@ -163,6 +165,34 @@ export const dataset = z
           quote: word,
           status: z.enum(statuses),
           deadline: date.optional(),
+          published: date.optional(),
+          discovered: instant.optional(),
+          seen: instant.optional(),
+          checkError: word.optional(),
+          dateChecks: z
+            .record(id, z.enum(["date-present", "review"]))
+            .optional(),
+          milestones: z
+            .array(
+              z
+                .object({
+                  kind: z.enum([
+                    "registration",
+                    "prelim",
+                    "semi",
+                    "final",
+                    "submission",
+                    "presentation",
+                    "resultsDate",
+                  ]),
+                  date,
+                  end: date.optional(),
+                })
+                .refine(
+                  (x) => !x.end || Date.parse(x.end) >= Date.parse(x.date),
+                ),
+            )
+            .optional(),
           opens: date.optional(),
           materials: word.array().optional(),
           fee: z.number().nonnegative().optional(),
@@ -279,6 +309,7 @@ export const stateSchema = z.object({
   jid: z.string(),
   tracker: z.record(id, item),
   filters,
+  estimates: z.record(id, filters).default({}),
   presets: z.record(id, filters),
   weights,
   imported: dataset.optional(),
@@ -293,6 +324,7 @@ export const initial: State = {
   jid: "",
   tracker: {},
   filters: {},
+  estimates: {},
   presets: {},
   weights: defaults,
 };

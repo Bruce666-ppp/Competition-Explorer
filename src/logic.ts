@@ -72,10 +72,10 @@ export function eventState(r: Entry, now = Date.now()) {
 }
 export function status(r: Entry, now = Date.now()): string {
   const s = eventState(r, now);
-  if (s === "cancelled" || s === "completed" || cutoff(r.deadline) < now)
-    return "closed";
-  if (s === "unconfirmed") return "unknown";
-  if (!["open", "soon"].includes(r.status)) return r.status;
+  if (cutoff(r.deadline) < now || r.status === "closed") return "closed";
+  if (s === "completed" || s === "cancelled" || s === "unconfirmed")
+    return "unknown";
+  if (!["open", "soon", "closing"].includes(r.status)) return r.status;
   if (
     r.deadline?.length === 10 &&
     now >= Date.parse(r.deadline + "T00:00:00+14:00")
@@ -85,7 +85,7 @@ export function status(r: Entry, now = Date.now()): string {
   if (stale(r, now) || r.manual || (r.status === "soon" && !r.opens))
     return "unknown";
   if (r.opens?.length === 10 && now < cutoff(r.opens)) return "unknown";
-  return "open";
+  return cutoff(r.deadline) - now <= 7 * 86400000 ? "closing" : "open";
 }
 export const usesProject = (r: Entry) =>
   !["attendee", "workshop", "volunteer"].includes(r.role);
@@ -328,6 +328,7 @@ export function rank(
     ];
     const relevance = models[project ? 1 : 0];
     const blocked =
+      ["cancelled", "completed"].includes(eventState(r, now)) ||
       a.formal === "ineligible" ||
       a.practical === "ineligible" ||
       (!!project && a.compatibility === "ineligible") ||
@@ -420,7 +421,7 @@ export function filter(x: Result, f: Fields, now = Date.now()) {
   if (
     (f.verified && (r.manual || stale(r, now))) ||
     (f.ai && !["yes", "disclose"].includes(r.ai || "")) ||
-    (f.public && app !== "open") ||
+    (f.public && app !== "open" && app !== "closing") ||
     (f.onsite && !r.rules?.some((p) => p.key === "onsite")) ||
     (f.remote && r.mode !== "online") ||
     (f.individual && !r.individual) ||

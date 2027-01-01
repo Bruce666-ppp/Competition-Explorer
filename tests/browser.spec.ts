@@ -23,8 +23,8 @@ test.beforeEach(async ({ page: p }) => {
   p.on("pageerror", (e) => {
     throw Error(e.message);
   });
-  await p.clock.setFixedTime(new Date("2026-12-30T14:45:00Z"));
-  await p.goto("/");
+  await p.clock.setFixedTime(new Date("2027-01-01T14:45:00Z"));
+  await p.goto("/Competition-Explorer/");
   await expect(p.locator(".card").first()).toBeVisible();
 });
 test("desktop, mobile and language controls", async ({ page: p }) => {
@@ -251,4 +251,52 @@ test("GitHub import, missing README, CORS failure and local fallback", async ({
   await p.getByLabel("GitHub").fill("http://localhost/");
   await click(p, "读取公开仓库");
   await expect(p.locator(".toast")).toContainText("本地采集");
+});
+
+test("V1.1 mobile timeline, quick filters, custom work and persistence", async ({
+  page: p,
+}) => {
+  const errors: string[] = [];
+  p.on("console", (msg) => {
+    if (msg.type() === "error" && !msg.text().includes("favicon"))
+      errors.push(msg.text());
+  });
+  await p.setViewportSize({ width: 390, height: 844 });
+  await click(p, "即将截止");
+  await expect(p.locator(".card")).toHaveCount(1);
+  await expect(p.locator(".card")).toContainText("OpenSearchCon");
+  await click(p, "近期发现");
+  await card(p, "Pulsant").locator(".title").click();
+  const panel = p.locator(".planning");
+  await expect(panel).toContainText("2027-03-29");
+  await panel.locator("summary").click();
+  await panel.getByLabel(/音乐作品/).fill("150");
+  await expect(panel.locator(".late").first()).toBeVisible();
+  expect(
+    await p
+      .locator("dialog")
+      .evaluate((el) => el.scrollWidth <= el.clientWidth + 1),
+  ).toBeTruthy();
+  await p.reload();
+  await click(p, "时间不足");
+  await card(p, "Pulsant").locator(".title").click();
+  await expect(panel.getByLabel(/音乐作品/)).toHaveValue("150");
+  await p.keyboard.press("Escape");
+  await click(p, "准备充足");
+  await expect(card(p, "AgileAus27")).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
+test("Confirmed project assets shorten only the personal estimate", async ({
+  page: p,
+}) => {
+  await nav(p, 2);
+  await click(p, "新建项目");
+  await p.locator("#f-assets").fill("music,forms");
+  await nav(p, 0);
+  await card(p, "Pulsant").locator(".title").click();
+  const estimates = p.locator(".planning .metrics>div");
+  await expect(estimates.first()).toContainText("待核实");
+  await expect(estimates.last()).toContainText("1 h");
+  await expect(p.locator("dialog .task").first()).toContainText("已有");
 });

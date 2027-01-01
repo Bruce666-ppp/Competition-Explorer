@@ -189,7 +189,7 @@ export function Actions({ x }: { x: Result }) {
     </div>
   );
 }
-function Card({ x }: { x: Result }) {
+function Card({ x, prep }: { x: Result; prep: string }) {
   const { t, l, open } = useApp(),
     { r } = x;
   return (
@@ -213,6 +213,11 @@ function Card({ x }: { x: Result }) {
         ))}
       </div>
       <div className="facts">
+        {prep !== "unknown" && (
+          <b className={prep}>
+            {t("准备", "Prep")} · {l(prep === "upcoming" ? "soon" : prep)}
+          </b>
+        )}
         <span>
           {r.mode === "online" ? <Globe2 /> : <MapPin />}
           {r.parent.venue?.split(" · ").at(-1) || l(r.parent.region)} ·{" "}
@@ -262,7 +267,7 @@ function Card({ x }: { x: Result }) {
     </section>
   );
 }
-function Filters({ close }: { close: () => void }) {
+function Filters({ close, count }: { close: () => void; count: number }) {
   const { s, t, l, rows, patch, results } = useApp(),
     f = s.filters;
   const set = (k: string, v: string) => patch({ filters: { ...f, [k]: v } });
@@ -405,20 +410,28 @@ function Filters({ close }: { close: () => void }) {
       </div>
       <footer className="sticky">
         <button className="primary" onClick={close}>
-          {t("查看结果", "Show results")} (
-          {results.filter((x) => filter(x, f)).length})
+          {t("查看结果", "Show results")} ({count})
         </button>
       </footer>
     </Modal>
   );
 }
+import { plan, section } from "./preparation";
 export function Discover() {
   const { s, t, l, go, patch, results, reverse } = useApp(),
     [show, setShow] = useState(false),
     f = s.filters;
   const p = s.projects.find((p) => p.fields.id === s.jid);
   const set = (k: string, v: string) => patch({ filters: { ...f, [k]: v } });
-  const visible = results.filter((x) => filter(x, f));
+  const [focus, setFocus] = useState("");
+  const profile = s.profiles.find((y) => y.id === s.pid) || {};
+  const forecast = (x: Result) => {
+    const a = plan(x.r, profile, p?.fields, Date.now(), s.estimates[x.r.id]);
+    return (reverse ? a.personal : a.zero).verdict;
+  };
+  const visible = results.filter(
+    (x) => filter(x, f) && section(x.r, x.app, focus, forecast(x), Date.now()),
+  );
   visible.sort((a, b) =>
     f.sort === "deadline"
       ? cutoff(a.r.deadline) - cutoff(b.r.deadline)
@@ -426,7 +439,15 @@ export function Discover() {
         ? b.value.low - a.value.low
         : b.match - a.match || b.rank - a.rank || b.bm - a.bm,
   );
-  if (!f.q && !f.sort && !s.pid && !reverse) {
+  if (focus === "newest")
+    visible.sort(
+      (a, b) =>
+        Date.parse(b.r.discovered || b.r.verified) -
+        Date.parse(a.r.discovered || a.r.verified),
+    );
+  if (focus === "closing")
+    visible.sort((a, b) => cutoff(a.r.deadline) - cutoff(b.r.deadline));
+  if (!focus && !f.q && !f.sort && !s.pid && !reverse) {
     const seen = new Set<string>();
     const front = visible.filter((x) => {
       if (seen.has(x.r.event)) return false;
@@ -513,6 +534,7 @@ export function Discover() {
                 onClick={() => {
                   if (!s.pid) go("profile");
                   else {
+                    setFocus("");
                     patch({ filters: {} });
                     document.getElementById("search")?.focus();
                   }
@@ -532,6 +554,36 @@ export function Discover() {
       )}
       {(!reverse || p) && (
         <>
+          <div className="chips focusbar">
+            {[
+              "",
+              "newest",
+              "open",
+              "closing",
+              "comfortable",
+              "tight",
+              "late",
+              "soon",
+            ].map((k) => (
+              <button
+                key={k}
+                aria-pressed={focus === k}
+                onClick={() => setFocus(k)}
+              >
+                {l(k || "recommended")}
+              </button>
+            ))}
+          </div>
+          <small>
+            {reverse
+              ? t("按已确认材料估算", "With confirmed assets")
+              : t("从零开始估算", "Starting from scratch")}{" "}
+            ·{" "}
+            {t(
+              "近期 14 天内发现，临近截止为 7 天内。",
+              "New within 14 days. Closing within 7 days.",
+            )}
+          </small>
           <div className="tools">
             <label className="search">
               <Search />
@@ -582,7 +634,13 @@ export function Discover() {
               {t("个活动", "events")} · {t("按角色展示", "by role")}
             </span>
             {!!(count || f.q) && (
-              <button className="link" onClick={() => patch({ filters: {} })}>
+              <button
+                className="link"
+                onClick={() => {
+                  setFocus("");
+                  patch({ filters: {} });
+                }}
+              >
                 {t("重置", "Reset")}
               </button>
             )}
@@ -599,7 +657,7 @@ export function Discover() {
           </div>
           <div className="grid">
             {visible.map((x) => (
-              <Card x={x} key={x.r.id} />
+              <Card x={x} prep={forecast(x)} key={x.r.id} />
             ))}
           </div>
           {!visible.length && (
@@ -610,7 +668,9 @@ export function Discover() {
               )}
             </div>
           )}
-          {show && <Filters close={() => setShow(false)} />}
+          {show && (
+            <Filters count={visible.length} close={() => setShow(false)} />
+          )}
         </>
       )}
     </>

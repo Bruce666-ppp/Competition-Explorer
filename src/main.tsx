@@ -182,7 +182,7 @@ function App({ data, stored }: { data: Dataset; stored: State }) {
             <ShieldCheck />
             {t("数据保存在本机", "Local storage")}
           </div>
-          <small>V1.0.0-alpha.1</small>
+          <small>V1.1</small>
         </div>
       </aside>
       {menu && <div className="scrim" onClick={() => toggleMenu(false)} />}
