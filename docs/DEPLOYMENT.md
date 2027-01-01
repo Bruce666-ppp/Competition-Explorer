@@ -1,3 +1,5 @@
+> Historical V1.0 notes. See [V1.1 status and limitations](V1.1_REPORT.md). The public site serves main/docs.
+
 # Running and deployment
 
 ## Windows

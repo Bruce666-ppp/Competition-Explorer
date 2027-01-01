@@ -1,3 +1,5 @@
+> Historical V1.0 notes. See [V1.1 status and limitations](V1.1_REPORT.md). The public site serves main/docs.
+
 # Known limitations and next work
 
 ## Implemented and exercised
