@@ -31,7 +31,11 @@ class Collector(unittest.TestCase):
         before = copy.deepcopy(self.data['roles'])
         with patch.object(c,'page',side_effect=ValueError('fictional failure')):
             self.assertEqual(c.refresh(self.data,'apple'),1)
-        self.assertEqual(before,self.data['roles'])
+        self.assertTrue(any(r.get('checkError') for r in self.data['roles']))
+        for a,b in zip(before,self.data['roles']):
+            self.assertEqual(a['verified'],b['verified'])
+            self.assertEqual(a['status'],b['status'])
+            self.assertEqual(a['quote'],b['quote'])
         self.assertEqual(next(s for s in self.data['sources'] if s['id']=='apple')['status'],'failed')
 
     def test_rule_candidates(self):
@@ -58,3 +62,20 @@ class Collector(unittest.TestCase):
             items=list(c.discover())
             self.assertEqual(len(items),2)
             self.assertTrue(all(v['status']=='unknown' for v in items))
+
+    def test_edition_and_unique_leads(self):
+        page='<a href="/2028/news/test/">FOSDEM 2028</a><a href="/events/pitch-test">Pitch</a>'
+        with patch.object(c,'request',return_value=page*2),patch.object(c,'page',return_value=''):
+            leads=list(c.validated_leads())
+            self.assertEqual(len(leads),2)
+            self.assertTrue(leads[0]['newEdition'])
+
+    def test_dates_and_recovery(self):
+        self.assertEqual(c.date_checks(dict(deadline='2027-02-04'),dict(start='2027-02-08'),'4 february 2027'),dict(deadline='date-present',start='review'))
+        self.data['roles']=self.data['roles'][:1]
+        before=self.data['roles'][0].copy()
+        with patch.object(c,'page',side_effect=OSError('unavailable')):
+            result=c.audit(self.data)['roles'][0]
+        self.assertEqual(result['status'],before['status'])
+        self.assertEqual(result['seen'],before['seen'])
+        self.assertEqual(result['checkError'],'unavailable')

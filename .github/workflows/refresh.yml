@@ -29,6 +29,8 @@ jobs:
           set -o pipefail
           python collector.py --refresh --out candidate.json | tee health.jsonl
       - run: npx --no-install tsx tests/validate.ts candidate.json
+      - run: python collector.py --audit --out audit.json > audit.jsonl
+      - run: npx --no-install tsx tests/validate.ts audit.json
       - id: discover
         continue-on-error: true
         run: python collector.py --discover > leads.jsonl
@@ -39,6 +41,8 @@ jobs:
             candidate.json
             health.jsonl
             leads.jsonl
+            audit.json
+            audit.jsonl
           retention-days: 5
       - if: steps.check.outcome == 'failure' || steps.discover.outcome == 'failure'
         run: exit 1
