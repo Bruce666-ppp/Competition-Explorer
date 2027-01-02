@@ -5,8 +5,12 @@
       "id": "if",
       "name": "iF Design",
       "url": "https://ifdesign.com/en/if-design-student-award",
-      "status": "manual",
-      "verified": "2026-12-30T14:26:08Z"
+      "status": "failed",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2027-01-02T12:00:26+00:00",
+      "errors": [
+        "if27-competitor-0 HTTP 403"
+      ]
     },
     {
       "id": "fosdem",
@@ -14,16 +18,19 @@
       "url": "https://fosdem.org/2027/",
       "status": "working",
       "verified": "2026-12-30T14:26:08Z",
-      "attempt": "2026-12-30T14:28:18+00:00",
+      "attempt": "2027-01-02T12:00:26+00:00",
       "errors": [],
-      "success": "2026-12-30T14:28:28+00:00"
+      "success": "2027-01-02T12:00:37+00:00"
     },
     {
       "id": "chi",
       "name": "ACM SIGCHI",
       "url": "https://chi2027.acm.org/",
-      "status": "manual",
-      "verified": "2026-12-30T14:26:08Z"
+      "status": "working",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
     },
     {
       "id": "hkstp",
@@ -31,9 +38,9 @@
       "url": "https://www.hkstp.org/en/programmes/ideation",
       "status": "working",
       "verified": "2026-12-30T14:26:08Z",
-      "attempt": "2026-12-30T14:28:28+00:00",
+      "attempt": "2027-01-02T12:00:37+00:00",
       "errors": [],
-      "success": "2026-12-30T14:28:31+00:00"
+      "success": "2027-01-02T12:00:40+00:00"
     },
     {
       "id": "apple",
@@ -41,23 +48,29 @@
       "url": "https://developer.apple.com/swift-student-challenge/",
       "status": "working",
       "verified": "2026-12-30T14:26:08Z",
-      "attempt": "2026-12-30T14:28:31+00:00",
+      "attempt": "2027-01-02T12:00:40+00:00",
       "errors": [],
-      "success": "2026-12-30T14:28:37+00:00"
+      "success": "2027-01-02T12:00:45+00:00"
     },
     {
       "id": "sessionize",
       "name": "Sessionize",
       "url": "https://sessionize.com/",
-      "status": "manual",
-      "verified": "2026-12-30T14:26:08Z"
+      "status": "working",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2027-01-02T12:00:45+00:00",
+      "errors": [],
+      "success": "2027-01-02T12:00:50+00:00"
     },
     {
       "id": "opensearch",
       "name": "The Linux Foundation",
       "url": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
-      "status": "manual",
-      "verified": "2026-12-30T14:26:08Z"
+      "status": "working",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2027-01-02T12:00:50+00:00",
+      "errors": [],
+      "success": "2027-01-02T12:00:54+00:00"
     },
     {
       "id": "mlh",
@@ -65,7 +78,7 @@
       "url": "https://fellowship.mlh.io/",
       "status": "failed",
       "verified": "2026-12-30T14:26:08Z",
-      "attempt": "2026-12-30T14:28:37+00:00",
+      "attempt": "2027-01-02T12:00:54+00:00",
       "errors": [
         "mlh-author-16 HTTP 400"
       ]
@@ -74,14 +87,21 @@
       "id": "cyber",
       "name": "數碼港",
       "url": "https://www.cyberport.hk/zh-hk/entrepreneurship/hong_kong_programme/",
-      "status": "manual",
-      "verified": "2026-12-30T14:26:08Z"
+      "status": "failed",
+      "verified": "2026-12-30T14:26:08Z",
+      "attempt": "2027-01-02T12:00:54+00:00",
+      "errors": [
+        "ccmf27-founder-17 HTTP 403"
+      ]
     },
     {
       "id": "devpost.com",
       "name": "Devpost",
-      "url": "https://devpost.com/",
-      "status": "unsupported"
+      "url": "https://devpost.com/api/hackathons?status%5B%5D=open&per_page=50",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
     },
     {
       "id": "dorahacks.io",
@@ -154,6 +174,114 @@
       "name": "我爱竞赛网",
       "url": "https://www.52jingsai.com/",
       "status": "unsupported"
+    },
+    {
+      "id": "mlh-season",
+      "name": "Major League Hacking · Season",
+      "url": "https://mlh.io/events",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "dev-events",
+      "name": "Developers.Events · CFP",
+      "url": "https://developers.events/all-cfps.json",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "hk-ai",
+      "name": "HKSTP · AI for All",
+      "url": "https://aiforall.hkstp.org/",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "szcec",
+      "name": "深圳会展中心",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "hkust",
+      "name": "HKUST · University Event Calendar",
+      "url": "https://calendar.hkust.edu.hk/events",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "gba-hci",
+      "name": "Greater Bay ACM SIGCHI Chapter",
+      "url": "https://gbahci.com/prechi2027/",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "szpu",
+      "name": "深圳职业技术大学",
+      "url": "https://www.szpu.edu.cn/info/1392/24134.htm",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "robotech",
+      "name": "ROBOTECH Asia",
+      "url": "https://www.robotechasia.com/zh-cn/about/zhgl.html",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "iote",
+      "name": "IOTE 深圳国际物联网展",
+      "url": "https://www.iotexpo.com.cn/sz/HTMLIntro",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "gsoc",
+      "name": "Google Summer of Code",
+      "url": "https://developers.google.com/open-source/gsoc/timeline",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "icml",
+      "name": "International Conference on Machine Learning",
+      "url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
+    },
+    {
+      "id": "un-design",
+      "name": "un Design Award",
+      "url": "https://www.undesignawards.com/about/index.html",
+      "status": "working",
+      "attempt": "2027-01-02T12:00:55+00:00",
+      "success": "2027-01-02T12:00:55+00:00",
+      "errors": []
     }
   ],
   "events": [
@@ -358,6 +486,2138 @@
       ],
       "venue": "",
       "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "title": "Open Agentic Web Challenge",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "organizer": "Cognizant",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-be2ea13778fe537d",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "organizer": "Twilio",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-526ac0b1a306c35f",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "url": "https://cloud9.devpost.com/",
+      "organizer": "Cloud9",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-9dc3e3159d703697",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Cosmo Hacks 2026",
+      "url": "https://cosmohacks.devpost.com/",
+      "organizer": "Cosmo Hacks",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-11e67ed6fd050f78",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Nebius AI Builder Hackathon",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "organizer": "nebius",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-a1f92ca090c262a9",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "url": "https://pico-space-program.devpost.com/",
+      "organizer": "XR Bootcamp",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-2ea564a6225b177d",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Syntax Hacks 2026",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "organizer": "Syntax Hacks Team",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-65dbc2d365678dbc",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Code for Humanity",
+      "url": "https://code-for-humanity.devpost.com/",
+      "organizer": "nill",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-cb733956cee90dd8",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Learn AR with SPECS",
+      "url": "https://learn-specs.devpost.com/",
+      "organizer": "Devpost",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-47ec0c4bbeda6108",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HackTheFashion Global'26",
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "organizer": "AI SKILLS LAB KIET",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-a88d4870d1e04368",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HackOut! 2027",
+      "url": "https://hackout-branchout.devpost.com/",
+      "organizer": "BranchOut!",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-11ac916015b30b5b",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Teens in AI Global Challenge 2027",
+      "url": "https://teens-in-ai.devpost.com/",
+      "organizer": "Teens in AI",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-352f0561cee9e6c6",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "MACHINE AGE",
+      "url": "https://machineage.devpost.com/",
+      "organizer": "Paramam",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-ad9bcf2fc04aec15",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "InnovArt 2027: Art and Technology Hack Day",
+      "url": "https://innovart2027.devpost.com/",
+      "organizer": "Binnovative",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-b120c33ac2875182",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Syntax Summit",
+      "url": "https://syntax-summit.devpost.com/",
+      "organizer": "Student Organization",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-bb84a80f4e1874f9",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "url": "https://devwoc.devpost.com/",
+      "organizer": "Hackspire AI",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-db1908b871a71f00",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "12 days of AI",
+      "url": "https://12-days-of-ai.devpost.com/",
+      "organizer": "Westwood AI Club",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-5e52e22d9a764330",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HackTheCure",
+      "url": "https://hackthecure.devpost.com/",
+      "organizer": "HackTheCure",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-89d50bd1620c5bfd",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "NUS FinTech Summit 2027",
+      "url": "https://nus-fintech-summit-2027.devpost.com/",
+      "organizer": "NUS Fintech Society",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-edd560b1c4d244c1",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "organizer": "CodeTheCure",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-80d00aa9027c340a",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "organizer": "Open Health AI Collective",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-105523cecd2b4dc0",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "CrackleHacks",
+      "url": "https://cracklehacks.devpost.com/",
+      "organizer": "Hyperlattice",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-c9fcb0463eca179b",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "BeyondTomorrow Summit",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "organizer": "beyond Tomorrow Summit",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-bcc131d5f17405a1",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HACKRISE'26",
+      "url": "https://hackrise-26.devpost.com/",
+      "organizer": "Mulearn MBCCET ",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-98e35c7291350dcd",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "AGENTRA 2K26",
+      "url": "https://agentra-2k26.devpost.com/",
+      "organizer": "Innovation Hacks",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-c848d8c250858afe",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "VentureForge: Winter Break Startup Challenge",
+      "url": "https://ventureforge.devpost.com/",
+      "organizer": "GlobalInnovationLeague",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-d046c2f4394f8da8",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "unihacks",
+      "url": "https://unihacks-youth.devpost.com/",
+      "organizer": "VidOpt LLC",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-43f468230710b132",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "AQX Sports Analytics Data Bowl 5.0",
+      "url": "https://aqxanalyticsfive.devpost.com/",
+      "organizer": "Devpost",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-b551b5f230a4142b",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
+      "url": "https://phystech2027.devpost.com/",
+      "organizer": "Binnovative",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-5692abf658d54403",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "JanHacks™ 2027",
+      "url": "https://janhacks-2027.devpost.com/",
+      "organizer": "JanHacks",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-a177e69612753bec",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Steel City Codes Healthcare Hackathon",
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "organizer": "Steel City Codes",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-9330334b108f1202",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "UEC BuildFest",
+      "url": "https://uec-buildfest.devpost.com/",
+      "organizer": "not yet",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-f135886e1754d889",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Marina Winter STEM Challenge 2027",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "organizer": "Hack Club Marina Chapter",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-4fb0f14581cf83ee",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "New years goal hackothon",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "organizer": "shrimat koti",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-48d963167982c469",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "CSC Kickstartathon",
+      "url": "https://csc-kickstartathon.devpost.com/",
+      "organizer": "The Webb Schools CSC",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "devpost.com-aef9cbb6dcb42ff4",
+      "source": "devpost.com",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "BrébeufHx 10.0",
+      "url": "https://brebeufhackathon.com/",
+      "organizer": "BrébeufHx 10.0",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Montreal, Quebec",
+      "zone": "unknown",
+      "start": "2027-01-08T21:30:00Z",
+      "end": "2027-01-09T23:30:00Z",
+      "id": "mlh-season-b600cbafeffd3148",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Hack Canada 2027",
+      "url": "https://hackcanada.org",
+      "organizer": "Hack Canada 2027",
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Toronto, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-08T22:00:00Z",
+      "end": "2027-01-10T22:00:00Z",
+      "id": "mlh-season-eab185237d856bf2",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "SheHacks+ 11",
+      "url": "https://www.shehacks.ca/",
+      "organizer": "SheHacks+ 11",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "London, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-08T22:00:00Z",
+      "end": "2027-01-10T20:00:00Z",
+      "id": "mlh-season-fb4bbaef4d6586ea",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "DeltaHacks",
+      "url": "https://www.deltahacks.com/",
+      "organizer": "DeltaHacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Hamilton, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-09T13:00:00Z",
+      "end": "2027-01-10T23:00:00Z",
+      "id": "mlh-season-93037edbaf85e51f",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "DeFy'27",
+      "url": "https://defy.daocommunity.in",
+      "organizer": "DeFy'27",
+      "tags": [
+        "software"
+      ],
+      "region": "apac",
+      "mode": "offline",
+      "venue": "Chennai, Tamil Nadu",
+      "zone": "unknown",
+      "start": "2027-01-09T13:30:00Z",
+      "end": "2027-01-10T21:00:00Z",
+      "id": "mlh-season-1a6a122cb9008024",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "SB Hacks XIII",
+      "url": "https://sbhacks.com/",
+      "organizer": "SB Hacks XIII",
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Isla Vista, CA",
+      "zone": "unknown",
+      "start": "2027-01-09T13:30:00Z",
+      "end": "2027-01-10T17:00:00Z",
+      "id": "mlh-season-b984847276ac053d",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Techacks 5.0",
+      "url": "https://techacks.tech",
+      "organizer": "Techacks 5.0",
+      "tags": [
+        "software"
+      ],
+      "region": "apac",
+      "mode": "offline",
+      "venue": "Rajpura, Punjab",
+      "zone": "unknown",
+      "start": "2027-01-15T13:00:00Z",
+      "end": "2027-01-16T20:00:00Z",
+      "id": "mlh-season-7b1343a2aa51854d",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "UofTHacks",
+      "url": "https://uofthacks.com/",
+      "organizer": "UofTHacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Toronto, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-15T22:00:00Z",
+      "end": "2027-01-17T19:00:00Z",
+      "id": "mlh-season-911fbbd4e0fb6224",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "uOttaHack 9",
+      "url": "https://2027.uottahack.ca/",
+      "organizer": "uOttaHack 9",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Ottawa, Ontario ",
+      "zone": "unknown",
+      "start": "2027-01-15T22:00:00Z",
+      "end": "2027-01-17T21:30:00Z",
+      "id": "mlh-season-65097163243fa93f",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Cruzhacks",
+      "url": "https://cruzhacks.com",
+      "organizer": "Cruzhacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Santa Cruz, California",
+      "zone": "unknown",
+      "start": "2027-01-15T22:00:00Z",
+      "end": "2027-01-17T20:00:00Z",
+      "id": "mlh-season-dede9d3ff2ce6a00",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "DragonHacks",
+      "url": "https://dragonhacks.xyz",
+      "organizer": "DragonHacks",
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Philadelphia, Pennsylvania",
+      "zone": "unknown",
+      "start": "2027-01-16T01:11:11Z",
+      "end": "2027-01-17T20:00:00Z",
+      "id": "mlh-season-e1490d974038a05f",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "DataHacks",
+      "url": "https://datahacks.ds3ucsd.com",
+      "organizer": "DataHacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "La Jolla, California",
+      "zone": "unknown",
+      "start": "2027-01-16T13:00:00Z",
+      "end": "2027-01-17T23:30:00Z",
+      "id": "mlh-season-a6f5f2eccdd743ab",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "McHacks 14",
+      "url": "https://mchacks.ca/",
+      "organizer": "McHacks 14",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Montreal, Quebec",
+      "zone": "unknown",
+      "start": "2027-01-16T13:30:00Z",
+      "end": "2027-01-17T23:30:00Z",
+      "id": "mlh-season-f6a6e76de5ddf200",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "nwHacks",
+      "url": "https://nwhacks.io/",
+      "organizer": "nwHacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Vancouver, British Columbia",
+      "zone": "unknown",
+      "start": "2027-01-16T14:00:00Z",
+      "end": "2027-01-17T23:00:00Z",
+      "id": "mlh-season-c99821fd463ff748",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "QWER Hacks",
+      "url": "https://www.qwerhacks.com/",
+      "organizer": "QWER Hacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Los Angeles, CA",
+      "zone": "unknown",
+      "start": "2027-01-16T14:00:00Z",
+      "end": "2027-01-17T23:59:59Z",
+      "id": "mlh-season-4b8897a47b49bf9a",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HackBI X",
+      "url": "https://hackbi.org/",
+      "organizer": "HackBI X",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Alexandria, Virginia",
+      "zone": "unknown",
+      "start": "2027-01-16T14:00:00Z",
+      "end": "2027-01-17T17:15:00Z",
+      "id": "mlh-season-e153e61d5e7a19c0",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "LNMHacks 9.0",
+      "url": "https://lnmhacks.live",
+      "organizer": "LNMHacks 9.0",
+      "tags": [
+        "software"
+      ],
+      "region": "apac",
+      "mode": "offline",
+      "venue": "Jaipur, Rajasthan",
+      "zone": "unknown",
+      "start": "2027-01-22T16:30:00Z",
+      "end": "2027-01-24T23:59:59Z",
+      "id": "mlh-season-17cc3b4c7539ba0d",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Hoya Hacks",
+      "url": "https://www.hoyahacks.com/",
+      "organizer": "Hoya Hacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Washington, DC",
+      "zone": "unknown",
+      "start": "2027-01-22T22:00:00Z",
+      "end": "2027-01-24T18:00:00Z",
+      "id": "mlh-season-9be8456fbdddc49d",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Boilermake XIV",
+      "url": "https://boilermake.org/",
+      "organizer": "Boilermake XIV",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "West Lafayette, Indiana",
+      "zone": "unknown",
+      "start": "2027-01-22T22:00:00Z",
+      "end": "2027-01-24T21:00:00Z",
+      "id": "mlh-season-d0a91b2c227431ba",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "TechNova",
+      "url": "https://itstechnova.org/",
+      "organizer": "TechNova",
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Waterloo, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-22T23:00:00Z",
+      "end": "2027-01-24T21:00:00Z",
+      "id": "mlh-season-47478fee24b3c07f",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Innerve 11.0",
+      "url": "https://www.innerve.tech/",
+      "organizer": "Innerve 11.0",
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "region": "apac",
+      "mode": "offline",
+      "venue": "Pune, maharashtra",
+      "zone": "unknown",
+      "start": "2027-01-29T14:00:00Z",
+      "end": "2027-01-30T23:59:59Z",
+      "id": "mlh-season-d3e80d2f78d98a3d",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "ElleHacks",
+      "url": "https://ellehacks.com/",
+      "organizer": "ElleHacks",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "North York, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-29T20:30:00Z",
+      "end": "2027-01-31T19:00:00Z",
+      "id": "mlh-season-f1584d0afdf1d47e",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "QHacks",
+      "url": "https://qhacks.io",
+      "organizer": "QHacks",
+      "tags": [
+        "software",
+        "hardware"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Kingston, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-29T22:00:00Z",
+      "end": "2027-01-31T20:00:00Z",
+      "id": "mlh-season-c5b3e1b302fca6fe",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HackHive",
+      "url": "https://www.hackhive.ca/",
+      "organizer": "HackHive",
+      "tags": [
+        "software"
+      ],
+      "region": "na",
+      "mode": "offline",
+      "venue": "Oshawa, Ontario",
+      "zone": "unknown",
+      "start": "2027-01-29T23:30:00Z",
+      "end": "2027-01-31T21:00:00Z",
+      "id": "mlh-season-43a8d40af2b580fc",
+      "source": "mlh-season",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Global Power Platform & Agent Bootcamp Polish Edition Online 2027",
+      "url": "https://sessionize.com/gppb2027pl/",
+      "organizer": "Global Power Platform & Agent Bootcamp Polish Edition Online 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "id": "dev-events-33f22469961843f5",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "POSETTE: An Event for Postgres 2027",
+      "url": "https://sessionize.com/posette2027",
+      "organizer": "POSETTE: An Event for Postgres 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-03-30",
+      "end": "2027-03-31",
+      "id": "dev-events-073506abe412d18a",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 FinOps 2027",
+      "url": "https://cfp.ninja/e/conf42-finops-2027",
+      "organizer": "Conf42 FinOps 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "id": "dev-events-84270f43a1c23e46",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Cyber Resilience & Recovery Summit 2027",
+      "url": "https://sessionize.com/cyber-resilience-recovery-summit",
+      "organizer": "Cyber Resilience & Recovery Summit 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "id": "dev-events-652482aca47845ef",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference",
+      "url": "https://sessionize.com/open-nexus-china-2027/",
+      "organizer": "Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference",
+      "tags": [
+        "software"
+      ],
+      "region": "cn",
+      "mode": "unknown",
+      "venue": "Shanghai (China)",
+      "zone": "unknown",
+      "start": "2027-05-12",
+      "end": "2027-05-13",
+      "id": "dev-events-df63d92bf8b93b01",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Tenerife Winter Sessions 2027",
+      "url": "https://sessionize.com/tenerife-winter-sessions-2027/",
+      "organizer": "Tenerife Winter Sessions 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "id": "dev-events-45cee478d7de14c4",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Software Factory 2027",
+      "url": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+      "organizer": "Conf42 Software Factory 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "id": "dev-events-d9a56ce8c580e80b",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Qualicon 2027",
+      "url": "https://gamequality.org/qualicon/call-for-submissions/",
+      "organizer": "Qualicon 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-05-19",
+      "end": "2027-05-20",
+      "id": "dev-events-1f5fe130e3ce7ca3",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Azure AI Connect Online 2027",
+      "url": "https://sessionize.com/azure-ai-connect-2027/",
+      "organizer": "Azure AI Connect Online 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-03-02",
+      "end": "2027-03-05",
+      "id": "dev-events-6d0acc6c41fb35f9",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Site Reliability Engineering (SRE) 2027",
+      "url": "https://cfp.ninja/e/conf42-sre-2027",
+      "organizer": "Conf42 Site Reliability Engineering (SRE) 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "id": "dev-events-ad4f140936a7c2f8",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "AWS Community Day Australia Online 2027",
+      "url": "https://sessionize.com/acdau-2027-online/",
+      "organizer": "AWS Community Day Australia Online 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "id": "dev-events-c944d3ca8011d52b",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Global Power Platform & Agent Bootcamp Online 2027",
+      "url": "https://sessionize.com/gppb-2027-caba/",
+      "organizer": "Global Power Platform & Agent Bootcamp Online 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "id": "dev-events-21de16a440b58522",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 DevSecOps 2027",
+      "url": "https://cfp.ninja/e/conf42-devsecops-2027",
+      "organizer": "Conf42 DevSecOps 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "id": "dev-events-82ef251579f183dd",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Tech Tactics in Education Spring 2027",
+      "url": "https://sessionize.com/tech-tactics-in-education-spring-2027",
+      "organizer": "Tech Tactics in Education Spring 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-05-04",
+      "end": "2027-05-04",
+      "id": "dev-events-398e69ce4bfc536c",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Infrastructure as Code 2027",
+      "url": "https://cfp.ninja/e/conf42-iac-2027",
+      "organizer": "Conf42 Infrastructure as Code 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-04-08",
+      "end": "2027-04-08",
+      "id": "dev-events-b3a050ec62a45081",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Tokenomics 2027",
+      "url": "https://cfp.ninja/e/conf42-tokenomics-2027",
+      "organizer": "Conf42 Tokenomics 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-04-22",
+      "end": "2027-04-22",
+      "id": "dev-events-ad917aa602713289",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Agent DLC 2027",
+      "url": "https://cfp.ninja/e/conf42-agentdlc-2027",
+      "organizer": "Conf42 Agent DLC 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-05-13",
+      "end": "2027-05-13",
+      "id": "dev-events-886190240a4b5a11",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Database DevOps 2027",
+      "url": "https://cfp.ninja/e/conf42-dbd-2027",
+      "organizer": "Conf42 Database DevOps 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-05-27",
+      "end": "2027-05-27",
+      "id": "dev-events-2698ed311b54a8c3",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 AI Governance 2027",
+      "url": "https://cfp.ninja/e/conf42-aigovernance-2027",
+      "organizer": "Conf42 AI Governance 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-06-10",
+      "end": "2027-06-10",
+      "id": "dev-events-c2cff1e9f4eb24b4",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Feature Flags 2027",
+      "url": "https://cfp.ninja/e/conf42-featureflags-2027",
+      "organizer": "Conf42 Feature Flags 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-06-24",
+      "end": "2027-06-24",
+      "id": "dev-events-c140f9843f44e031",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Software Supply Chain Security 2027",
+      "url": "https://cfp.ninja/e/conf42-supplychain-2027",
+      "organizer": "Conf42 Software Supply Chain Security 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-08-19",
+      "end": "2027-08-19",
+      "id": "dev-events-d9916f487eb32618",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 AI Evals 2027",
+      "url": "https://cfp.ninja/e/conf42-aievals-2027",
+      "organizer": "Conf42 AI Evals 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-09-09",
+      "end": "2027-09-09",
+      "id": "dev-events-1b6484ae4425bb0a",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 AI Agents 2027",
+      "url": "https://cfp.ninja/e/conf42-agents-2027",
+      "organizer": "Conf42 AI Agents 2027",
+      "tags": [
+        "software",
+        "ai"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-09-23",
+      "end": "2027-09-23",
+      "id": "dev-events-80fd546a5c649e52",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Context Engineering 2027",
+      "url": "https://cfp.ninja/e/conf42-context-2027",
+      "organizer": "Conf42 Context Engineering 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-10-14",
+      "end": "2027-10-14",
+      "id": "dev-events-88a0df35b6525c47",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Platform Engineering 2027",
+      "url": "https://cfp.ninja/e/conf42-platform-2027",
+      "organizer": "Conf42 Platform Engineering 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-11-18",
+      "end": "2027-11-18",
+      "id": "dev-events-096d8790e6792775",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Software Delivery 2027",
+      "url": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+      "organizer": "Conf42 Software Delivery 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-12-02",
+      "end": "2027-12-02",
+      "id": "dev-events-b01a3dc06e7b56e3",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Conf42 Chaos Engineering 2027",
+      "url": "https://cfp.ninja/e/conf42-chaos-2027",
+      "organizer": "Conf42 Chaos Engineering 2027",
+      "tags": [
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "Online",
+      "zone": "unknown",
+      "start": "2027-12-16",
+      "end": "2027-12-16",
+      "id": "dev-events-cb5975f426eb662e",
+      "source": "dev-events",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Work Smarter: Master Microsoft Copilot and Future-Proof Your Career",
+      "url": "https://aiforall.hkstp.org/Master_Microsoft_copilot.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Science Park",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "id": "hk-ai-d67054105d40cf35",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "AI Developer Community: Hello World – First Meetup",
+      "url": "https://aiforall.hkstp.org/Hello_world_first_meetup.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "InnoCentre, Kowloon Tong",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "id": "hk-ai-27faaa0a07a3e3a6",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Technical Skill Workshop on Robotics and Physical AI: Navigating the Sim-to-Real Gap",
+      "url": "https://aiforall.hkstp.org/Technical_skill_workshop.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai",
+        "robotics",
+        "hardware"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Idea Lab, 1/F, Building 5W, 5 Science Park West Avenue, Hong Kong Science Park, Shatin, New Territories",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "id": "hk-ai-a21dfc657e4d2c47",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Understudio (OPC/Startup) Build an AI-Native Company: Hands-on Workshop Series",
+      "url": "https://aiforall.hkstp.org/Understudio_Build_AI_Native_company.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Science Park",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "id": "hk-ai-0d6a60429fda2327",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Build Your AI Assistant: Practical Tips for Efficient Work That Everyone Needs",
+      "url": "https://aiforall.hkstp.org/Build_your_AI_assistant.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Science Park",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "id": "hk-ai-d478b6c070247018",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Tencent FDE Foundation: From Business Problem to AI Agent",
+      "url": "https://aiforall.hkstp.org/Tencent_FDE_Foundation.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Science Park",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "id": "hk-ai-bc4ba0fcaf4037e3",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Unitree EDU Robot Secondary Development Workshop",
+      "url": "https://aiforall.hkstp.org/Unitree_EDU_Robot_Secondary_Development.html",
+      "organizer": "HKSTP",
+      "tags": [
+        "ai",
+        "robotics",
+        "hardware"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Science Park",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "id": "hk-ai-09666fd870069a77",
+      "source": "hk-ai",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "闻信第29届广告新科技深圳春交会暨广告、喷绘图文及数码印花、LED、智慧显示及数字标牌、专业灯光音响展",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "广州闻信展览服务有限公司",
+      "tags": [
+        "hardware"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-02-21",
+      "end": "2027-02-23",
+      "id": "szcec-c473d0002cfa0418",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "深圳国际消费类电子及家用电器展",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "广东潮域科技有限公司",
+      "tags": [
+        "hardware"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-03-30",
+      "end": "2027-04-02",
+      "id": "szcec-26af14e8deb8f6dd",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "FAIR plus2027机器人全产业链接会",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "深圳凡沛会展有限公司",
+      "tags": [
+        "hardware",
+        "robotics"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-04-21",
+      "end": "2027-04-23",
+      "id": "szcec-945fe74c3c476a4a",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "2027全球人工智能终端展 第七届深圳国际人工智能展览会",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "深圳市人工智能行业协会",
+      "tags": [
+        "hardware",
+        "ai"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-05-13",
+      "end": "2027-05-15",
+      "id": "szcec-23e12a5e0134260e",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "第五届深圳国际眼镜业博览会暨2027全球人工智能眼镜展",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "深圳市企业服务集团龙岗企业服务有限公司",
+      "tags": [
+        "hardware",
+        "ai"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-06-16",
+      "end": "2027-06-18",
+      "id": "szcec-f0c30d206508c55e",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "2027深圳国际智能安防、智能家居展览会/全球物联网大会暨全球消费电子展览会",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "深圳振华展览有限公司",
+      "tags": [
+        "hardware"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-06-23",
+      "end": "2027-06-25",
+      "id": "szcec-8193d760e70bd92b",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "第二十一届中国 国际社会公共安全博览会、2027全球智能经济与数字产业博览会",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "organizer": "深圳市安博会展有限公司",
+      "tags": [
+        "hardware"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳会展中心（福田）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-10-28",
+      "end": "2027-10-31",
+      "id": "szcec-8682f550b771fb5f",
+      "source": "szcec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Civil Engineering Departmental Seminar - Rigid Inclusion Systems in Ground Improvement Practice",
+      "url": "https://calendar.hkust.edu.hk/events/civil-engineering-departmental-seminar-rigid-inclusion-systems-ground-improvement-practice",
+      "organizer": "Department of Civil & Environmental Engineering",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 3574 (Lift 27/28), Conference Room, Civil Engineering, Academic Building, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "id": "hkust-b4fc8673863c4964",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Civil Engineering Departmental Seminar - Unequal records and unequal protection call for hazard-specific adaptation",
+      "url": "https://calendar.hkust.edu.hk/events/civil-engineering-departmental-seminar-unequal-records-and-unequal-protection-call-hazard",
+      "organizer": "Department of Civil & Environmental Engineering",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 3574 (Lift 27/28), Conference Room, Civil Engineering, Academic Building, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "id": "hkust-0606efcbaecf8304",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Department of Industrial Engineering & Decision Analytics [Joint IEDA/ISOM seminar] - Novel Perspective for Acceleration and Its Extension to Bregman First-Order Methods",
+      "url": "https://calendar.hkust.edu.hk/events/department-industrial-engineering-decision-analytics-joint-iedaisom-seminar-novel",
+      "organizer": "Department of Industrial Engineering & Decision Analytics; Department of Information Systems, Business Statistics & Operations Management",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 5583 (lift 29-30)",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "id": "hkust-86e7f94ea1812f54",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Department of Chemical and Biological Engineering Seminar - Tissue-Adaptive Semiconductors and Electronics",
+      "url": "https://calendar.hkust.edu.hk/events/department-chemical-and-biological-engineering-seminar-tissue-adaptive-semiconductors-and",
+      "organizer": "Department of Chemical & Biological Engineering",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Rm 5583 (near Lift 29/30), Academic Building, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "id": "hkust-5e711fb535af377d",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Department of Mathematics - Seminar on Financial Mathematics - Revisiting the Foundations of Statistical Learning: Beyond Rademacher Complexities",
+      "url": "https://calendar.hkust.edu.hk/events/department-mathematics-seminar-financial-mathematics-revisiting-foundations-statistical",
+      "organizer": "Department of Mathematics",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 4504 (near Lift 25/26)",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "id": "hkust-a9555aa79a17e197",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "IAS Distinguished Lecture - Quasi-Particle Hydrodynamics",
+      "url": "https://calendar.hkust.edu.hk/events/ias-distinguished-lecture-quasi-particle-hydrodynamics",
+      "organizer": "HKUST Jockey Club Institute for Advanced Study",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Leung Yat Sing Lecture Theater (LT-F), Academic Building, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "id": "hkust-222b33ea42c78fca",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "IAS Focused Program - Chirality at Nanoscale",
+      "url": "https://calendar.hkust.edu.hk/events/ias-focused-program-chirality-nanoscale",
+      "organizer": "HKUST Jockey Club Institute for Advanced Study; Department of Chemistry; School of Science",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "HKUST Jockey Club Institute for Advanced Study, Lo Ka Chung Building, Lee Shau Kee Campus, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-06",
+      "end": "2027-01-08",
+      "id": "hkust-f331948cd75b0ed0",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "BioCRF New Service: Introduction of Targeted Metabolomics Mass Spectrometry Service",
+      "url": "https://calendar.hkust.edu.hk/events/biocrf-new-service-introduction-targeted-metabolomics-mass-spectrometry-service",
+      "organizer": "Biosciences Central Research Facility (CWB)",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 4502 (Lift 25,26), Academic Building",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "id": "hkust-c53431f1459b9403",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Academy for Bright Future Young Engineers 10-Year Anniversary Symposium - Empowering Youth: The Next Decades of STEM Education",
+      "url": "https://calendar.hkust.edu.hk/events/academy-bright-future-young-engineers-10-year-anniversary-symposium-empowering-youth-next",
+      "organizer": "Academy for Bright Future Young Engineers",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "LT-B, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "id": "hkust-f25e6f51bb7b3abe",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Agentic AI for Physical and Virtual Worlds Beyond AI Capabilities: What Can We Build Next?",
+      "url": "https://calendar.hkust.edu.hk/events/agentic-ai-physical-and-virtual-worlds-beyond-ai-capabilities-what-can-we-build-next",
+      "organizer": "Division of Integrative Systems & Design",
+      "tags": [
+        "research",
+        "ai",
+        "agent",
+        "robotics"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 2404",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "id": "hkust-7f75a0d6f1c65425",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Bridging Length Scales in 2D Semiconductor Manufacturing through Programmable Chemistry and Interfaces",
+      "url": "https://calendar.hkust.edu.hk/events/bridging-length-scales-2d-semiconductor-manufacturing-through-programmable-chemistry-and",
+      "organizer": "Department of Materials",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Room 4568 (Lift 27-28)",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "id": "hkust-df6a12f5ec0fedca",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "IAS Distinguished Lecture - What Powered the Rapid Growth of 2026 Super El Niño?",
+      "url": "https://calendar.hkust.edu.hk/events/ias-distinguished-lecture-what-powered-rapid-growth-2026-super-el-nino",
+      "organizer": "HKUST Jockey Club Institute for Advanced Study",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Leung Yat Sing Lecture Theater (LT-F), Academic Building, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "id": "hkust-2e0a51bea5a92455",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "HKUST Engineering Alumni Homecoming Day 2027",
+      "url": "https://calendar.hkust.edu.hk/events/hkust-engineering-alumni-homecoming-day-2027",
+      "organizer": "Office of the Dean of Engineering",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "Atrium & Engineering Commons, HKUST",
+      "zone": "Asia/Hong_Kong",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "id": "hkust-b85de0983d9f6952",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Connect Ambassador for Community Engagement (Connect ACE) 2026-27",
+      "url": "https://calendar.hkust.edu.hk/events/connect-ambassador-community-engagement-connect-ace-2026-27",
+      "organizer": "HKUST Connect; Habits, Mindsets, & Wellness Programs",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "HKUST Campus",
+      "zone": "Asia/Hong_Kong",
+      "start": "2026-08-04",
+      "end": "2027-04-21",
+      "id": "hkust-d257fa98cce75a5b",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Reel Good 2026-27",
+      "url": "https://calendar.hkust.edu.hk/events/reel-good-2026-27",
+      "organizer": "HKUST Connect",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "HKUST Campus",
+      "zone": "Asia/Hong_Kong",
+      "start": "2026-08-05",
+      "end": "2027-04-20",
+      "id": "hkust-a3033f18b010dee5",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "STITCH — Students Together Interweaving Threads for Community Health",
+      "url": "https://calendar.hkust.edu.hk/events/stitch-students-together-interweaving-threads-community-health",
+      "organizer": "HKUST Connect",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "offline",
+      "venue": "HKUST Campus",
+      "zone": "Asia/Hong_Kong",
+      "start": "2026-09-24",
+      "end": "2027-04-22",
+      "id": "hkust-b9f35da205cdb3b1",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Call for Proposals - HKUST–Li Ning Joint Laboratory for Sports Science and Technologies Research Funding Scheme",
+      "url": "https://calendar.hkust.edu.hk/events/call-proposals-hkust-li-ning-joint-laboratory-sports-science-and-technologies-research",
+      "organizer": "HKUST- Li-Ning Joint Laboratory for Sports Science and Technologies",
+      "tags": [
+        "research"
+      ],
+      "region": "hk",
+      "mode": "unknown",
+      "venue": "",
+      "zone": "Asia/Hong_Kong",
+      "id": "hkust-a435931f55f73cbd",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "YDC Dare To Change Business Pitch Competition",
+      "url": "https://calendar.hkust.edu.hk/events/ydc-dare-change-business-pitch-competition",
+      "organizer": "Youth Development Commission",
+      "tags": [
+        "startup",
+        "business"
+      ],
+      "region": "hk",
+      "mode": "unknown",
+      "venue": "",
+      "zone": "Asia/Hong_Kong",
+      "id": "hkust-d41b6f9867fc9705",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "全国大学生电子商务 “ 创新、创意及创业 ” 挑战赛（简称三创赛）",
+      "url": "https://calendar.hkust.edu.hk/events/quanguodaxueshengdianzishangwuchuangxinchuangyijichuangyetiaozhansaijianchengsanchuangsai",
+      "organizer": "全国电子商务产教融合创新联盟",
+      "tags": [
+        "startup"
+      ],
+      "region": "hk",
+      "mode": "unknown",
+      "venue": "",
+      "zone": "Asia/Hong_Kong",
+      "id": "hkust-d734f0a8e813f019",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "OPC BUILD Program",
+      "url": "https://calendar.hkust.edu.hk/events/opc-build-program",
+      "organizer": "HKSTP",
+      "tags": [
+        "startup",
+        "ai"
+      ],
+      "region": "hk",
+      "mode": "unknown",
+      "venue": "",
+      "zone": "Asia/Hong_Kong",
+      "id": "hkust-2274a3b685be62fa",
+      "source": "hkust",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "GBA Pre-CHI 2027 · 粤港澳大湾区 CHI 会前论坛",
+      "url": "https://gbahci.com/prechi2027/",
+      "organizer": "Greater Bay ACM SIGCHI Chapter",
+      "tags": [
+        "hci",
+        "ux",
+        "design",
+        "research"
+      ],
+      "region": "hk",
+      "mode": "unknown",
+      "venue": "PolyU",
+      "zone": "Asia/Hong_Kong",
+      "id": "gba-hci-5313e5bf17148de8",
+      "source": "gba-hci",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "NVIDIA Isaac 的机器人开发实战营",
+      "url": "https://www.szpu.edu.cn/info/1392/24134.htm",
+      "organizer": "深圳职业技术大学",
+      "tags": [
+        "ai",
+        "robotics",
+        "hardware",
+        "software"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳职业技术大学",
+      "zone": "Asia/Shanghai",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "id": "szpu-a6f9d88893b9cb21",
+      "source": "szpu",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "ROBOTECH 2027 智能机器人博览会",
+      "url": "https://www.robotechasia.com/zh-cn/about/zhgl.html",
+      "organizer": "励展（深圳）展览有限公司",
+      "tags": [
+        "ai",
+        "robotics",
+        "hardware"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳国际会展中心（宝安）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-10-27",
+      "end": "2027-10-29",
+      "id": "robotech-5313e5bf17148de8",
+      "source": "robotech",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "IOTE 2027 深圳国际物联网展",
+      "url": "https://www.iotexpo.com.cn/sz/HTMLIntro",
+      "organizer": "IOTE",
+      "tags": [
+        "ai",
+        "hardware",
+        "embedded",
+        "electronics"
+      ],
+      "region": "sz",
+      "mode": "offline",
+      "venue": "深圳国际会展中心（宝安）",
+      "zone": "Asia/Shanghai",
+      "start": "2027-09-01",
+      "end": "2027-09-03",
+      "id": "iote-5313e5bf17148de8",
+      "source": "iote",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "Google Summer of Code 2027",
+      "url": "https://developers.google.com/open-source/gsoc/timeline",
+      "organizer": "Google",
+      "tags": [
+        "oss",
+        "software"
+      ],
+      "region": "global",
+      "mode": "online",
+      "venue": "",
+      "zone": "unknown",
+      "id": "gsoc-5313e5bf17148de8",
+      "source": "gsoc",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "ICML 2027 · International Conference on Machine Learning",
+      "url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "organizer": "ICML",
+      "tags": [
+        "ai",
+        "ml",
+        "research"
+      ],
+      "region": "global",
+      "mode": "offline",
+      "venue": "Rio de Janeiro, Brazil",
+      "zone": "unknown",
+      "start": "2027-07-31",
+      "end": "2027-08-06",
+      "id": "icml-5313e5bf17148de8",
+      "source": "icml",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "title": "un Design Award 2027 · Season 1",
+      "url": "https://www.undesignawards.com/about/index.html",
+      "organizer": "un Design Award",
+      "tags": [
+        "design",
+        "industrial",
+        "product"
+      ],
+      "region": "global",
+      "mode": "unknown",
+      "venue": "",
+      "zone": "unknown",
+      "id": "un-design-1d68d87fce90905d",
+      "source": "un-design",
+      "verified": "2027-01-02T12:00:55+00:00"
     }
   ],
   "roles": [
@@ -406,7 +2666,7 @@
       "status": "open",
       "url": "https://fosdem.org/2027/practical/",
       "quote": "FOSDEM is free to attend. There is no registration. Just turn up!",
-      "verified": "2026-12-30T14:28:22+00:00",
+      "verified": "2027-01-02T12:00:31+00:00",
       "fee": 0,
       "walkin": true,
       "rules": [
@@ -432,7 +2692,7 @@
       "status": "open",
       "url": "https://fosdem.org/2027/news/call-for-volunteers/",
       "quote": "The first batch of shifts is open.",
-      "verified": "2026-12-30T14:28:25+00:00",
+      "verified": "2027-01-02T12:00:33+00:00",
       "apply": "https://volunteers.fosdem.org/tasks/",
       "note": "Friday build-up and Sunday cleanup",
       "method": "anchor"
@@ -447,7 +2707,7 @@
       "url": "https://fosdem.org/2027/news/call-for-main-track/",
       "quote": "The deadline for submissions is 16th November.",
       "deadline": "2026-11-16",
-      "verified": "2026-12-30T14:28:27+00:00",
+      "verified": "2027-01-02T12:00:35+00:00",
       "note": "The conference language is English.",
       "method": "anchor"
     },
@@ -461,7 +2721,7 @@
       "url": "https://fosdem.org/2027/news/call-for-stands/",
       "quote": "Submission deadline: October 31, 2026 (23:59 Brussels time, CET)",
       "deadline": "2026-10-31T23:59:00+01:00",
-      "verified": "2026-12-30T14:28:28+00:00",
+      "verified": "2027-01-02T12:00:37+00:00",
       "fee": 0,
       "note": "free stands to open-source projects",
       "method": "anchor"
@@ -472,11 +2732,11 @@
       "role": "exhibitor",
       "track": "Interactive Demos",
       "category": "showcase",
-      "status": "unknown",
+      "status": "open",
       "url": "https://chi2027.acm.org/authors/interactive-demos/",
-      "quote": "Thursday, January 21, 2027: Submission deadline",
+      "quote": "submission deadline 21 January 2027, Anywhere on Earth",
       "deadline": "2027-01-21T23:59:59-12:00",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:00:57+00:00",
       "apply": "https://new.precisionconference.com/",
       "review": true,
       "tags": [
@@ -495,16 +2755,30 @@
         {
           "axis": "project",
           "any": [
-            {"key": "existing", "value": "no"},
-            {"key": "novel", "value": "yes", "fix": true}
+            {
+              "key": "existing",
+              "value": "no"
+            },
+            {
+              "key": "novel",
+              "value": "yes",
+              "fix": true
+            }
           ],
           "quote": "as long as the demonstration adds a novel aspect to the existing work."
         },
         {
           "axis": "project",
           "any": [
-            {"key": "published", "value": "no"},
-            {"key": "history", "value": "yes", "fix": true}
+            {
+              "key": "published",
+              "value": "no"
+            },
+            {
+              "key": "history",
+              "value": "yes",
+              "fix": true
+            }
           ],
           "quote": "provide a publication history for previously published work"
         },
@@ -515,7 +2789,8 @@
           "stage": "accepted",
           "quote": "Accepted authors must present their work at the conference synchronously in-person."
         }
-      ]
+      ],
+      "method": "anchor"
     },
     {
       "id": "chi27-author-6",
@@ -523,18 +2798,19 @@
       "role": "author",
       "track": "Posters",
       "category": "academic",
-      "status": "unknown",
+      "status": "open",
       "url": "https://chi2027.acm.org/authors/posters/",
-      "quote": "Thursday, January 21, 2027: Submission deadline",
+      "quote": "submission deadline 21 January 2027, Anywhere on Earth",
       "deadline": "2027-01-21T23:59:59-12:00",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:01:00+00:00",
       "apply": "https://new.precisionconference.com/",
       "review": true,
       "mode": "hybrid",
       "materials": [
         "extended"
       ],
-      "note": "Accepted authors have the option to present on-site or remotely via a pre-recorded video."
+      "note": "Accepted authors have the option to present on-site or remotely via a pre-recorded video.",
+      "method": "anchor"
     },
     {
       "id": "chi27-competitor-7",
@@ -542,11 +2818,11 @@
       "role": "competitor",
       "track": "Student Research Competition",
       "category": "competition",
-      "status": "unknown",
+      "status": "open",
       "url": "https://chi2027.acm.org/authors/student-research-competition/",
-      "quote": "Thursday, January 21, 2027: Submission deadline",
+      "quote": "submission deadline 21 January 2027, Anywhere on Earth",
       "deadline": "2027-01-21T23:59:59-12:00",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:01:02+00:00",
       "apply": "https://new.precisionconference.com/",
       "review": true,
       "materials": [
@@ -560,7 +2836,7 @@
           "quote": "Student(s) must be currently enrolled in a university or college at the time of the initial submission deadline."
         }
       ],
-      "note": "The Student Research Competition submission deadline has passed."
+      "method": "anchor"
     },
     {
       "id": "chi27-workshop-8",
@@ -571,7 +2847,7 @@
       "status": "unknown",
       "url": "https://chi2027.acm.org/2026/09/24/chi-2027-workshops-whats-new/",
       "quote": "workshops are now open to all conference attendees",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:01:05+00:00",
       "rules": [
         {
           "axis": "formal",
@@ -585,7 +2861,9 @@
           "value": "yes",
           "quote": "Workshops are held in person"
         }
-      ]
+      ],
+      "note": "Around Thursday, February 11, 2027: participant submissions due (each workshop can set its own date)",
+      "method": "anchor"
     },
     {
       "id": "idea27-founder-9",
@@ -597,7 +2875,7 @@
       "url": "https://www.hkstp.org/en/programmes/ideation",
       "quote": "31 December 2026 9:00 AM to 14 January 2027 12:00 PM (Noon) GMT+8",
       "deadline": "2027-01-14T12:00:00+08:00",
-      "verified": "2026-12-30T14:28:31+00:00",
+      "verified": "2027-01-02T12:00:40+00:00",
       "opens": "2026-12-31T09:00:00+08:00",
       "apply": "https://www.hkstp.org/en/programmes/ideation",
       "note": "Have innovative idea supported by R&D and business planning",
@@ -637,7 +2915,7 @@
       "url": "https://developer.apple.com/swift-student-challenge/policy/",
       "quote": "February 28, 2027, at 11:59 p.m. PST",
       "deadline": "2027-02-28T23:59:00-08:00",
-      "verified": "2026-12-30T14:28:37+00:00",
+      "verified": "2027-01-02T12:00:45+00:00",
       "note": "Submissions are open February 8–28, 2027.",
       "ref": "https://developer.apple.com/swift-student-challenge/",
       "opens": "2027-02-08",
@@ -720,7 +2998,7 @@
       "status": "open",
       "url": "https://developer.apple.com/swift-student-challenge/",
       "quote": "Register for free Meet with Apple online sessions",
-      "verified": "2026-12-30T14:28:37+00:00",
+      "verified": "2027-01-02T12:00:45+00:00",
       "fee": 0,
       "start": "2027-01-14",
       "end": "2027-01-14",
@@ -737,7 +3015,7 @@
       "status": "open",
       "url": "https://developer.apple.com/swift-student-challenge/",
       "quote": "Register for free Meet with Apple online sessions",
-      "verified": "2026-12-30T14:28:37+00:00",
+      "verified": "2027-01-02T12:00:45+00:00",
       "fee": 0,
       "start": "2027-02-04",
       "end": "2027-02-04",
@@ -755,9 +3033,10 @@
       "url": "https://sessionize.com/ai-native-devcon-ldn-2027/",
       "quote": "Final close date: 30 April 2027.",
       "deadline": "2027-04-30T03:00:00+01:00",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:00:48+00:00",
       "apply": "https://sessionize.com/ai-native-devcon-ldn-2027/",
-      "note": "We especially want talks about agents and enablement"
+      "note": "We especially want talks about agents and enablement",
+      "method": "anchor"
     },
     {
       "id": "plat27-speaker-14",
@@ -769,14 +3048,15 @@
       "url": "https://sessionize.com/platformcon-virtual-2027/",
       "quote": "This CfP closes on February 7th.",
       "deadline": "2027-02-07T23:59:00+01:00",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:00:50+00:00",
       "apply": "https://sessionize.com/platformcon-virtual-2027/",
       "materials": [
         "talk",
         "description",
         "abstract"
       ],
-      "note": "Write an abstract that expands on your description"
+      "note": "Write an abstract that expands on your description",
+      "method": "anchor"
     },
     {
       "id": "os27-speaker-15",
@@ -788,9 +3068,10 @@
       "url": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
       "quote": "January 4, 2027 at 23:59 CET",
       "deadline": "2027-01-04T23:59:00+01:00",
-      "verified": "2026-12-30T14:26:08Z",
+      "verified": "2027-01-02T12:00:54+00:00",
       "apply": "https://opensearch.org/blog/bring-your-opensearch-story-to-berlin-the-opensearchcon-europe-2027-call-for-proposals-is-open/",
-      "note": "Selected speakers get complimentary registration."
+      "note": "Selected speakers get complimentary registration.",
+      "method": "anchor"
     },
     {
       "id": "mlh-author-16",
@@ -816,6 +3097,1863 @@
       "quote": "2026年12月1日",
       "deadline": "2026-12-01",
       "verified": "2026-12-30T14:26:08Z"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 11, 2026 - Jan 11, 2027",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "method": "feed",
+      "topics": "Machine Learning/AI, Web, Social Good",
+      "opens": "2026-11-11",
+      "deadline": "2027-01-11",
+      "apply": "https://cognizant-agenticweb.devpost.com/",
+      "id": "devpost.com-be2ea13778fe537d-competitor",
+      "event": "devpost.com-be2ea13778fe537d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 01, 2026 - Jan 25, 2027",
+      "url": "https://twilio.devpost.com/",
+      "method": "feed",
+      "topics": "Machine Learning/AI, Communication, Voice skills",
+      "opens": "2026-12-01",
+      "deadline": "2027-01-25",
+      "apply": "https://twilio.devpost.com/",
+      "id": "devpost.com-526ac0b1a306c35f-competitor",
+      "event": "devpost.com-526ac0b1a306c35f",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 17, 2026 - Jan 12, 2027",
+      "url": "https://cloud9.devpost.com/",
+      "method": "feed",
+      "topics": "Databases, Gaming, Machine Learning/AI",
+      "opens": "2026-11-17",
+      "deadline": "2027-01-12",
+      "apply": "https://cloud9.devpost.com/",
+      "id": "devpost.com-9dc3e3159d703697-competitor",
+      "event": "devpost.com-9dc3e3159d703697",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 19, 2026 - Jan 18, 2027",
+      "url": "https://cosmohacks.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Open Ended, Education",
+      "opens": "2026-12-19",
+      "deadline": "2027-01-18",
+      "apply": "https://cosmohacks.devpost.com/",
+      "id": "devpost.com-11e67ed6fd050f78-competitor",
+      "event": "devpost.com-11e67ed6fd050f78",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 18, 2026 - Mar 11, 2027",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "method": "feed",
+      "topics": "Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
+      "opens": "2026-12-18",
+      "deadline": "2027-03-11",
+      "apply": "https://nebiusaibuilderhackathon.devpost.com/",
+      "id": "devpost.com-a1f92ca090c262a9-competitor",
+      "event": "devpost.com-a1f92ca090c262a9",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 18, 2026 - Feb 01, 2027",
+      "url": "https://pico-space-program.devpost.com/",
+      "method": "feed",
+      "topics": "AR/VR, Machine Learning/AI, Web",
+      "opens": "2026-11-18",
+      "deadline": "2027-02-01",
+      "apply": "https://pico-space-program.devpost.com/",
+      "id": "devpost.com-2ea564a6225b177d-competitor",
+      "event": "devpost.com-2ea564a6225b177d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 14, 2026 - Jan 17, 2027",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "method": "feed",
+      "topics": "Open Ended",
+      "opens": "2026-12-14",
+      "deadline": "2027-01-17",
+      "apply": "https://syntax-hacks-2026.devpost.com/",
+      "id": "devpost.com-65dbc2d365678dbc-competitor",
+      "event": "devpost.com-65dbc2d365678dbc",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jul 16, 2026 - Jan 15, 2027",
+      "url": "https://code-for-humanity.devpost.com/",
+      "method": "feed",
+      "topics": "Education, Machine Learning/AI, Web",
+      "opens": "2026-07-16",
+      "deadline": "2027-01-15",
+      "apply": "https://code-for-humanity.devpost.com/",
+      "id": "devpost.com-cb733956cee90dd8-competitor",
+      "event": "devpost.com-cb733956cee90dd8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 22, 2026 - Jan 25, 2027",
+      "url": "https://learn-specs.devpost.com/",
+      "method": "feed",
+      "topics": "AR/VR, Machine Learning/AI, Design",
+      "opens": "2026-12-22",
+      "deadline": "2027-01-25",
+      "apply": "https://learn-specs.devpost.com/",
+      "id": "devpost.com-47ec0c4bbeda6108-competitor",
+      "event": "devpost.com-47ec0c4bbeda6108",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 08, 2026 - Jan 21, 2027",
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "method": "feed",
+      "topics": "AR/VR, Beginner Friendly, Machine Learning/AI",
+      "opens": "2026-12-08",
+      "deadline": "2027-01-21",
+      "apply": "https://hackthefashion-global-26.devpost.com/",
+      "id": "devpost.com-a88d4870d1e04368-competitor",
+      "event": "devpost.com-a88d4870d1e04368",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 03, 2026 - Feb 01, 2027",
+      "url": "https://hackout-branchout.devpost.com/",
+      "method": "feed",
+      "topics": "Quantum, Beginner Friendly, Social Good",
+      "opens": "2026-11-03",
+      "deadline": "2027-02-01",
+      "apply": "https://hackout-branchout.devpost.com/",
+      "id": "devpost.com-11ac916015b30b5b-competitor",
+      "event": "devpost.com-11ac916015b30b5b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 15, 2026 - Feb 15, 2027",
+      "url": "https://teens-in-ai.devpost.com/",
+      "method": "feed",
+      "topics": "Databases, Web, Beginner Friendly",
+      "opens": "2026-11-15",
+      "deadline": "2027-02-15",
+      "apply": "https://teens-in-ai.devpost.com/",
+      "id": "devpost.com-352f0561cee9e6c6-competitor",
+      "event": "devpost.com-352f0561cee9e6c6",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jan 01 - Mar 31, 2027",
+      "url": "https://machineage.devpost.com/",
+      "method": "feed",
+      "topics": "Machine Learning/AI",
+      "opens": "2027-01-01",
+      "deadline": "2027-03-31",
+      "apply": "https://machineage.devpost.com/",
+      "id": "devpost.com-ad9bcf2fc04aec15-competitor",
+      "event": "devpost.com-ad9bcf2fc04aec15",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Aug 23, 2026 - Jan 02, 2027",
+      "url": "https://innovart2027.devpost.com/",
+      "method": "feed",
+      "topics": "Music/Art, Beginner Friendly, Open Ended",
+      "opens": "2026-08-23",
+      "deadline": "2027-01-02",
+      "apply": "https://innovart2027.devpost.com/",
+      "id": "devpost.com-b120c33ac2875182-competitor",
+      "event": "devpost.com-b120c33ac2875182",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jul 18, 2026 - Jan 14, 2027",
+      "url": "https://syntax-summit.devpost.com/",
+      "method": "feed",
+      "topics": "DevOps, Machine Learning/AI, Robotic Process Automation",
+      "opens": "2026-07-18",
+      "deadline": "2027-01-14",
+      "apply": "https://syntax-summit.devpost.com/",
+      "id": "devpost.com-bb84a80f4e1874f9-competitor",
+      "event": "devpost.com-bb84a80f4e1874f9",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 02, 2026 - Jan 02, 2027",
+      "url": "https://devwoc.devpost.com/",
+      "method": "feed",
+      "topics": "Enterprise, Low/No Code, Productivity",
+      "opens": "2026-12-02",
+      "deadline": "2027-01-02",
+      "apply": "https://devwoc.devpost.com/",
+      "id": "devpost.com-db1908b871a71f00-competitor",
+      "event": "devpost.com-db1908b871a71f00",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 25, 2026 - Jan 14, 2027",
+      "url": "https://12-days-of-ai.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Machine Learning/AI, Open Ended",
+      "opens": "2026-12-25",
+      "deadline": "2027-01-14",
+      "apply": "https://12-days-of-ai.devpost.com/",
+      "id": "devpost.com-5e52e22d9a764330-competitor",
+      "event": "devpost.com-5e52e22d9a764330",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 27, 2026 - Jan 03, 2027",
+      "url": "https://hackthecure.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Health, Social Good",
+      "opens": "2026-12-27",
+      "deadline": "2027-01-03",
+      "apply": "https://hackthecure.devpost.com/",
+      "id": "devpost.com-89d50bd1620c5bfd-competitor",
+      "event": "devpost.com-89d50bd1620c5bfd",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 23, 2026 - Jan 12, 2027",
+      "url": "https://nus-fintech-summit-2027.devpost.com/",
+      "method": "feed",
+      "topics": "Fintech",
+      "opens": "2026-12-23",
+      "deadline": "2027-01-12",
+      "apply": "https://nus-fintech-summit-2027.devpost.com/",
+      "id": "devpost.com-edd560b1c4d244c1-competitor",
+      "event": "devpost.com-edd560b1c4d244c1",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 19, 2026 - Jan 06, 2027",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "method": "feed",
+      "topics": "Education, Health, Beginner Friendly",
+      "opens": "2026-12-19",
+      "deadline": "2027-01-06",
+      "apply": "https://codethecure-winter-hackathon.devpost.com/",
+      "id": "devpost.com-80d00aa9027c340a-competitor",
+      "event": "devpost.com-80d00aa9027c340a",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 10, 2026 - Jan 10, 2027",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Fintech, Machine Learning/AI",
+      "opens": "2026-12-10",
+      "deadline": "2027-01-10",
+      "apply": "https://ai-in-finance-investing.devpost.com/",
+      "id": "devpost.com-105523cecd2b4dc0-competitor",
+      "event": "devpost.com-105523cecd2b4dc0",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 20, 2026 - Jan 03, 2027",
+      "url": "https://cracklehacks.devpost.com/",
+      "method": "feed",
+      "topics": "Education, Gaming, Web",
+      "opens": "2026-12-20",
+      "deadline": "2027-01-03",
+      "apply": "https://cracklehacks.devpost.com/",
+      "id": "devpost.com-c9fcb0463eca179b-competitor",
+      "event": "devpost.com-c9fcb0463eca179b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 29, 2026 - Jan 03, 2027",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "method": "feed",
+      "topics": "Enterprise, Fintech, Health",
+      "opens": "2026-12-29",
+      "deadline": "2027-01-03",
+      "apply": "https://beyondtomorrow-summit.devpost.com/",
+      "id": "devpost.com-bcc131d5f17405a1-competitor",
+      "event": "devpost.com-bcc131d5f17405a1",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 29, 2026 - Jan 31, 2027",
+      "url": "https://hackrise-26.devpost.com/",
+      "method": "feed",
+      "topics": "DevOps, Machine Learning/AI, Web",
+      "opens": "2026-11-29",
+      "deadline": "2027-01-31",
+      "apply": "https://hackrise-26.devpost.com/",
+      "id": "devpost.com-98e35c7291350dcd-competitor",
+      "event": "devpost.com-98e35c7291350dcd",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 04, 2026 - Feb 12, 2027",
+      "url": "https://agentra-2k26.devpost.com/",
+      "method": "feed",
+      "topics": "Machine Learning/AI, Open Ended, Productivity",
+      "opens": "2026-12-04",
+      "deadline": "2027-02-12",
+      "apply": "https://agentra-2k26.devpost.com/",
+      "id": "devpost.com-c848d8c250858afe-competitor",
+      "event": "devpost.com-c848d8c250858afe",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 27, 2026 - Jan 03, 2027",
+      "url": "https://ventureforge.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Low/No Code, Social Good",
+      "opens": "2026-12-27",
+      "deadline": "2027-01-03",
+      "apply": "https://ventureforge.devpost.com/",
+      "id": "devpost.com-d046c2f4394f8da8-competitor",
+      "event": "devpost.com-d046c2f4394f8da8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 15, 2026 - Jan 25, 2027",
+      "url": "https://unihacks-youth.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Education, Social Good",
+      "opens": "2026-11-15",
+      "deadline": "2027-01-25",
+      "apply": "https://unihacks-youth.devpost.com/",
+      "id": "devpost.com-43f468230710b132-competitor",
+      "event": "devpost.com-43f468230710b132",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 20, 2026 - Jan 05, 2027",
+      "url": "https://aqxanalyticsfive.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Databases, Gaming",
+      "opens": "2026-12-20",
+      "deadline": "2027-01-05",
+      "apply": "https://aqxanalyticsfive.devpost.com/",
+      "id": "devpost.com-b551b5f230a4142b-competitor",
+      "event": "devpost.com-b551b5f230a4142b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Nov 04, 2026 - Jun 26, 2027",
+      "url": "https://phystech2027.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Health, Open Ended",
+      "opens": "2026-11-04",
+      "deadline": "2027-06-26",
+      "apply": "https://phystech2027.devpost.com/",
+      "id": "devpost.com-5692abf658d54403-competitor",
+      "event": "devpost.com-5692abf658d54403",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jan 01 - Mar 01, 2027",
+      "url": "https://janhacks-2027.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Design, Open Ended",
+      "opens": "2027-01-01",
+      "deadline": "2027-03-01",
+      "apply": "https://janhacks-2027.devpost.com/",
+      "id": "devpost.com-a177e69612753bec-competitor",
+      "event": "devpost.com-a177e69612753bec",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jan 01 - 15, 2027",
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Health, Machine Learning/AI",
+      "opens": "2027-01-01",
+      "deadline": "2027-01-15",
+      "apply": "https://scc-healthcare-hackathon.devpost.com/",
+      "id": "devpost.com-9330334b108f1202-competitor",
+      "event": "devpost.com-9330334b108f1202",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Dec 27, 2026 - Jan 20, 2027",
+      "url": "https://uec-buildfest.devpost.com/",
+      "method": "feed",
+      "topics": "Blockchain, Cybersecurity, Machine Learning/AI",
+      "opens": "2026-12-27",
+      "deadline": "2027-01-20",
+      "apply": "https://uec-buildfest.devpost.com/",
+      "id": "devpost.com-f135886e1754d889-competitor",
+      "event": "devpost.com-f135886e1754d889",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jan 01 - Mar 20, 2027",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Design, Open Ended",
+      "opens": "2027-01-01",
+      "deadline": "2027-03-20",
+      "apply": "https://marina-stem-winter-2027.devpost.com/",
+      "id": "devpost.com-4fb0f14581cf83ee-competitor",
+      "event": "devpost.com-4fb0f14581cf83ee",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jan 01 - 07, 2027",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "method": "feed",
+      "topics": "Education, Productivity, Social Good",
+      "opens": "2027-01-01",
+      "deadline": "2027-01-07",
+      "apply": "https://thanksgiving-code.devpost.com/",
+      "id": "devpost.com-48d963167982c469-competitor",
+      "event": "devpost.com-48d963167982c469",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "open",
+      "quote": "Jan 02 - Feb 01, 2027",
+      "url": "https://csc-kickstartathon.devpost.com/",
+      "method": "feed",
+      "topics": "Beginner Friendly, Social Good, Low/No Code",
+      "opens": "2027-01-02",
+      "deadline": "2027-02-01",
+      "apply": "https://csc-kickstartathon.devpost.com/",
+      "id": "devpost.com-aef9cbb6dcb42ff4-competitor",
+      "event": "devpost.com-aef9cbb6dcb42ff4",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 08 - 09",
+      "url": "https://brebeufhackathon.com/",
+      "method": "feed",
+      "topics": "Beginner",
+      "id": "mlh-season-b600cbafeffd3148-competitor",
+      "event": "mlh-season-b600cbafeffd3148",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 08 - 10",
+      "url": "https://hackcanada.org",
+      "method": "feed",
+      "topics": "Hardware",
+      "id": "mlh-season-eab185237d856bf2-competitor",
+      "event": "mlh-season-eab185237d856bf2",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 08 - 10",
+      "url": "https://www.shehacks.ca/",
+      "method": "feed",
+      "topics": "Diversity",
+      "target": "Women Only, Underrepresented genders in tech",
+      "id": "mlh-season-fb4bbaef4d6586ea-competitor",
+      "event": "mlh-season-fb4bbaef4d6586ea",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 09 - 10",
+      "url": "https://www.deltahacks.com/",
+      "method": "feed",
+      "id": "mlh-season-93037edbaf85e51f-competitor",
+      "event": "mlh-season-93037edbaf85e51f",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 09 - 10",
+      "url": "https://defy.daocommunity.in",
+      "method": "feed",
+      "id": "mlh-season-1a6a122cb9008024-competitor",
+      "event": "mlh-season-1a6a122cb9008024",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 09 - 10",
+      "url": "https://sbhacks.com/",
+      "method": "feed",
+      "topics": "Hardware",
+      "id": "mlh-season-b984847276ac053d-competitor",
+      "event": "mlh-season-b984847276ac053d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 15 - 16",
+      "url": "https://techacks.tech",
+      "method": "feed",
+      "topics": "AI, Beginner",
+      "id": "mlh-season-7b1343a2aa51854d-competitor",
+      "event": "mlh-season-7b1343a2aa51854d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 15 - 17",
+      "url": "https://uofthacks.com/",
+      "method": "feed",
+      "id": "mlh-season-911fbbd4e0fb6224-competitor",
+      "event": "mlh-season-911fbbd4e0fb6224",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 15 - 17",
+      "url": "https://2027.uottahack.ca/",
+      "method": "feed",
+      "id": "mlh-season-65097163243fa93f-competitor",
+      "event": "mlh-season-65097163243fa93f",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 15 - 17",
+      "url": "https://cruzhacks.com",
+      "method": "feed",
+      "topics": "AI, Beginner",
+      "id": "mlh-season-dede9d3ff2ce6a00-competitor",
+      "event": "mlh-season-dede9d3ff2ce6a00",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 16 - 17",
+      "url": "https://dragonhacks.xyz",
+      "method": "feed",
+      "topics": "Hardware, AI, Healthcare, Beginner, Cybersecurity",
+      "id": "mlh-season-e1490d974038a05f-competitor",
+      "event": "mlh-season-e1490d974038a05f",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 16 - 17",
+      "url": "https://datahacks.ds3ucsd.com",
+      "method": "feed",
+      "id": "mlh-season-a6f5f2eccdd743ab-competitor",
+      "event": "mlh-season-a6f5f2eccdd743ab",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 16 - 17",
+      "url": "https://mchacks.ca/",
+      "method": "feed",
+      "id": "mlh-season-f6a6e76de5ddf200-competitor",
+      "event": "mlh-season-f6a6e76de5ddf200",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 16 - 17",
+      "url": "https://nwhacks.io/",
+      "method": "feed",
+      "id": "mlh-season-c99821fd463ff748-competitor",
+      "event": "mlh-season-c99821fd463ff748",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 16 - 17",
+      "url": "https://www.qwerhacks.com/",
+      "method": "feed",
+      "topics": "Diversity",
+      "target": "Underrepresented genders in tech, Other Diversity Focus",
+      "id": "mlh-season-4b8897a47b49bf9a-competitor",
+      "event": "mlh-season-4b8897a47b49bf9a",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 16 - 17",
+      "url": "https://hackbi.org/",
+      "method": "feed",
+      "topics": "High School",
+      "target": "High School Students Only",
+      "id": "mlh-season-e153e61d5e7a19c0-competitor",
+      "event": "mlh-season-e153e61d5e7a19c0",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 22 - 24",
+      "url": "https://lnmhacks.live",
+      "method": "feed",
+      "id": "mlh-season-17cc3b4c7539ba0d-competitor",
+      "event": "mlh-season-17cc3b4c7539ba0d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 22 - 24",
+      "url": "https://www.hoyahacks.com/",
+      "method": "feed",
+      "id": "mlh-season-9be8456fbdddc49d-competitor",
+      "event": "mlh-season-9be8456fbdddc49d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 22 - 24",
+      "url": "https://boilermake.org/",
+      "method": "feed",
+      "id": "mlh-season-d0a91b2c227431ba-competitor",
+      "event": "mlh-season-d0a91b2c227431ba",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 22 - 24",
+      "url": "https://itstechnova.org/",
+      "method": "feed",
+      "topics": "Hardware, AI, Diversity, Beginner",
+      "target": "Women Only",
+      "id": "mlh-season-47478fee24b3c07f-competitor",
+      "event": "mlh-season-47478fee24b3c07f",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 29 - 30",
+      "url": "https://www.innerve.tech/",
+      "method": "feed",
+      "topics": "Hardware, AI, Healthcare",
+      "id": "mlh-season-d3e80d2f78d98a3d-competitor",
+      "event": "mlh-season-d3e80d2f78d98a3d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 29 - 31",
+      "url": "https://ellehacks.com/",
+      "method": "feed",
+      "topics": "Diversity, Beginner",
+      "target": "Women Only, Underrepresented genders in tech",
+      "id": "mlh-season-f1584d0afdf1d47e-competitor",
+      "event": "mlh-season-f1584d0afdf1d47e",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 29 - 31",
+      "url": "https://qhacks.io",
+      "method": "feed",
+      "topics": "Hardware",
+      "id": "mlh-season-c5b3e1b302fca6fe-competitor",
+      "event": "mlh-season-c5b3e1b302fca6fe",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Hackathon",
+      "status": "unknown",
+      "quote": "JAN 29 - 31",
+      "url": "https://www.hackhive.ca/",
+      "method": "feed",
+      "id": "mlh-season-43a8d40af2b580fc-competitor",
+      "event": "mlh-season-43a8d40af2b580fc",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "03-January-2027",
+      "url": "https://sessionize.com/gppb2027pl/",
+      "method": "feed",
+      "apply": "https://sessionize.com/gppb2027pl/",
+      "deadline": "2027-01-03",
+      "id": "dev-events-33f22469961843f5-speaker",
+      "event": "dev-events-33f22469961843f5",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "03-January-2027",
+      "url": "https://sessionize.com/posette2027",
+      "method": "feed",
+      "apply": "https://sessionize.com/posette2027",
+      "deadline": "2027-01-03",
+      "id": "dev-events-073506abe412d18a-speaker",
+      "event": "dev-events-073506abe412d18a",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "07-January-2027",
+      "url": "https://cfp.ninja/e/conf42-finops-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-finops-2027",
+      "deadline": "2027-01-07",
+      "id": "dev-events-84270f43a1c23e46-speaker",
+      "event": "dev-events-84270f43a1c23e46",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "08-January-2027",
+      "url": "https://sessionize.com/cyber-resilience-recovery-summit",
+      "method": "feed",
+      "apply": "https://sessionize.com/cyber-resilience-recovery-summit",
+      "deadline": "2027-01-08",
+      "id": "dev-events-652482aca47845ef-speaker",
+      "event": "dev-events-652482aca47845ef",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "10-January-2027",
+      "url": "https://sessionize.com/open-nexus-china-2027/",
+      "method": "feed",
+      "apply": "https://sessionize.com/open-nexus-china-2027/",
+      "deadline": "2027-01-10",
+      "id": "dev-events-df63d92bf8b93b01-speaker",
+      "event": "dev-events-df63d92bf8b93b01",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "19-January-2027",
+      "url": "https://sessionize.com/tenerife-winter-sessions-2027/",
+      "method": "feed",
+      "apply": "https://sessionize.com/tenerife-winter-sessions-2027/",
+      "deadline": "2027-01-19",
+      "id": "dev-events-45cee478d7de14c4-speaker",
+      "event": "dev-events-45cee478d7de14c4",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "21-January-2027",
+      "url": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+      "deadline": "2027-01-21",
+      "id": "dev-events-d9a56ce8c580e80b-speaker",
+      "event": "dev-events-d9a56ce8c580e80b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "29-January-2027",
+      "url": "https://gamequality.org/qualicon/call-for-submissions/",
+      "method": "feed",
+      "apply": "https://gamequality.org/qualicon/call-for-submissions/",
+      "deadline": "2027-01-29",
+      "id": "dev-events-1f5fe130e3ce7ca3-speaker",
+      "event": "dev-events-1f5fe130e3ce7ca3",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "30-January-2027",
+      "url": "https://sessionize.com/azure-ai-connect-2027/",
+      "method": "feed",
+      "apply": "https://sessionize.com/azure-ai-connect-2027/",
+      "deadline": "2027-01-30",
+      "id": "dev-events-6d0acc6c41fb35f9-speaker",
+      "event": "dev-events-6d0acc6c41fb35f9",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "04-February-2027",
+      "url": "https://cfp.ninja/e/conf42-sre-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-sre-2027",
+      "deadline": "2027-02-04",
+      "id": "dev-events-ad4f140936a7c2f8-speaker",
+      "event": "dev-events-ad4f140936a7c2f8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "07-February-2027",
+      "url": "https://sessionize.com/acdau-2027-online/",
+      "method": "feed",
+      "apply": "https://sessionize.com/acdau-2027-online/",
+      "deadline": "2027-02-07",
+      "id": "dev-events-c944d3ca8011d52b-speaker",
+      "event": "dev-events-c944d3ca8011d52b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "12-February-2027",
+      "url": "https://sessionize.com/gppb-2027-caba/",
+      "method": "feed",
+      "apply": "https://sessionize.com/gppb-2027-caba/",
+      "deadline": "2027-02-12",
+      "id": "dev-events-21de16a440b58522-speaker",
+      "event": "dev-events-21de16a440b58522",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "18-February-2027",
+      "url": "https://cfp.ninja/e/conf42-devsecops-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-devsecops-2027",
+      "deadline": "2027-02-18",
+      "id": "dev-events-82ef251579f183dd-speaker",
+      "event": "dev-events-82ef251579f183dd",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "19-February-2027",
+      "url": "https://sessionize.com/tech-tactics-in-education-spring-2027",
+      "method": "feed",
+      "apply": "https://sessionize.com/tech-tactics-in-education-spring-2027",
+      "deadline": "2027-02-19",
+      "id": "dev-events-398e69ce4bfc536c-speaker",
+      "event": "dev-events-398e69ce4bfc536c",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "11-March-2027",
+      "url": "https://cfp.ninja/e/conf42-iac-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-iac-2027",
+      "deadline": "2027-03-11",
+      "id": "dev-events-b3a050ec62a45081-speaker",
+      "event": "dev-events-b3a050ec62a45081",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "25-March-2027",
+      "url": "https://cfp.ninja/e/conf42-tokenomics-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-tokenomics-2027",
+      "deadline": "2027-03-25",
+      "id": "dev-events-ad917aa602713289-speaker",
+      "event": "dev-events-ad917aa602713289",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "15-April-2027",
+      "url": "https://cfp.ninja/e/conf42-agentdlc-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-agentdlc-2027",
+      "deadline": "2027-04-15",
+      "id": "dev-events-886190240a4b5a11-speaker",
+      "event": "dev-events-886190240a4b5a11",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "29-April-2027",
+      "url": "https://cfp.ninja/e/conf42-dbd-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-dbd-2027",
+      "deadline": "2027-04-29",
+      "id": "dev-events-2698ed311b54a8c3-speaker",
+      "event": "dev-events-2698ed311b54a8c3",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "13-May-2027",
+      "url": "https://cfp.ninja/e/conf42-aigovernance-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-aigovernance-2027",
+      "deadline": "2027-05-13",
+      "id": "dev-events-c2cff1e9f4eb24b4-speaker",
+      "event": "dev-events-c2cff1e9f4eb24b4",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "27-May-2027",
+      "url": "https://cfp.ninja/e/conf42-featureflags-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-featureflags-2027",
+      "deadline": "2027-05-27",
+      "id": "dev-events-c140f9843f44e031-speaker",
+      "event": "dev-events-c140f9843f44e031",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "22-July-2027",
+      "url": "https://cfp.ninja/e/conf42-supplychain-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-supplychain-2027",
+      "deadline": "2027-07-22",
+      "id": "dev-events-d9916f487eb32618-speaker",
+      "event": "dev-events-d9916f487eb32618",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "12-August-2027",
+      "url": "https://cfp.ninja/e/conf42-aievals-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-aievals-2027",
+      "deadline": "2027-08-12",
+      "id": "dev-events-1b6484ae4425bb0a-speaker",
+      "event": "dev-events-1b6484ae4425bb0a",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "26-August-2027",
+      "url": "https://cfp.ninja/e/conf42-agents-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-agents-2027",
+      "deadline": "2027-08-26",
+      "id": "dev-events-80fd546a5c649e52-speaker",
+      "event": "dev-events-80fd546a5c649e52",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "16-September-2027",
+      "url": "https://cfp.ninja/e/conf42-context-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-context-2027",
+      "deadline": "2027-09-16",
+      "id": "dev-events-88a0df35b6525c47-speaker",
+      "event": "dev-events-88a0df35b6525c47",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "21-October-2027",
+      "url": "https://cfp.ninja/e/conf42-platform-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-platform-2027",
+      "deadline": "2027-10-21",
+      "id": "dev-events-096d8790e6792775-speaker",
+      "event": "dev-events-096d8790e6792775",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "04-November-2027",
+      "url": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+      "deadline": "2027-11-04",
+      "id": "dev-events-b01a3dc06e7b56e3-speaker",
+      "event": "dev-events-b01a3dc06e7b56e3",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "speaker",
+      "category": "speaking",
+      "track": "Call for speakers",
+      "status": "open",
+      "quote": "18-November-2027",
+      "url": "https://cfp.ninja/e/conf42-chaos-2027",
+      "method": "feed",
+      "apply": "https://cfp.ninja/e/conf42-chaos-2027",
+      "deadline": "2027-11-18",
+      "id": "dev-events-cb5975f426eb662e-speaker",
+      "event": "dev-events-cb5975f426eb662e",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "AI+ Essentials Masterclass",
+      "status": "open",
+      "quote": "6 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Master_Microsoft_copilot.html",
+      "method": "feed",
+      "target": "Tech Job Seekers, Non-Tech Job Seekers, Entrepreneurs",
+      "apply": "https://hkstp.wufoo.com/forms/p1cysvk40xywny7/",
+      "id": "hk-ai-d67054105d40cf35-workshop",
+      "event": "hk-ai-d67054105d40cf35",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "Signature Event",
+      "status": "open",
+      "quote": "8 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Hello_world_first_meetup.html",
+      "method": "feed",
+      "target": "Tech Job Seekers, Entrepreneurs",
+      "apply": "https://hkstp.wufoo.com/forms/ai-developer-community-first-meetup",
+      "id": "hk-ai-27faaa0a07a3e3a6-attendee",
+      "event": "hk-ai-27faaa0a07a3e3a6",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Professional Tech Training",
+      "status": "open",
+      "quote": "9 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Technical_skill_workshop.html",
+      "method": "feed",
+      "target": "Robocon Contestants",
+      "apply": "https://bit.ly/4CpTYzh",
+      "id": "hk-ai-a21dfc657e4d2c47-workshop",
+      "event": "hk-ai-a21dfc657e4d2c47",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Professional Tech Training",
+      "status": "open",
+      "quote": "15 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Understudio_Build_AI_Native_company.html",
+      "method": "feed",
+      "target": "Entrepreneurs",
+      "apply": "https://hkstp.wufoo.com/forms/p1ybu6fg1kcjixn/",
+      "id": "hk-ai-0d6a60429fda2327-workshop",
+      "event": "hk-ai-0d6a60429fda2327",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "AI+ Essentials Masterclass",
+      "status": "open",
+      "quote": "20 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Build_your_AI_assistant.html",
+      "method": "feed",
+      "target": "Tech Job Seekers, Non-Tech Job Seekers, Entrepreneurs",
+      "apply": "https://hkstp.wufoo.com/forms/p7w3c2d0ndwawc/",
+      "id": "hk-ai-d478b6c070247018-workshop",
+      "event": "hk-ai-d478b6c070247018",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Professional Tech Training",
+      "status": "open",
+      "quote": "21 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Tencent_FDE_Foundation.html",
+      "method": "feed",
+      "target": "Tech Job Seekers, Non-Tech Job Seekers, Entrepreneurs",
+      "apply": "https://hkstp.wufoo.com/forms/pr9dynw1ex2x48/",
+      "id": "hk-ai-bc4ba0fcaf4037e3-workshop",
+      "event": "hk-ai-bc4ba0fcaf4037e3",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Professional Tech Training",
+      "status": "open",
+      "quote": "26 Jan 2027",
+      "url": "https://aiforall.hkstp.org/Unitree_EDU_Robot_Secondary_Development.html",
+      "method": "feed",
+      "target": "Tech Job Seekers, Entrepreneurs",
+      "apply": "https://hkstp.wufoo.com/forms/p1qc6mtv199q39m/",
+      "id": "hk-ai-09666fd870069a77-workshop",
+      "event": "hk-ai-09666fd870069a77",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "02月21日 - 02月23日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-c473d0002cfa0418-attendee",
+      "event": "szcec-c473d0002cfa0418",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "03月30日 - 04月02日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-26af14e8deb8f6dd-attendee",
+      "event": "szcec-26af14e8deb8f6dd",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "04月21日 - 04月23日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-945fe74c3c476a4a-attendee",
+      "event": "szcec-945fe74c3c476a4a",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "05月13日 - 05月15日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-23e12a5e0134260e-attendee",
+      "event": "szcec-23e12a5e0134260e",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "06月16日 - 06月18日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-f0c30d206508c55e-attendee",
+      "event": "szcec-f0c30d206508c55e",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "06月23日 - 06月25日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-8193d760e70bd92b-attendee",
+      "event": "szcec-8193d760e70bd92b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "展会观众 / Visitor",
+      "status": "unknown",
+      "quote": "10月28日 - 10月31日",
+      "url": "https://www.szcec.com/szcec/cn-schedule/zl/index.html",
+      "method": "feed",
+      "note": "排期仅是预告，随时可调整，不构成要约。",
+      "id": "szcec-8682f550b771fb5f-attendee",
+      "event": "szcec-8682f550b771fb5f",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "4 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/civil-engineering-departmental-seminar-rigid-inclusion-systems-ground-improvement-practice",
+      "method": "feed",
+      "id": "hkust-b4fc8673863c4964-attendee",
+      "event": "hkust-b4fc8673863c4964",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "5 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/civil-engineering-departmental-seminar-unequal-records-and-unequal-protection-call-hazard",
+      "method": "feed",
+      "id": "hkust-0606efcbaecf8304-attendee",
+      "event": "hkust-0606efcbaecf8304",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "5 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/department-industrial-engineering-decision-analytics-joint-iedaisom-seminar-novel",
+      "method": "feed",
+      "id": "hkust-86e7f94ea1812f54-attendee",
+      "event": "hkust-86e7f94ea1812f54",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "6 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/department-chemical-and-biological-engineering-seminar-tissue-adaptive-semiconductors-and",
+      "method": "feed",
+      "id": "hkust-5e711fb535af377d-attendee",
+      "event": "hkust-5e711fb535af377d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "6 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/department-mathematics-seminar-financial-mathematics-revisiting-foundations-statistical",
+      "method": "feed",
+      "id": "hkust-a9555aa79a17e197-attendee",
+      "event": "hkust-a9555aa79a17e197",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "6 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/ias-distinguished-lecture-quasi-particle-hydrodynamics",
+      "method": "feed",
+      "id": "hkust-222b33ea42c78fca-attendee",
+      "event": "hkust-222b33ea42c78fca",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "6 January 2027 to 8 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/ias-focused-program-chirality-nanoscale",
+      "method": "feed",
+      "id": "hkust-f331948cd75b0ed0-attendee",
+      "event": "hkust-f331948cd75b0ed0",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "7 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/biocrf-new-service-introduction-targeted-metabolomics-mass-spectrometry-service",
+      "method": "feed",
+      "id": "hkust-c53431f1459b9403-attendee",
+      "event": "hkust-c53431f1459b9403",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "8 January 2027 to 9 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/academy-bright-future-young-engineers-10-year-anniversary-symposium-empowering-youth-next",
+      "method": "feed",
+      "id": "hkust-f25e6f51bb7b3abe-attendee",
+      "event": "hkust-f25e6f51bb7b3abe",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Learning",
+      "status": "unknown",
+      "quote": "8 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/agentic-ai-physical-and-virtual-worlds-beyond-ai-capabilities-what-can-we-build-next",
+      "method": "feed",
+      "id": "hkust-7f75a0d6f1c65425-workshop",
+      "event": "hkust-7f75a0d6f1c65425",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "8 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/bridging-length-scales-2d-semiconductor-manufacturing-through-programmable-chemistry-and",
+      "method": "feed",
+      "id": "hkust-df6a12f5ec0fedca-attendee",
+      "event": "hkust-df6a12f5ec0fedca",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "academic",
+      "track": "Academic",
+      "status": "unknown",
+      "quote": "8 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/ias-distinguished-lecture-what-powered-rapid-growth-2026-super-el-nino",
+      "method": "feed",
+      "id": "hkust-2e0a51bea5a92455-attendee",
+      "event": "hkust-2e0a51bea5a92455",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Learning",
+      "status": "unknown",
+      "quote": "9 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/hkust-engineering-alumni-homecoming-day-2027",
+      "method": "feed",
+      "id": "hkust-b85de0983d9f6952-workshop",
+      "event": "hkust-b85de0983d9f6952",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Learning",
+      "status": "unknown",
+      "quote": "4 August 2026 to 21 April 2027",
+      "url": "https://calendar.hkust.edu.hk/events/connect-ambassador-community-engagement-connect-ace-2026-27",
+      "method": "feed",
+      "id": "hkust-d257fa98cce75a5b-workshop",
+      "event": "hkust-d257fa98cce75a5b",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Learning",
+      "status": "unknown",
+      "quote": "5 August 2026 to 20 April 2027",
+      "url": "https://calendar.hkust.edu.hk/events/reel-good-2026-27",
+      "method": "feed",
+      "id": "hkust-a3033f18b010dee5-workshop",
+      "event": "hkust-a3033f18b010dee5",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Learning",
+      "status": "unknown",
+      "quote": "24 September 2026 to 22 April 2027",
+      "url": "https://calendar.hkust.edu.hk/events/stitch-students-together-interweaving-threads-community-health",
+      "method": "feed",
+      "id": "hkust-b9f35da205cdb3b1-workshop",
+      "event": "hkust-b9f35da205cdb3b1",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "author",
+      "category": "call",
+      "track": "Call",
+      "status": "open",
+      "quote": "15 December 2026 to 31 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/call-proposals-hkust-li-ning-joint-laboratory-sports-science-and-technologies-research",
+      "method": "feed",
+      "deadline": "2027-01-31",
+      "note": "All full-time academic staff at HKUST Clear Water Bay campus are eligible to apply.",
+      "apply": "https://calendar.hkust.edu.hk/events/call-proposals-hkust-li-ning-joint-laboratory-sports-science-and-technologies-research",
+      "review": true,
+      "requirements": "Cross-faculty collaboration required; application form and CVs by email.",
+      "id": "hkust-a435931f55f73cbd-author",
+      "event": "hkust-a435931f55f73cbd",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Competition",
+      "status": "open",
+      "quote": "13 November 2026 to 29 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/ydc-dare-change-business-pitch-competition",
+      "method": "feed",
+      "deadline": "2027-01-29T17:00:00+08:00",
+      "review": true,
+      "apply": "https://daretochange.ydc.org.hk/DareToChange/RegistrationForCompetition.aspx",
+      "requirements": "Hong Kong full-time tertiary students or 2026 graduates; student-led teams of 2–4. Project restrictions apply.",
+      "id": "hkust-d41b6f9867fc9705-competitor",
+      "event": "hkust-d41b6f9867fc9705",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Competition",
+      "status": "unknown",
+      "quote": "20 November 2026 to 20 January 2027",
+      "url": "https://calendar.hkust.edu.hk/events/quanguodaxueshengdianzishangwuchuangxinchuangyijichuangyetiaozhansaijianchengsanchuangsai",
+      "method": "feed",
+      "id": "hkust-d734f0a8e813f019-competitor",
+      "event": "hkust-d734f0a8e813f019",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "founder",
+      "category": "startup",
+      "track": "Solo founders",
+      "status": "unknown",
+      "quote": "1 December 2026 to 29 February 2028",
+      "url": "https://calendar.hkust.edu.hk/events/opc-build-program",
+      "method": "feed",
+      "apply": "https://hkstp.wufoo.com/forms/opc-build-programme/",
+      "requirements": "Different cohorts by industry. Check availability on the application form.",
+      "id": "hkust-2274a3b685be62fa-founder",
+      "event": "hkust-2274a3b685be62fa",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "Network",
+      "status": "unknown",
+      "quote": "Hong Kong (The Hong Kong Polytechnic University)",
+      "url": "https://gbahci.com/prechi2027/",
+      "method": "feed",
+      "note": "Dates To Be Announced (TBD)",
+      "id": "gba-hci-5313e5bf17148de8-attendee",
+      "event": "gba-hci-5313e5bf17148de8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "workshop",
+      "category": "learning",
+      "track": "Learning",
+      "status": "open",
+      "quote": "即日起至 1月 18 日",
+      "url": "https://www.szpu.edu.cn/info/1392/24134.htm",
+      "method": "feed",
+      "deadline": "2027-01-18",
+      "apply": "https://www.szpu.edu.cn/info/1392/24134.htm",
+      "fee": 3000,
+      "currency": "CNY",
+      "review": true,
+      "requirements": "教育系统相关教师、管理与研发人员，限60人，邮件报名，食宿交通细则见通知。",
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "student",
+          "value": "no",
+          "quote": "不含在校学生"
+        }
+      ],
+      "id": "szpu-a6f9d88893b9cb21-workshop",
+      "event": "szpu-a6f9d88893b9cb21",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "Network",
+      "status": "unknown",
+      "quote": "2027.10.27-29 | 深圳国际会展中心（宝安）",
+      "url": "https://www.robotechasia.com/zh-cn/about/zhgl.html",
+      "method": "feed",
+      "id": "robotech-5313e5bf17148de8-attendee",
+      "event": "robotech-5313e5bf17148de8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "attendee",
+      "category": "network",
+      "track": "观众报名",
+      "status": "unknown",
+      "quote": "2027年9月1-3日 深圳国际会展中心（宝安）",
+      "url": "https://www.iotexpo.com.cn/sz/HTMLIntro",
+      "method": "feed",
+      "apply": "https://www.iotexpo.com.cn/sz/HTMLIntro",
+      "id": "iote-5313e5bf17148de8-attendee",
+      "event": "iote-5313e5bf17148de8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "exhibitor",
+      "category": "showcase",
+      "track": "展商服务",
+      "status": "unknown",
+      "quote": "2027年9月1-3日 深圳国际会展中心（宝安）",
+      "url": "https://www.iotexpo.com.cn/sz/HTMLIntro",
+      "method": "feed",
+      "apply": "https://www.iotexpo.com.cn/sz/HTMLIntro",
+      "id": "iote-5313e5bf17148de8-exhibitor",
+      "event": "iote-5313e5bf17148de8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "author",
+      "category": "fellowship",
+      "track": "Open source contributor",
+      "status": "open",
+      "quote": "March 15 - 18:00 UTC GSoC contributor application period begins",
+      "url": "https://developers.google.com/open-source/gsoc/timeline",
+      "method": "feed",
+      "opens": "2027-03-15T18:00:00Z",
+      "deadline": "2027-03-30T18:00:00Z",
+      "apply": "https://summerofcode.withgoogle.com/",
+      "ref": "https://developers.google.com/open-source/gsoc/faq",
+      "review": true,
+      "requirements": "Newcomers to open source. Residency and prior participation restrictions apply.",
+      "rules": [
+        {
+          "axis": "formal",
+          "key": "age",
+          "op": "gte",
+          "value": 18,
+          "quote": "must be at least 18 years old",
+          "url": "https://developers.google.com/open-source/gsoc/faq"
+        }
+      ],
+      "id": "gsoc-5313e5bf17148de8-author",
+      "event": "gsoc-5313e5bf17148de8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "author",
+      "category": "academic",
+      "track": "Abstract + full paper",
+      "status": "open",
+      "quote": "Abstract submission deadline: January 14, 2027 11:59 PM AOE",
+      "url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "method": "feed",
+      "opens": "2027-01-08",
+      "deadline": "2027-01-14T23:59:00-12:00",
+      "fee": 20,
+      "currency": "USD",
+      "note": "Full paper submission deadline: January 22, 2027 11:59 PM AOE",
+      "requirements": "OpenReview account required. Submission fee waivers available.",
+      "apply": "https://openreview.net/group?id=ICML.cc/2027/Conference",
+      "id": "icml-5313e5bf17148de8-author",
+      "event": "icml-5313e5bf17148de8",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "competition",
+      "track": "Competition",
+      "status": "open",
+      "quote": "May 25 Extended Final Deadline Professional: $299 Student: $99",
+      "url": "https://www.undesignawards.com/about/index.html",
+      "method": "feed",
+      "deadline": "2027-05-25",
+      "note": "February 28 Early Bird Deadline Professional: $239 Student: $59",
+      "apply": "https://www.undesignawards.com/entry/index.html",
+      "id": "un-design-1d68d87fce90905d-competitor",
+      "event": "un-design-1d68d87fce90905d",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "volunteer",
+      "category": "volunteer",
+      "track": "Student Volunteers",
+      "status": "open",
+      "quote": "will close on February 1st, 2027 AoE",
+      "url": "https://chi2027.acm.org/2026/11/07/call-for-svs/",
+      "method": "feed",
+      "review": true,
+      "requirements": "Student status at some point between May 2026 and May 2027; lottery.",
+      "apply": "https://new.chisv.org/",
+      "deadline": "2027-02-01T23:59:59-12:00",
+      "mode": "offline",
+      "id": "chi27-volunteer",
+      "event": "chi27",
+      "verified": "2027-01-02T12:00:55+00:00"
+    },
+    {
+      "role": "competitor",
+      "category": "call",
+      "track": "SV T-Shirt Design",
+      "status": "open",
+      "quote": "January 15th, 2027 (AoE)",
+      "url": "https://chi2027.acm.org/2026/11/07/sv-t-shirt-design-competition/",
+      "method": "feed",
+      "review": true,
+      "requirements": "Student designs, PDF/JPG/PNG up to 10 MB.",
+      "apply": "https://forms.gle/v5j4C1XZ7rvcHhY58",
+      "deadline": "2027-01-15T23:59:59-12:00",
+      "mode": "online",
+      "id": "chi27-competitor",
+      "event": "chi27",
+      "verified": "2027-01-02T12:00:55+00:00"
     }
   ]
 }

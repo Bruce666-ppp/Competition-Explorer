@@ -134,6 +134,7 @@ export const words: Record<string, string> = {
   partial: "部分成功|Partial",
   failed: "复核失败|Failed",
   restricted: "访问受限|Restricted",
+  feed: "公开来源采集|Public feed",
   anchor: "原文复核|Evidence checked",
   education: "教育背景|Education",
   institution: "当前院校|Institution",

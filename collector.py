@@ -18,6 +18,8 @@ DATA = Path(__file__).parent / 'public/data.json'
 AGENT = 'OpportunityExplorer/1.0'
 CACHE, LAST, ROBOTS = {}, {}, {}
 ADAPTERS = {'fosdem': 'fosdem.org', 'apple': 'developer.apple.com',
+            'sessionize': 'sessionize.com', 'opensearch': 'opensearch.org',
+            'if': 'ifdesign.com', 'cyber': 'www.cyberport.hk',
             'hkstp': 'www.hkstp.org', 'mlh': 'fellowship.mlh.io'}
 def stamp():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
@@ -69,7 +71,7 @@ def request(url, hops=0, policy=False):
             if r.status in (502, 503, 504) and not attempt:
                 continue
             check(r.status == 200, f'HTTP {r.status}')
-            check(r.headers.get_content_type() in ('text/plain', 'text/html','application/xhtml+xml'), 'content type')
+            check(r.headers.get_content_type() in ('text/plain', 'text/html','application/xhtml+xml','application/json'), 'content type')
             chunks = bytearray()
             start = time.monotonic()
             while part := r.read(65536):

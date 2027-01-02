@@ -289,15 +289,15 @@ export function Settings({ data }: { data: ReturnType<typeof dataset.parse> }) {
         <h2>{t("数据源健康度", "Source health")}</h2>
         <p>
           {data.events.length} {t("个活动", "events")} · {data.roles.length}{" "}
-          {t("个官方角色记录", "official tracks")} ·{" "}
+          {t("条参与角色记录", "participation tracks")} ·{" "}
           {rows.filter((r) => stale(r)).length}{" "}
           {t("条超过 30 天", "older than 30 days")} · {t("索引耗时", "Index")}{" "}
           {ir.ms.toFixed(1)} ms
         </p>
         <p>
           {t(
-            "自动复核只检查已记录的证据片段。未接入的来源仅提供链接。",
-            "Automatic checks verify saved passages only. Unsupported sources are links only.",
+            "每六小时抓取公开目录并复核指定原文。失败时保留上次数据，未接入的来源仅提供链接。",
+            "Public listings and selected passages are checked every six hours. Failed checks retain cached records. Unsupported sources are links only.",
           )}
         </p>
         {[...data.sources, ...(s.imported?.sources || [])].map((v, i) => {

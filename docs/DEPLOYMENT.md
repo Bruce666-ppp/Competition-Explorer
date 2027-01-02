@@ -12,8 +12,4 @@ Run `python collector.py --discover` to review candidate announcements. Use `pyt
 
 ## Static hosting
 
-Vite uses relative asset and dataset paths. Serve only dist, preserving .mjs as JavaScript and JSON as application/json. No server-side collector is needed. The Pages candidate workflow creates a downloadable build only. The refresh workflow generates a validated candidate, source health log and unreviewed leads. It flags partial source failures. The workflows request read-only repository access and exclude private repositories. No workflow is scheduled, deploys, pushes code or processes user documents.
-
-After explicit publication approval, a repository owner could enable GitHub Pages, configure a reviewed deployment workflow for the static folder and verify the project subpath, worker, CSP, dataset, persistence and HTTPS. GitHub's manual trigger must be available on the default branch before relying on it. No merge, workflow run, Pages activation or production publication is part of this delivery.
-
-See [manual trigger requirements](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow) and [GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+Vite uses relative asset and dataset paths. Serve only dist, preserving .mjs as JavaScript and JSON as application/json. No server-side collector is needed. The refresh workflow on main runs at 00:17, 06:17, 12:17 and 18:17 UTC or via Run workflow. Pushes build the checked-in snapshot. Scheduled and manual runs use python feeds.py and persist only the validated public data files. GitHub Actions publishes the dist artifact via Pages. A failed build keeps the previous deployment. GitHub may delay cron runs. The separate candidate workflow is build-only.

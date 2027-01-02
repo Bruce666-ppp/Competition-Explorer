@@ -4,19 +4,20 @@ const simplified = Converter({ from: "tw", to: "cn" });
 export const traditional = Converter({ from: "cn", to: "tw" });
 export const terms: Record<string, string> = {
   ai: "人工智能|artificial intelligence|ai|人工智慧",
-  agent: "智能体|ai agent|intelligent agent|agents|智能代理",
+  agent:
+    "智能体|ai agent|intelligent agent|agents|智能代理|智能助理|代理式人工智能|agentic|agentic ai",
   ml: "机器学习|machine learning|ml",
   vision: "计算机视觉|computer vision",
   interaction: "人智交互|human ai interaction|human-ai interaction",
   hci: "人机交互|hci|human computer interaction|human-computer interaction|人机互动",
   design: "设计|design",
-  ux: "用户体验|ux|user experience",
+  ux: "用户体验|使用者体验|用家体验|ux|user experience",
   industrial: "工业设计|industrial design",
   product: "产品设计|product design",
   pm: "产品管理|product management",
   hardware: "智能硬件|hardware|硬件|智能硬体",
   electronics: "消费电子|consumer electronics",
-  robotics: "机器人|robotics|robot",
+  robotics: "机器人|机械人|具身智能|robotics|robot",
   embedded: "嵌入式|embedded",
   engineering: "工程|engineering",
   health: "医疗健康|healthcare|medical|医疗|health",
@@ -24,18 +25,20 @@ export const terms: Record<string, string> = {
   wearable: "可穿戴|wearable|穿戴式|wearables",
   space: "航天|aerospace",
   uav: "无人机|uav|drone|unmanned aerial vehicle",
-  software: "软件开发|software|开发者|软件|programming|编程|软件工程",
-  oss: "开源|open source|open-source|foss",
-  startup: "创业|startup|entrepreneurship|incubator|孵化",
+  software:
+    "软件开发|软体开发|程式设计|软体|developer|coding|software|开发者|软件|programming|编程|软件工程",
+  oss: "开源|开放原始码|开放源代码|open source|open-source|foss",
+  startup: "创业|初创|新创|start-up|startup|entrepreneurship|incubator|孵化",
   business: "商业创新|business innovation",
   social: "社会创新|social innovation",
   sustainability: "可持续|sustainability|sustainable",
-  research: "学术研究|research|学术|科研|论文",
+  research: "学术研究|跨学科|跨领域|interdisciplinary|research|学术|科研|论文",
   speaker: "演讲者|演讲|讲者招募|call for speakers|speaker|talk",
   author: "投稿者|投稿|论文征集|call for papers|author|contributor",
   exhibitor: "项目展示|展示|demo day|demo|exhibitor|展位",
-  competitor: "竞赛选手|比赛|竞赛|competition|challenge|award|competitor",
-  workshop: "工作坊|workshop|培训",
+  competitor:
+    "竞赛选手|比赛|竞赛|黑客松|骇客松|hackathon|competition|challenge|award|competitor",
+  workshop: "工作坊|研习营|培训班|workshop|培训",
   attendee: "普通参与者|参会|attendee|visitors",
   founder: "创业项目方|founder",
   volunteer: "志愿者|volunteer|义工",
@@ -159,6 +162,34 @@ export function fields(r: Entry) {
       r.note,
       r.parent.venue,
       r.category,
+      r.parent.region,
+      (
+        {
+          hk: "香港 Hong Kong 港澳大湾区 GBA",
+          sz: "深圳 Shenzhen 大湾区 GBA",
+          gba: "大湾区 Greater Bay Area",
+          global: "全球 global",
+        } as Record<string, string>
+      )[r.parent.region],
+      r.mode,
+      r.mode === "online"
+        ? "线上 在线 远程 virtual remote"
+        : r.mode === "offline"
+          ? "现场 线下 in person"
+          : "",
+      r.source.name,
+      r.parent.zone,
+      (
+        {
+          call: "公开征集 征稿 open call",
+          fellowship: "人才计划 fellowship",
+          network: "交流活动 networking",
+          academic: "学术会议 conference",
+          speaking: "演讲征集 CFP",
+          learning: "学习 培训",
+          showcase: "项目展示 展览 exhibition",
+        } as Record<string, string>
+      )[r.category],
     ].join(" "),
     domains: r.tags!.join(" "),
     target: r.target || "",

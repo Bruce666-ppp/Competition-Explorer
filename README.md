@@ -39,9 +39,9 @@ node serve.mjs
 
 分类支持竞赛、演讲、项目展示、交流活动、学术、公开征集、创业、工作坊、人才计划与志愿服务。支持普通参与者、演讲者、项目展示者、竞赛选手、投稿者、创业项目方、工作坊参与者和志愿者。
 
-2026-12-30 的静态快照收录 11 个活动的 18 条有官方来源的角色记录，其中 15 条在当日默认可见。包含已截止和待核实记录。公开征集分类暂时没有独立记录。当前有两类公告发现和三类成功的证据复核。其余依赖人工核对或外部页面。请以官方最新规则为准。
+公开目录每六小时自动更新。可在 Actions → Refresh opportunities and publish Pages → Run workflow 手动触发。来源状态、上次成功时间和错误见「来源与设置」。目录公布活动不代表已开放报名，请以主办方规则为准。
 
-Python 3.11+ 使用标准库。以下命令依次校验现有数据、发现待审核线索、复核到独立文件，并检查新文件。只有审核后的公开记录才能进入公共数据集。复核失败时保留缓存并返回非零退出码。Windows 的 refresh.cmd 可直接更新工作副本。
+Python 3.11+ 使用标准库。以下命令依次校验现有数据、发现待审核线索、复核到独立文件，并检查新文件。批量更新运行 python feeds.py。复核失败时保留缓存并返回非零退出码。Windows 的 refresh.cmd 可直接更新工作副本。
 
 ```powershell
 python collector.py
@@ -54,7 +54,7 @@ npx --no-install tsx tests/validate.ts candidate.local.json
 
 React + TypeScript + Vite serve the static client. IndexedDB stores private records in this browser. A Python collector verifies evidence independently. A weighted inverted index feeds BM25, TF-IDF cosine, taxonomy and role signals into deterministic constraints and three configurable scoring models. Local parsers use PDF.js, fflate, the XML DOM and parse5. The client never uploads personal documents.
 
-Run `npm test`, `python -m unittest discover -s tests`, `npm run bench`, then `npm run build` and `npm run e2e`. Playwright needs Chromium or an installed Chrome with PW_CHANNEL set to chrome. The Pages workflow only builds artifacts. Deployment and schedules are disabled.
+Run `npm test`, `python -m unittest discover -s tests`, `npm run bench`, then `npm run build` and `npm run e2e`. Playwright needs Chromium or an installed Chrome with PW_CHANNEL set to chrome. The refresh workflow discovers public listings, builds and deploys Pages every six hours.
 
 This alpha uses a small reviewed snapshot and limited rule templates. OCR, automatic global crawling, live application submission and background notifications are unavailable. Ordinary webpage text imports use the CLI, saved files or pasted text. See the known limitations before relying on any match.
 

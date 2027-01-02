@@ -1,20 +1,26 @@
-name: Review public dataset
+name: Refresh opportunities and publish Pages
 on:
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
-  # Optional, leave disabled until explicitly approved
-  # schedule:
-  #   - cron: '0 9 * * 1'
+  push:
+    branches: [main]
 permissions:
   contents: read
+concurrency:
+  group: opportunity-pages
+  cancel-in-progress: false
 jobs:
-  evidence:
-    if: github.event.repository.private == false
+  build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -23,22 +29,33 @@ jobs:
           node-version: 24
       - run: npm ci --no-audit --no-fund
       - run: python -m unittest discover -s tests
-      - id: check
-        continue-on-error: true
+      - if: github.event_name != 'push'
+        run: python -u feeds.py
+      - run: npm run build
+      - run: cmp public/data.json dist/data.json
+      - if: github.event_name != 'push'
         run: |
-          set -o pipefail
-          python collector.py --refresh --out candidate.json | tee health.jsonl
-      - run: npx --no-install tsx tests/validate.ts candidate.json
-      - id: discover
-        continue-on-error: true
-        run: python collector.py --discover > leads.jsonl
-      - uses: actions/upload-artifact@v4
+          cp dist/data.json docs/data.json
+          git add -- public/data.json docs/data.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh public opportunity evidence"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
         with:
-          name: reviewed-input
-          path: |
-            candidate.json
-            health.jsonl
-            leads.jsonl
-          retention-days: 5
-      - if: steps.check.outcome == 'failure' || steps.discover.outcome == 'failure'
-        run: exit 1
+          path: dist
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

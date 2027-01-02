@@ -88,7 +88,7 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
           l(a[p.key!] || "unknown");
   }
   const facts: Record<string, string> = {
-    status: l(app),
+    status: e.state === "cancelled" ? l("cancelled") : l(app),
     mode: l(r.mode!),
     deadline: r.walkin ? t("无需报名", "Walk-in") : r.deadline || unknown,
     fee:
@@ -317,6 +317,45 @@ export function Detail({ x, close }: { x: Result; close: () => void }) {
         <button onClick={() => add(task)}>＋ {t("添加", "Add")}</button>
       </div>
       <h3>{t("来源与证据", "Sources and evidence")}</h3>
+      {r.method === "feed" && (
+        <p>
+          <Link href={r.source.url}>{r.source.name}</Link>
+          {" · "}
+          {t(
+            "未列明的费用、资格或设备限制请向主办方确认。",
+            "Check unspecified fees, eligibility and equipment restrictions with the organizer.",
+          )}
+        </p>
+      )}
+      {r.target && (
+        <p>
+          {t("面向人群", "Audience")} · {r.target}
+        </p>
+      )}
+      {r.requirements && <p>{r.requirements}</p>}
+      {app === "unknown" && (
+        <p className="warn">
+          {stale(r)
+            ? t(
+                "超过 30 天未成功复核，保留上次信息。",
+                "Last verified over 30 days ago. Showing cached information.",
+              )
+            : r.source.status === "failed"
+              ? t(
+                  "来源暂时无法访问，未能确认本期报名情况。",
+                  "Source unavailable. Current registration could not be verified.",
+                )
+              : r.deadline?.length === 10 || r.opens?.length === 10
+                ? t(
+                    "仅有日期，未确认具体开放或截止时刻。",
+                    "Only a calendar date is available. The exact cutoff is unverified.",
+                  )
+                : t(
+                    "当前证据未明确本角色的报名窗口或剩余名额。",
+                    "The listing does not confirm this role’s registration window or availability.",
+                  )}
+        </p>
+      )}
       <blockquote>{r.quote}</blockquote>
       {r.note && <blockquote>{r.note}</blockquote>}
       <Link href={r.ref || r.url}>{t("支持原文", "Source passage")}</Link>

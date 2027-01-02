@@ -39,18 +39,18 @@ function Sky() {
     <svg className="sky" aria-hidden="true" viewBox="0 0 480 220" fill="none">
       <defs>
         <radialGradient id="orb" cx=".32" cy=".32" r=".7">
-          <stop stopColor="#eefaff" />
-          <stop offset=".6" stopColor="#9dc6ff" />
-          <stop offset="1" stopColor="#5782ff" />
+          <stop stopColor="var(--sky)" />
+          <stop offset=".6" stopColor="var(--orb)" />
+          <stop offset="1" stopColor="var(--deep)" />
         </radialGradient>
         <linearGradient id="needle">
-          <stop stopColor="#799fff" />
-          <stop offset="1" stopColor="#214ee6" />
+          <stop stopColor="var(--sky)" />
+          <stop offset="1" stopColor="var(--deep)" />
         </linearGradient>
       </defs>
       <g transform="translate(289 136) rotate(-21)">
         <circle r="126" fill="url(#orb)" opacity=".9" />
-        <g stroke="white" strokeWidth=".95" opacity=".69">
+        <g stroke="var(--body)" strokeWidth=".95" opacity=".69">
           {[18, 38, 58, 77, 94, 109, 120].map((x) => (
             <ellipse key={x} rx={x} ry="126" />
           ))}
@@ -66,14 +66,14 @@ function Sky() {
         <ellipse
           rx="195"
           ry="48"
-          stroke="#7299fa"
+          stroke="var(--orb)"
           strokeDasharray="4 5"
           transform="rotate(52)"
         />
-        <ellipse rx="209" ry="49" stroke="#fff" strokeWidth="2.5" />
+        <ellipse rx="209" ry="49" stroke="var(--body)" strokeWidth="2.5" />
         <path
           d="M-208 5C-194 64 157 67 205 10"
-          stroke="#497aff"
+          stroke="var(--orb)"
           strokeWidth="1.6"
         />
         {[
@@ -87,21 +87,21 @@ function Sky() {
             cx={x}
             cy={y}
             r="6"
-            stroke="#fff"
+            stroke="var(--body)"
             strokeWidth="3"
-            fill="#386aff"
+            fill="var(--deep)"
           />
         ))}
       </g>
       <g transform="translate(270 106) rotate(42)">
         <path
           d="M0 -76L-42 48L0 24L42 48Z"
-          fill="white"
-          stroke="white"
+          fill="var(--body)"
+          stroke="var(--body)"
           strokeWidth="6"
           strokeLinejoin="round"
         />
-        <path d="M0 -76L-42 48L0 24Z" fill="#82a6ff" />
+        <path d="M0 -76L-42 48L0 24Z" fill="var(--sky)" />
         <path d="M0 -76L42 48L0 24Z" fill="url(#needle)" />
       </g>
       {[
@@ -114,7 +114,7 @@ function Sky() {
           key={x}
           transform={"translate(" + x + " " + y + ")"}
           d="M-8 0Q0 0 0 -10Q0 0 8 0Q0 0 0 10Q0 0 -8 0"
-          fill="#416efe"
+          fill="var(--deep)"
         />
       ))}
     </svg>
@@ -198,7 +198,9 @@ function Card({ x }: { x: Result }) {
         <Mark r={r} />
         <div className="grow">
           <small>{r.parent.organizer}</small>
-          <div className={"badge " + x.app}>{l(x.app)}</div>
+          <div className={"badge " + x.app}>
+            {l(r.parent.state === "cancelled" ? "cancelled" : x.app)}
+          </div>
         </div>
         <Actions x={x} />
       </div>

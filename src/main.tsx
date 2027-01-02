@@ -122,10 +122,9 @@ function App({ data, stored, db, problem }: { data: Dataset } & Session) {
     compareTo(
       compare.includes(id) ? compare.filter((x) => x !== id) : [...compare, id],
     );
-  const refresh = data.roles
-    .map((r) => r.verified)
-    .sort()
-    .at(-1)!;
+  const refresh = new Date(
+    Math.max(...data.roles.map((r) => Date.parse(r.verified))),
+  ).toISOString();
   return (
     <AppContext.Provider
       value={{
@@ -199,7 +198,15 @@ function App({ data, stored, db, problem }: { data: Dataset } & Session) {
             onClick={() => go("sources")}
           >
             <Database />
-            {t("数据集更新", "Dataset updated")} {refresh.slice(0, 10)}
+            {t("数据集更新", "Dataset updated")}{" "}
+            {new Date(refresh).toLocaleString(
+              s.language === "en"
+                ? "en-GB"
+                : s.language === "tw"
+                  ? "zh-TW"
+                  : "zh-CN",
+              { dateStyle: "short", timeStyle: "short" },
+            )}
           </button>
           <div className="language">
             <Languages />
